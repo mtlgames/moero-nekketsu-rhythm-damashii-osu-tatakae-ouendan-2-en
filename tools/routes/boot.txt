@@ -1,0 +1,4 @@
+# Cold boot, no save: headphone notice, logos, title (takes touch), then the tutorial's first speech bubbles.
+900 -
+6 t128,96
+794 -
