@@ -43,6 +43,7 @@ git clone https://github.com/mtlgames/moero-nekketsu-rhythm-damashii-osu-tatakae
 cd moero-nekketsu-rhythm-damashii-osu-tatakae-ouendan-2-en
 # copy your dump to: rom/Moero! Nekketsu Rhythm Damashii - Osu! Tatakae! Ouendan 2 (J)(Independent).nds
 #   (134217728 bytes, SHA-1 aaa518e816fff9d9b878c8a9e0ee242a6cdc8697; the build refuses any other dump, see rom.sha1)
+python -m pip install ndspy python-lzo numpy pillow pytest
 python -X utf8 tools/build.py                          # -> build/osu-tatakae-ouendan-2_en.nds
 python -X utf8 tools/check.py                          # tests + text lint
 ```

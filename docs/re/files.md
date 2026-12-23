@@ -20,7 +20,11 @@ problems: read its `docs/re/` and `tools/` before inventing something. "First ga
 | 6 | 0x020B0CC0 | 0xA600 | versus results (guess for the exact role) |
 
 - 20,724 files; those with names start on 512-byte boundaries. The gaps add up to 6,541,197 bytes: packing files closer is
-  the reserve if the redraws outgrow the 2.6 MB (first game: 4-byte alignment works, emulator only).
+  the reserve if the redraws outgrow the 2.6 MB. `tools/build.py` turns it on by itself (`ndsimage.rebuild(..., align=4)`).
+- **The game depends on neither the 512 alignment, nor where files sit, nor the exact compressed bytes** (verified
+  2026-12-23, emulator only): an image with every file compressed again and packed at 4 bytes (`tools/ndsimage.py --align 4
+  --out work/packed.nds`, used size 0x77CFD48, 8.6 MB free) passed all of `tools/debug/check.py --rom work/packed.nds`:
+  221 scenes, 5 edited saves, 2,078 movie shots.
 - ARM9 decompressed: 608,728 bytes. No run of 1,000 or more zero bytes in it, so no obvious cave for code.
 - Module params at 0xB64 in the stored ARM9: autoloads 0x020949C0-0x020949D8 loaded from 0x02094320, static BSS up to
   0x020A80A0 (where the overlays start), compressed end 0x020586D0. 12 bytes follow the stored ARM9 (`2106c0de` and two
@@ -30,7 +34,7 @@ problems: read its `docs/re/` and `tools/` before inventing something. "First ga
 - **ARM9 and overlays: BLZ** (verified: ndspy decompresses all eight to readable strings).
 - **Files whose extension ends in `_` are compressed whole, in one of two formats** (verified: all 20,564 decompress to
   the size their header gives):
-  - `1OZL`, u32 unpacked size, u32 packed size, then a raw LZO1X stream: 15,702 files. Needs `pip install lzallright`.
+  - `1OZL`, u32 unpacked size, u32 packed size, then a raw LZO1X stream: 15,702 files. Needs `pip install python-lzo`.
   - a bare LZ10 stream: 4,862 files. The unpacked size doesn't decide which (guess: whichever was smaller, or a tool change
     during production).
 - The other 153 files are raw.
@@ -38,9 +42,18 @@ problems: read its `docs/re/` and `tools/` before inventing something. "First ga
   pixels blanked and packed by `lzallright`, patched into their slots with the FAT end adjusted. The tutorial's
   top screen turns flat black (both layers cover it) and the rest runs on. So these are the files the game draws, too.
   LZ10 from another encoder: first game only.
-- Phase 3 needs the original encoders. First game: Nintendo's LZ10 is greedy (longest match, nearest first, distance at
-  least 4), and `tools/ndsimage.py` there reproduces it and the BLZ. The LZO encoder is new here; `lzallright` only has one
-  setting, so its output is not expected to match.
+- **The original's encoders** (verified: `tests/test_identity.py` compresses every file, the overlays and the ARM9 again;
+  code in `tools/ndsimage.py`):
+  - BLZ: greedy from the end backwards, nearest longest match, distance 3-4098, no overlap. All eight come back identical.
+    A new size goes into the overlay table (low 24 bits of the entry's last word) or, for the ARM9, into the header and the
+    word at 0xB78 of the ARM9.
+  - LZ10: greedy, longest match, the **farthest** one of that length, distance 2-4096. 109 files went through the first
+    game's tool instead (nearest, distance 4-4096). All 4,862 streams come back identical. Two files,
+    `2d/mv/s07/KNC_06/obj_s.NCGR_` and `KNC_08_BD/obj_s.NCGR_`, have leftover bytes behind the stream, which nothing reads.
+  - LZO: LZO1X-999 of the standard LZO library at level 9 (verified once with lzo 2.10 built from its C source: all 15,702
+    identical). `python-lzo` stops at level 8, also when asked for 9: identical for 14,666 files, 5,285 bytes more in all
+    for the other 1,036. The build keeps the stored bytes of a file whose content didn't change, so this never matters
+    for untouched files, and edited ones only need a valid stream.
 
 ## File types
 | Files | What |

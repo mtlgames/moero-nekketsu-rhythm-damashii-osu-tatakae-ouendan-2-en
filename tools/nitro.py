@@ -4,7 +4,7 @@
   python -X utf8 tools/nitro.py render [--src work/unpacked] [--out work/gfx/survey]
   python -X utf8 tools/nitro.py models [--src work/unpacked] [--out work/gfx/models]     textures inside .nsbmd files
 
-Files whose extension ends in `_` are compressed whole (`1OZL` = LZO1X, needs `pip install lzallright`; the rest LZ10);
+Files whose extension ends in `_` are compressed whole (`1OZL` = LZO1X, needs `pip install python-lzo`; the rest LZ10);
 they are unpacked decompressed under the same name. arm9.bin is BLZ-compressed ("backwards LZ"); unpack writes the
 decompressed image as arm9_dec.bin and each ARM9 overlay as overlayN_dec.bin.
 
@@ -53,9 +53,9 @@ def rom_names(rom):
 def expand(data):
     """Decompress one `*_` file: `1OZL`, u32 size, u32 packed size, LZO1X stream; or a bare LZ10 stream."""
     if data[:4] == b"1OZL":
-        from lzallright import LZOCompressor
+        import lzo
         size, packed = struct.unpack_from("<II", data, 4)
-        out = LZOCompressor.decompress(data[12:12 + packed], size)
+        out = lzo.decompress(data[12:12 + packed], False, size)
         if len(out) != size or len(data) != 12 + packed:
             raise ValueError("1OZL header does not match its stream")
         return out

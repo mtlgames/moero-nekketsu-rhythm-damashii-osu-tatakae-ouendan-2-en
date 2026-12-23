@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `python tools/skill.py` prints its folder). Read its SKILL.md before ROM, text or QA work. `"$(python tools/skill.py)"` works in bash and PowerShell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Fresh clone: `git config core.hooksPath tools/hooks`; `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-5` (and `xdelta3`)
+- Fresh clone: `python -m pip install ndspy python-lzo numpy pillow pytest`; `git config core.hooksPath tools/hooks`; `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-5` (and `xdelta3`)
 - Build:    `python -X utf8 tools/build.py`        -> build/osu-tatakae-ouendan-2_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/osu-tatakae-ouendan-2_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`

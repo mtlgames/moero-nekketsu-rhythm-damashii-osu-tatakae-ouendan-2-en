@@ -12,7 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| `files.md` | layout, overlays, free space, compression (LZO, LZ10, BLZ), file types, Download Play children | verified, guesses marked |
+| `files.md` | layout, overlays, free space, compression (LZO, LZ10, BLZ) and its encoders, file types, Download Play children | verified by `tests/test_identity.py`, guesses marked |
 | `text.md` | the few real strings (banner, Download Play titles), the font | verified, limits are guesses |
 | `graphics.md` | the graphics-text survey and inventory, picture formats, movie scripts | verified, except texture formats and widths |
 | `screens.md` | screen numbers and manager, game state, save file, play lists and the movie player | verified by `tools/debug/check.py`, guesses marked |
