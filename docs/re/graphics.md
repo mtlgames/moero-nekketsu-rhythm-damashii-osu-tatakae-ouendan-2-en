@@ -40,9 +40,9 @@ What it does not guarantee:
   0x10 / 0x100010 / 0x200010 = 1D 32K / 64K / 128K). The mapping field in many NCERs is junk (0x12FDE4).
 - An `NCLR` with a `PMCP` chunk holds only some palette slots; the chunk lists which.
 - **Textures** (`data/3d`): raw pixels with no header. Format and width are **guessed** by `render_texture()` from the colour
-  count and from how alike neighbouring rows are. In the first game 12 of 137 such guesses were wrong; its
-  `tools/debug/texlog.lua` logged the real ones from the game's loader. Do the same here once the debug warp exists
-  (phase 2), before any texture is redrawn (phase 4).
+  count and from how alike neighbouring rows are. `script/textures.tsv` has the real ones for the 119 textures some debug
+  scene loads, logged from the game's loader (`tools/debug/texlog.lua`, `textures.py`); three rows say `fits` = no (the
+  file is not the size the format asks for). Of the 116 others, 12 had been guessed with the wrong size. The remaining 136 textures are still guesses. Use the table before redrawing a texture.
 - **Model textures** (`.nsbmd`, TEX0 block): these do carry format, size and name; the palette is matched by name
   (verified by eye: faces, clothes and signs look right).
 - Files that go together are named by the `.omv` scripts for movies, and by name elsewhere.

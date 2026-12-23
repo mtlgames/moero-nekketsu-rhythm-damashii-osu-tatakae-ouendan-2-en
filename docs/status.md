@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started. Phase 1 (recon) passed 2026-12-23: `python -X utf8 -m pytest -q tests/test_recon.py`
-  exits 0.
+- **Phase:** 3. Identity build, not started. Phase 2 (debug tool) passed 2026-12-23: `python -X utf8 tools/debug/check.py`
+  exits 0 (about 4 minutes with 10 emulators).
 - **Done:**
   - Phase 0: repo, build, check, emulator. `tools/build.py` still writes the original image unchanged: it copies, it does
     not unpack and repack (that is phase 3).
@@ -12,12 +12,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     the files that hold them. `tools/nitro.py` unpacks the ROM and draws every picture (needs `pip install lzallright`).
   - Earlier patches: three web searches found none, only an English menu guide
     (https://www.engadget.com/2007/05/18/english-guide-to-ouendan-2-menus/).
-- **Next:** phase 2, a warp to every screen, and a viewer for any movie shot.
-  - The first game's repo, `../osu-tatakae-ouendan-en`, has finished its phases 2-4 on the same engine. Start from its
-    `docs/re/screens.md` and `tools/debug/` (`warp.lua`, `view.py`, `save.py`, `check.py`, `scenes.tsv`). Read and copy, never
-    edit that repo. Its addresses don't fit here: this game has 7 overlays in two RAM slots (`docs/re/files.md`), so a
-    warp must also let the game load the right overlay.
-  - Log the real texture formats and widths from the game's loader (its `texlog.lua`): ours are guesses.
+  - Phase 2: `tools/debug/` warps from a cold boot to 221 scenes (`scenes.tsv`), shows any of the 2,078 movie shots in the
+    game's own player (`view.py`; this is the string viewer, all text is in pictures), and writes save files (`save.py`; a
+    fresh one is byte-identical to the game's). How it works: `docs/re/screens.md`.
+  - `script/textures.tsv`: real format and size of 119 of the 255 loose textures, logged from the game.
+- **Not covered by the debug tool:** screen 0x3 never comes up; wireless screens run with made-up players, so the versus song
+  list stays hidden; 136 textures were loaded by no scene (many belong to the play field, the other stages' result
+  thumbnails and wireless play). Check those pictures in the files.
+- **Next:** phase 3, unpack and repack the ROM byte for byte.
+  - The first game's repo, `../osu-tatakae-ouendan-en`, has finished its phases 2-4 on the same engine: start from its
+    `tools/ndsimage.py` and its identity test. Read and copy, never edit that repo.
 - **Later phases, already known:**
   - Phase 3: LZ10 and BLZ encoders that reproduce the original exactly exist in the first game's `tools/ndsimage.py`. The LZO
     files (15,702 of them) are new here. If their encoder can't be matched, keep every untouched file's stored bytes and
