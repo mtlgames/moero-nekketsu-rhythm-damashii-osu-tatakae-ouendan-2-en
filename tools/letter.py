@@ -18,7 +18,9 @@ drawn alike. Places are x,y,w,h in the PNG that `gfx.py extract` writes.
                               `@patch` last = rebuilt from matching pieces of the art around it (drawn or patterned art);
                               the usual choice for effects over art: `#000000/#ffffff+1@patch`
   copy   x,y,w,h,sx,sy        copy w x h from sx,sy to x,y, for patterned art
-  poly   x,y,x,y..  #rrggbb   paint the area between these points (two points: a line), for art the lettering had covered
+  join   rect  name          the art behind black and red lettering, from all pictures with a `join` of this name: they share
+                              one drawing, and where one has a letter another shows the art
+  poly   x,y,x,y..  #rrggbb  paint the area between these points (two points: a line), for art the lettering had covered
   text   rect  style  text    centred in the rectangle; `\\n` breaks the line, otherwise it wraps at spaces. Text that does
                               not fit the rectangle at the smallest size is an error.
   cell   n,x,y,w,h,px,py      sprites only: cell n gets a box of w x h at x,y from its centre, drawn at px,py of the picture
@@ -43,6 +45,7 @@ from PIL import Image, ImageColor, ImageDraw, ImageFont
 
 import gfx
 import insert
+import kept
 from gfx import REPO, DoesNotFit
 
 LETTERS = REPO / "gfx/letters"
@@ -61,7 +64,7 @@ STYLES = {
     "narrow": Style("MouseMemoirs-Regular.ttf", "14-16", 0.95),  # columns under about 45 pixels
     "sfx": Style("Bangers-Regular.ttf", "18-48", 0.95),  # below 18 pixels it fills in: use bubble
 }
-WHERE = {"clear": 4, "rows": 4, "fill": 4, "heal": 4, "text": 4, "copy": 6, "cell": 7}  # numbers under `where`
+WHERE = {"clear": 4, "join": 4,"rows": 4, "fill": 4, "heal": 4, "text": 4, "copy": 6, "cell": 7}  # numbers under `where`
 
 
 class Op(NamedTuple):
@@ -88,6 +91,11 @@ def operations():
             if cols[0] not in ids or not (count >= 4 and count % 2 == 0 if cols[1:2] == ["poly"] else count and count == WHERE.get(cols[1])):
                 sys.exit(f"{where}: not `id  op  where  style  text` with an id of script/graphics.tsv")
             out[cols[0]].append(Op(cols[0], cols[1], tuple(int(v) for v in cols[2].split(",")), cols[3], cols[4], where))
+    joined = collections.defaultdict(list)
+    for op in (op for ops in out.values() for op in ops if op.op == "join"):
+        joined[op.style].append(op.id)
+    for ops in out.values():  # from here on the style is the list of the pictures
+        ops[:] = [op._replace(style=",".join(sorted(set(joined[op.style])))) if op.op == "join" else op for op in ops]
     return out
 
 
@@ -224,10 +232,7 @@ def _draw_text(im, op):
         paint = Image.fromarray(px, "RGBA")
     layer = Image.new("RGBA", im.size, (0, 0, 0, 0))
     if edge:
-        layer.paste(Image.new("RGBA", im.size, outline), (0, 0), rim)
-        solid = np.array(layer)
-        solid[..., 3] = np.array(rim)
-        layer = Image.fromarray(solid, "RGBA")
+        layer = Image.merge("RGBA", (*Image.new("RGB", im.size, outline).split(), rim))
         layer.alpha_composite(Image.merge("RGBA", (*paint.split()[:3], ink)))
     else:
         layer = Image.merge("RGBA", (*paint.split()[:3], ink))
@@ -404,6 +409,26 @@ def _heal(im, rect, style):
     im.paste(Image.fromarray(whole, "RGBA"))
 
 
+def _join(op):
+    """The art the pictures op.style share in this rectangle: of each pixel the middle one of those without a letter."""
+    x, y, w, h = op.where
+    parts = []
+    for pic in (p for p in gfx.pictures() if p.copy == "1" and p.id in op.style.split(",")):
+        px, colours = gfx.decode(pic)
+        parts.append(colours[px][y:y + h, x:x + w, :3].astype(int))
+    parts = np.stack(parts)
+    ink = (parts.sum(-1) < 520) |(parts[..., 0] - parts[..., 1] > 25)
+    order = np.argsort(np.where(ink, 1 << 20, parts.sum(-1)), 0)  # a real pixel of one picture, never a mix of two
+    middle = np.take_along_axis(order, np.maximum((~ink).sum(0)[None] - 1, 0) // 2, 0)
+    out = np.take_along_axis(parts, middle[..., None], 0)[0].astype(np.uint8)
+    never = ink.all(0)
+    if never.mean() > 0.03:
+        raise DoesNotFit(f"{op.line}: {never.sum()} pixels have a letter in every picture")
+    if never.any():
+        out[never] = _patch(out, never, ~never)[never]
+    return Image.fromarray(out, "RGB").convert("RGBA")
+
+
 def _edge_colour(im, rect):
     a = np.array(im)[rect[1]:rect[1] + rect[3], rect[0]:rect[0] + rect[2]]
     ring = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]])
@@ -436,6 +461,8 @@ def letter(pic, ops):
         elif op.op == "copy":
             x, y, bw, bh, sx, sy = op.where
             im.paste(im.crop((sx, sy, sx + bw, sy + bh)), (x, y))
+        elif op.op == "join":
+            im.paste(_join(op), op.where[:2])
         elif op.op == "poly":
             if len(op.where) == 4:
                 ImageDraw.Draw(im).line(op.where, fill=op.style)
@@ -517,12 +544,34 @@ def _job(job):
         return None, f"{job[0].png}: {e}"
 
 
+def _place(job):
+    """Where the finished picture of this job is kept."""
+    pic, ops = job
+    names = dict.fromkeys((pic.map, pic.file, pic.palette, pic.more))
+    return kept.path("lettered", pic, [op[:5] for op in ops], *(gfx.read(n) for n in names if (gfx.SRC / n).is_file()))
+
+
 def edits(ids=None):
-    """{(kind, map, tiles): picture} for insert(), and what went wrong."""
+    """{(kind, map, tiles): picture} for insert(), and what went wrong. Only pictures that changed are drawn again."""
     ops = operations()
     jobs = [(p, ops[p.id]) for p in gfx.pictures() if p.id in ops and (not ids or p.id in ids)]
-    done = gfx.for_all(_job, jobs) if len(jobs) > 100 else [_job(j) for j in jobs]
-    return ({(p.kind, p.map, p.tiles): new for (p, _), (new, e) in zip(jobs, done) if not e}, [e for _, e in done if e])
+    out, bad, todo = {}, [], []
+    for job in jobs:
+        place = _place(job)
+        have = kept.load(place)
+        if have is None:
+            todo.append((job, place))
+        else:
+            out[job[0]] = insert.Boxes(have["px"], [tuple(b) for b in have["boxes"].tolist()]) if len(have["boxes"]) else have["px"]
+    again = [job for job, _ in todo]
+    for (job, place), (new, error) in zip(todo, gfx.for_all(_job, again) if len(again) > 100 else map(_job, again)):
+        if error:
+            bad.append(error)
+            continue
+        out[job[0]] = new
+        px, boxes = new if isinstance(new, insert.Boxes) else (new, [])
+        kept.save(place, px=px, boxes=np.array(boxes, int))
+    return {(p.kind, p.map, p.tiles): out[p] for p, _ in jobs if p in out}, bad
 
 
 def main():

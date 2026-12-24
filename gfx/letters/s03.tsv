@@ -9,7 +9,7 @@ id	op	where	style	text
 2d/mv/s03/OP_01_02/obj_m.cells	fill	106,36,13,35	#ffffff	-
 2d/mv/s03/OP_01_02/obj_m.cells	fill	119,35,14,58	#ffffff	-
 2d/mv/s03/OP_01_02/obj_m.cells	text	20,36,46,36	bubble:14	Boss!
-2d/mv/s03/OP_01_02/obj_m.cells	text	89,30,56,76	bubble:11-13	What're ya sighin' for, lad!?
+2d/mv/s03/OP_01_02/obj_m.cells	text	85,30,56,76	bubble:11-13	What're ya sighin' for, lad!?
 2d/mv/s03/OP_01_02/obj_m.cells	cell	3,-28,-2,72,48,0,160	-	-
 2d/mv/s03/OP_01_02/obj_m.cells	text	2,162,68,44	sfx:18-26:#ff90ff>#9000d0:#000000::2:14	GYAH!
 2d/mv/s03/OP_01_02/bg1_ma.screen	poly	112,11,148,11,132,64,112,64,112,48,118,32,109,26,114,18	#ff0000	-
@@ -50,7 +50,7 @@ id	op	where	style	text
 2d/mv/s03/OP_03_04/obj_s.cells	text	76,218,48,60	narrow:11-13	So perfectly rooound...
 2d/mv/s03/OP_03_04/obj_s.cells	text	158,243,56,28	bubble:12	Handsome!
 2d/mv/s03/OP_03_04/obj_m.cells	fill	36,4,10,61	#ffffff	-
-2d/mv/s03/OP_03_04/obj_m.cells	text	29,12,26,52	narrow:11	That's right...
+2d/mv/s03/OP_03_04/obj_m.cells	text	29,9,26,52	narrow:11	That's right...
 2d/mv/s03/OP_03_04/obj_m.cells	cell	1,0,-61,64,48,0,100	-	-
 2d/mv/s03/OP_03_04/obj_m.cells	text	2,102,60,44	sfx:18-22:#000000:#ffffff::2:-30	SNIFF
 2d/mv/s03/OP_03_04/bg1_m.screen	fill	8,25,13,47	#ffffff	-
@@ -79,7 +79,7 @@ id	op	where	style	text
 2d/mv/s03/OP_05_06/obj_s.cells	fill	240,15,9,13	#ffffff	-
 2d/mv/s03/OP_05_06/obj_s.cells	fill	236,13,9,15	#ffffff	-
 2d/mv/s03/OP_05_06/obj_s.cells	fill	213,80,9,14	#ffffff	-
-2d/mv/s03/OP_05_06/obj_s.cells	text	10,8,34,88	narrow:12	Blasted\nfool!!\nCall\nyourself\na man!?
+2d/mv/s03/OP_05_06/obj_s.cells	text	11,5,34,88	narrow:12	Blasted\nfool!!\nCall\nyourself\na man!?
 2d/mv/s03/OP_05_06/obj_s.cells	text	205,14,46,80	narrow:11-14	So yer a bit hairy! That's all it is!
 2d/mv/s03/OP_05_06/obj_s.cells	cell	1,0,-52,96,56,0,200	-	-
 2d/mv/s03/OP_05_06/obj_s.cells	text	2,202,92,52	sfx:22-32:#ffd000>#ff2000:#000000::3:-10	GLARE!
@@ -207,7 +207,7 @@ id	op	where	style	text
 2d/mv/s03/KNA_04_BD/bg3_s.screen	heal	3,0,44,48	#ff0000~120/#ffffff~70+2@patch	-
 2d/mv/s03/KNA_04_BD/bg3_s.screen	fill	128,114,126,23	#ffffff	-
 2d/mv/s03/KNA_04_BD/bg3_s.screen	text	2,4,58,30	sfx:16-22:#ff0000:#ffffff::2:-15	GASP
-2d/mv/s03/KNA_04_BD/bg3_s.screen	text	112,108,128,32	bubble:11-13	NOW I'VE DONE IT!!!!!!
+2d/mv/s03/KNA_04_BD/bg3_s.screen	text	115,108,128,32	bubble:11-12	NOW I'VE DONE IT!!!!!!
 2d/mv/s03/KNA_04_GD/bg2_s.screen	fill	0,0,72,116	-	-
 2d/mv/s03/KNA_04_GD/bg2_s.screen	text	0,30,64,56	sfx:16-22:#ffff00>#ff2000:#000000::2:-30	CHOMP\nCHOMP
 2d/mv/s03/KNA_04_GD/bg3_s.screen	fill	31,3,15,94	#ffffff	-
@@ -234,7 +234,7 @@ id	op	where	style	text
 2d/mv/s03/KNA_05_GD/obj_s.cells	fill	297,17,16,114	#ffffff	-
 2d/mv/s03/KNA_05_GD/obj_s.cells	fill	317,17,16,125	#ffffff	-
 2d/mv/s03/KNA_05_GD/obj_s.cells	text	0,6,42,66	narrow:11-13	I'm glad, too!!
-2d/mv/s03/KNA_05_GD/obj_s.cells	text	93,20,52,100	bubble:11-13	I'm so glad you like it!
+2d/mv/s03/KNA_05_GD/obj_s.cells	text	91,20,52,100	bubble:11-13	I'm so glad you like it!
 2d/mv/s03/KNA_05_GD/obj_s.cells	cell	2,-27,-16,64,32,0,200	-	-
 2d/mv/s03/KNA_05_GD/obj_s.cells	text	2,202,60,28	sfx:12-14:#000000:#ffffff::2:-12	RUSTLE
 2d/mv/s03/KNA_05_GD/obj_s.cells	text	189,28,42,44	narrow:11-12	HOO-\nWEE!
@@ -305,7 +305,7 @@ id	op	where	style	text
 2d/mv/s03/KNB_06/bg1_s.screen	fill	20,101,14,18	#ffffff	-
 2d/mv/s03/KNB_06/bg1_s.screen	fill	27,84,9,16	#ffffff	-
 2d/mv/s03/KNB_06/bg1_s.screen	fill	39,27,21,38	#ffffff	-
-2d/mv/s03/KNB_06/bg1_s.screen	text	7,38,56,78	bubble:11-13	Shall we sit down for a bit?
+2d/mv/s03/KNB_06/bg1_s.screen	text	9,38,56,78	bubble:11-13	Shall we sit down for a bit?
 2d/mv/s03/KNB_06/bg2_s.screen	fill	0,0,32,56	-	-
 2d/mv/s03/KNB_06/bg2_s.screen	text	0,0,32,56	narrow:11:#000000:#ffffff::2	Here's yer chance!
 2d/mv/s03/KNC_01/bg1_s.screen	fill	14,13,16,16	#ffffff	-
@@ -343,7 +343,7 @@ id	op	where	style	text
 2d/mv/s03/KNC_04_GD/obj_s.cells	fill	29,3,18,94	#ffffff	-
 2d/mv/s03/KNC_04_GD/obj_s.cells	fill	134,8,19,87	#ffffff	-
 2d/mv/s03/KNC_04_GD/obj_s.cells	fill	154,8,18,71	#ffffff	-
-2d/mv/s03/KNC_04_GD/obj_s.cells	text	12,26,50,60	narrow:11-13	Kumi-chan, you're...
+2d/mv/s03/KNC_04_GD/obj_s.cells	text	12,30,50,60	narrow:11-13	Kumi-chan, you're...
 2d/mv/s03/KNC_04_GD/obj_s.cells	text	124,28,50,56	narrow:11-13	...so beautiful!
 2d/mv/s03/KNC_05_BD/bg0_s.screen	fill	13,17,14,51	#ffffff	-
 2d/mv/s03/KNC_05_BD/bg0_s.screen	fill	28,17,14,38	#ffffff	-
@@ -453,7 +453,7 @@ id	op	where	style	text
 2d/mv/s03/PLC_NL/bg2_s.screen	fill	0,0,112,162	-	-
 2d/mv/s03/PLC_NL/bg2_s.screen	text	-24,52,160,44	sfx:22-30:#ffc0ff>#9000e0:#000000::3:-58	GRAAAWRRR
 2d/mv/s03/ED_01/bg1_s.screen	fill	44,26,20,111	#ffffff	-
-2d/mv/s03/ED_01/bg1_s.screen	text	24,46,44,60	narrow:11-13	Kumi-chan!
+2d/mv/s03/ED_01/bg1_s.screen	text	25,45,44,60	narrow:11-13	Kumi-chan!
 2d/mv/s03/ED_02/obj_s.cells	fill	27,17,20,89	#ffffff	-
 2d/mv/s03/ED_02/obj_s.cells	text	16,30,52,62	bubble:13-14	Goro-san...
 2d/mv/s03/ED_03/obj_s.cells	fill	7,10,15,67	#ffffff	-
@@ -480,7 +480,7 @@ id	op	where	style	text
 2d/mv/s03/ED_06_B/obj_s.cells	fill	34,37,16,15	#ffffff	-
 2d/mv/s03/ED_06_B/obj_s.cells	fill	34,52,5,15	#ffffff	-
 2d/mv/s03/ED_06_B/obj_s.cells	fill	38,52,12,15	#ffffff	-
-2d/mv/s03/ED_06_B/obj_s.cells	text	14,20,48,72	narrow:11-13	Just don't transform in public, okay?
+2d/mv/s03/ED_06_B/obj_s.cells	text	12,20,48,72	narrow:11-13	Just don't transform in public, okay?
 2d/mv/s03/ED_06_B/obj_s.cells	cell	1,-32,-45,56,32,0,130	-	-
 2d/mv/s03/ED_06_B/obj_s.cells	text	2,132,52,28	sfx:14-18:#000000:#ffffff::2:-15	GRRR
 2d/mv/s03/ED_06_G/obj_s.cells	fill	16,12,14,24	#ffffff	-
@@ -557,7 +557,7 @@ id	op	where	style	text
 2d/mv/s03/OV_02/bg4_s.screen	poly	67,90,56,92	#000008	-
 2d/mv/s03/OV_02/bg4_s.screen	poly	56,92,34,91	#000008	-
 2d/mv/s03/OV_02/bg4_s.screen	poly	34,91,28,87	#000008	-
-2d/mv/s03/OV_02/bg4_s.screen	text	34,77,42,16	bubble:12-14	ZOO
+2d/mv/s03/OV_02/bg4_s.screen	text	34,77,42,16	bubble:12-13	ZOO
 2d/mv/s03/OP_01_02/obj_s.cells	cell	1,-9,0,56,80,80,200	-	-
 2d/mv/s03/OP_01_02/obj_s.cells	text	82,202,52,76	bubble:12:#000000:#ffffff::2	Sigh...\nShe's so cute...
 2d/mv/s03/KNB_03/obj_s.cells	cell	0,0,-90,64,96,0,140	-	-
@@ -599,4 +599,7 @@ id	op	where	style	text
 2d/mv/s03/OP_03_04/bg0mb.screen	fill	109,4,6,14	#ffffff	-
 2d/mv/s03/OP_03_04/bg0mb.screen	fill	111,8,12,36	#ffffff	-
 2d/mv/s03/OP_03_04/bg0mb.screen	fill	121,4,34,56	#ffffff	-
+2d/mv/s03/OP_03_04/bg0mb.screen	fill	110,27,1,7	#ffffff	-
+2d/mv/s03/OP_03_04/bg0mb.screen	fill	110,18,1,2	#ffffff	-
+2d/mv/s03/OP_03_04/bg0mb.screen	fill	110,23,1,2	#ffffff	-
 2d/mv/s03/OP_03_04/bg0mb.screen	text	110,5,46,58	narrow:11-13	So that's it, lad. Yer a werewolf!

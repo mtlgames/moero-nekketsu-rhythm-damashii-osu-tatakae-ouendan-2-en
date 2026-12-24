@@ -855,8 +855,8 @@ id	scene	shot	jp	en
 2d/mv/s08/KNC_02/bg1_s.screen	s08	s08/KNC_02 0-189	先生がお風呂に/入るから	...stoke that fire, indeed!
 2d/mv/s08/KNC_02/bg2_s.screen	s08	s08/KNC_02 0-189	ガンガン焚く/ざーすよ!	The master is getting in the bath, so...
 2d/mv/s08/KNC_03/bg3_s.screen	s08	s08/KNC_03 0-3	合点!	You got it!
-2d/mv/s08/KNC_04_GD/bg3_s.screen	s08	s08/KNC_04_GD 0-195	まさに	This is pure...
-2d/mv/s08/KNC_04_GD/bg2_s.screen	s08	s08/KNC_04_GD 6-12	至福!	...BLISS!
+2d/mv/s08/KNC_04_GD/bg3_s.screen	s08	s08/KNC_04_GD 0-195	まさに	Ahhh...
+2d/mv/s08/KNC_04_GD/bg2_s.screen	s08	s08/KNC_04_GD 6-12	至福!	BLISS!
 2d/mv/s08/KNC_04_BD/bg1_s.screen	s08	s08/KNC_04_BD 0-195	熱湯/ビッグバン!!	A boiling water Big Bang!!
 2d/mv/s08/KNC_04_BD/bg2_s.screen	s08	s08/KNC_04_BD 0-6	ゴボ	BLUB
 2d/mv/s08/KNC_04_BD/obj_s.cells	s08	s08/KNC_04_BD 0-195	あぢ~~~ | ドーン	HOT HOT HOOOT! | BOOM

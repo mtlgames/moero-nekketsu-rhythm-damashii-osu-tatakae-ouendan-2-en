@@ -9,7 +9,7 @@ id	op	where	style	text
 2d/mv/m05/KNA_04_B/bg2_s.screen	fill	18,8,35,65	#ffffff	-
 2d/mv/m05/KNA_04_B/bg2_s.screen	text	1,12,57,56	bubble:11-17	ROYAL JUMP!
 2d/mv/m05/KNB_04_A/bg3_s.screen	fill	19,18,17,78	#ffffff	-
-2d/mv/m05/KNB_04_A/bg3_s.screen	text	1,12,47,56	bubble:11-17	I am a SWAN!!
+2d/mv/m05/KNB_04_A/bg3_s.screen	text	1,16,47,56	bubble:11-17	I am a SWAN!!
 2d/mv/m05/KNB_04_B/bg3_s.screen	fill	21,5,28,52	#ffffff	-
 2d/mv/m05/KNB_04_B/bg3_s.screen	text	17,2,36,55	narrow:11-16	ROYAL SPIN!!
 2d/mv/m05/KNC_04_A/bg2_s.screen	fill	25,5,20,71	#ffffff	-

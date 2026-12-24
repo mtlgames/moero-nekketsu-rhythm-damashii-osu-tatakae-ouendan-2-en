@@ -193,8 +193,8 @@ id	op	where	style	text
 2d/mv/m03/ED_05_E/bg2_s.screen	fill	197,2,42,82	#ffffff	-
 2d/mv/m03/ED_05_E/bg2_s.screen	fill	200,82,11,12	#ffffff	-
 2d/mv/m03/ED_05_E/bg2_s.screen	fill	205,89,6,6	#ffffff	-
-2d/mv/m03/ED_05_E/bg2_s.screen	text	7,52,40,92	narrow:11-12	Whoa! They've both gone down at once!!
-2d/mv/m03/ED_05_E/bg2_s.screen	text	188,10,56,82	narrow:11-14::::o	It looks like this match can't go on!
+2d/mv/m03/ED_05_E/bg2_s.screen	text	6,51,40,92	narrow:11-12	Whoa! They've both gone down at once!!
+2d/mv/m03/ED_05_E/bg2_s.screen	text	190,10,56,82	narrow:11-14::::o	It looks like this match can't go on!
 2d/mv/m03/ED_05_E/bg5_s.screen	fill	28,11,31,97	#ffffff	-
 2d/mv/m03/ED_05_E/bg5_s.screen	fill	33,105,7,6	#ffffff	-
 2d/mv/m03/ED_05_E/bg5_s.screen	text	21,16,40,96	narrow:11-13	And so, we'll settle this next time!
@@ -269,6 +269,7 @@ id	op	where	style	text
 2d/mv/m03/IN_03_A/obj_s.cells	fill	56,165,7,11	#ffffff	-
 2d/mv/m03/IN_03_A/obj_s.cells	fill	51,175,15,86	#ffffff	-
 2d/mv/m03/IN_03_A/obj_s.cells	fill	23,252,15,15	#ffffff	-
+2d/mv/m03/IN_03_A/obj_s.cells	fill	63,170,1,2	#ffffff	-
 2d/mv/m03/IN_03_A/obj_s.cells	text	8,169,57,94	narrow:14	Her trademark: a solid gold racket! The celeb of celebs, Ageha Hanazono!!
 2d/mv/m03/IN_03_B/obj_s.cells	cell	0,-64,-63,112,144,0,144	-	-
 2d/mv/m03/IN_03_B/obj_s.cells	copy	0,144,64,64,232,0	-	-
@@ -311,7 +312,7 @@ id	op	where	style	text
 2d/mv/m03/KNA_01/obj_s.cells	copy	56,176,16,16,56,64	-	-
 2d/mv/m03/KNA_01/obj_s.cells	fill	26,129,18,70	#ffffff	-
 2d/mv/m03/KNA_01/obj_s.cells	fill	32,196,6,6	#ffffff	-
-2d/mv/m03/KNA_01/obj_s.cells	text	22,156,27,23	narrow:14	Here I come!
+2d/mv/m03/KNA_01/obj_s.cells	text	22,158,27,23	narrow:14	Here I come!
 2d/mv/m03/KNA_02/obj_s.cells	cell	2,-20,-4,88,72,0,668	-	-
 2d/mv/m03/KNA_02/obj_s.cells	text	6,682,76,40	sfx:18-26:#ffff60>#ff2000:#000000::2:-35	THWACK
 2d/mv/m03/KNA_04_A/obj_s.cells	cell	0,0,-90,72,96,0,96	-	-
@@ -358,7 +359,7 @@ id	op	where	style	text
 2d/mv/m03/KNA_05_ABD/obj_s.cells	copy	64,168,16,32,64,24	-	-
 2d/mv/m03/KNA_05_ABD/obj_s.cells	fill	29,165,31,91	#ffffff	-
 2d/mv/m03/KNA_05_ABD/obj_s.cells	fill	34,253,6,15	#ffffff	-
-2d/mv/m03/KNA_05_ABD/obj_s.cells	text	21,181,45,44	bubble:14	That look becomes you!
+2d/mv/m03/KNA_05_ABD/obj_s.cells	text	19,185,45,44	bubble:14	That look becomes you!
 2d/mv/m03/KNA_05_ABD/obj_s.cells	cell	1,-40,-64,80,144,80,144	-	-
 2d/mv/m03/KNA_05_ABD/obj_s.cells	copy	80,200,64,64,420,56	-	-
 2d/mv/m03/KNA_05_ABD/obj_s.cells	copy	80,144,64,64,252,0	-	-
@@ -467,7 +468,7 @@ id	op	where	style	text
 2d/mv/m03/KNB_05_E/obj_s.cells	copy	106,104,1,104,99,104	-	-
 2d/mv/m03/KNB_05_E/obj_s.cells	copy	107,104,1,104,99,104	-	-
 2d/mv/m03/KNB_05_E/obj_s.cells	fill	83,127,17,60	#ffffff	-
-2d/mv/m03/KNB_05_E/obj_s.cells	text	76,142,37,23	narrow:12	We're impressed!
+2d/mv/m03/KNB_05_E/obj_s.cells	text	77,138,37,23	narrow:12	We're impressed!
 2d/mv/m03/KNB_06/obj_s.cells	cell	0,0,0,64,104,0,104	-	-
 2d/mv/m03/KNB_06/obj_s.cells	copy	0,104,64,64,68,0	-	-
 2d/mv/m03/KNB_06/obj_s.cells	copy	0,144,64,64,0,40	-	-

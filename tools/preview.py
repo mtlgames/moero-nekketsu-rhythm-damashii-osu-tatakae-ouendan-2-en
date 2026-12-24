@@ -32,6 +32,7 @@ sys.path.append(str(HERE / "debug"))
 import build  # noqa: E402
 import gfx  # noqa: E402
 import insert  # noqa: E402
+import kept  # noqa: E402
 import letter  # noqa: E402
 import movies  # noqa: E402
 import omv  # noqa: E402
@@ -183,8 +184,18 @@ def pairs(parts=()):
     done, bad = letter.edits(ids)
     jobs = [(pic, new, text[pic.id]) for pic in gfx.pictures()
             if (new := done.get((pic.kind, pic.map, pic.tiles))) is not None]
+    code = [(HERE / f"{n}.py").read_bytes() for n in ("preview", "story")]
+    places = [kept.path("pairs", *code, pic, *(new if isinstance(new, insert.Boxes) else (new, None)), sorted(row.items()),
+                        *(gfx.read(n) for n in dict.fromkeys((pic.map, pic.file, pic.palette)) if (gfx.SRC / n).is_file()))
+              for pic, new, row in jobs]
+    have = [kept.load(p) for p in places]
+    todo = [i for i, h in enumerate(have) if h is None]
+    again = [jobs[i] for i in todo]
+    for i, (same, png) in zip(todo, gfx.for_all(_pair, again) if len(again) > 100 else map(_pair, again)):
+        have[i] = {"same": np.frombuffer(same, np.uint8), "png": np.frombuffer(png, np.uint8)}
+        kept.save(places[i], **have[i])
     seen, names = set(), set()
-    for (pic, _, _), (same, png) in zip(jobs, gfx.for_all(_pair, jobs)):
+    for (pic, _, _), (same, png) in zip(jobs, ((h["same"].tobytes(), h["png"].tobytes()) for h in have)):
         if same in seen:
             continue
         seen.add(same)

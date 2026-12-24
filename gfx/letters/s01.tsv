@@ -11,12 +11,13 @@ id	op	where	style	text
 2d/mv/s01/OP_01_02/obj_s.cells	cell	2,0,-66,64,56,0,192	-	-
 2d/mv/s01/OP_01_02/obj_s.cells	text	0,194,64,54	narrow:12-14:#000000:#ffffff:lt	Tsuyoshi\nHanada (24)\nCurrently\njob hunting
 2d/mv/s01/OP_01_02/obj_s.cells	fill	250,15,31,114	#ffffff	-
+2d/mv/s01/OP_01_02/obj_s.cells	fill	280,129,1,1	#ffffff	-
 2d/mv/s01/OP_01_02/obj_s.cells	text	243,20,44,110	bubble:12-14	Where's\nmy\nform!?
 2d/mv/s01/OP_01_02/obj_s.cells	fill	264,124,16,12	#ffffff	-
 2d/mv/s01/OP_01_02/obj_s.cells	fill	32,74,14,9	#ffffff	-
 2d/mv/s01/OP_01_02/bg1_s.screen	fill	117,11,16,55	#ffffff	-
 2d/mv/s01/OP_01_02/bg1_s.screen	fill	17,14,14,61	#ffffff	-
-2d/mv/s01/OP_01_02/bg1_s.screen	text	8,30,34,22	narrow:11	Resume!
+2d/mv/s01/OP_01_02/bg1_s.screen	text	7,31,34,22	narrow:11	Resume!
 2d/mv/s01/OP_01_02/bg1_s.screen	text	108,30,33,22	narrow:9	Brochure!
 2d/mv/s01/OP_01_02/bg1_s.screen	heal	45,10,21,30	#000000~200/#ffffff~90+1	-
 2d/mv/s01/OP_01_02/bg1_s.screen	text	38,13,32,20	bubble:14:#000000:#ffffff::2:-20	TOSS
@@ -96,7 +97,7 @@ id	op	where	style	text
 2d/mv/s01/OP_03_04/obj_s.cells	text	117,20,49,84	bubble:11-12	HEEEY!!\nWhat have\nyou done!?
 2d/mv/s01/OP_03_04/obj_s.cells	fill	8,94,8,8	#ffffff	-
 2d/mv/s01/OP_03_04/obj_m.cells	fill	12,9,15,28	#ffffff	-
-2d/mv/s01/OP_03_04/obj_m.cells	text	8,16,24,18	narrow:11-15	Huh?
+2d/mv/s01/OP_03_04/obj_m.cells	text	7,16,24,18	narrow:11-14	Huh?
 2d/mv/s01/OP_03_04/bg1_m.screen	fill	188,100,49,84	#ffffff	-
 2d/mv/s01/OP_03_04/bg1_m.screen	text	178,104,64,76	bubble:13-16	This is\nmy last\nchance!!
 2d/mv/s01/OP_03_04/bg1_m.screen	fill	6,101,30,83	#ffffff	-
@@ -142,7 +143,8 @@ id	op	where	style	text
 2d/mv/s01/OP_05_06/bg1_s.screen	text	115,93,44,16	narrow:13:#000000:#ffffff::2:-30	TREMBLE
 2d/mv/s01/OP_05_06/bg1_s.screen	text	107,121,44,16	narrow:13:#000000:#ffffff::2:-30	TREMBLE
 2d/mv/s01/OP_05_06/bg0_m.screen	fill	124,52,18,18	#ffffff	-
-2d/mv/s01/OP_05_06/bg0_m.screen	text	118,48,32,26	bubble:14-18	O...
+2d/mv/s01/OP_05_06/bg0_m.screen	fill	136,51,1,1	#ffffff	-
+2d/mv/s01/OP_05_06/bg0_m.screen	text	117,48,32,26	bubble:14-18	O...
 2d/mv/s01/OP_05_06/bg1_m.screen	fill	18,38,23,23	#ffffff	-
 2d/mv/s01/OP_05_06/bg1_m.screen	text	12,36,36,28	bubble:14-18	O...
 2d/mv/s01/OP_05_06/bg2_m.screen	fill	174,70,24,23	#ffffff	-
@@ -158,9 +160,11 @@ id	op	where	style	text
 2d/mv/s01/OP_05_06/bg3_m~2.screen	poly	6,13,15,12,19,28,9,28	#f8f8f8	-
 2d/mv/s01/OP_05_06/bg3_m~2.screen	heal	93,3,22,14	*@lr	-
 2d/mv/s01/OP_05_06/bg3_m~2.screen	heal	24,64,24,16	#ff6000~120/#ffb000~100/#ffff60~80+1@patch	-
+2d/mv/s01/OP_05_06/bg3_m~2.screen	heal	48,8,50,12	#ffb000~90/#ffff60~120+1	-
+2d/mv/s01/OP_05_06/bg3_m~2.screen	heal	4,22,20,14	#ffb000~100/#ffff60~120/#806000~70+1	-
 2d/mv/s01/OP_05_06/bg3_m~2.screen	text	2,8,246,58	sfx:44-64:#ffff70>#ff6800:#000000::4:6	OUENDAAAN!!
 2d/mv/s01/OP_05_06/bg3_m~2.screen	poly	164,81,184,59,199,68,181,93,174,91	#f8f8f8	-
-2d/mv/s01/OP_05_06/bg3_m~2.screen	text	162,69,40,12	narrow:11:#000000::::-48	REJECTED
+2d/mv/s01/OP_05_06/bg3_m~2.screen	text	160,69,43,14	narrow:12:#000000::::50	REJECTED
 2d/mv/s01/OP_05_06/bg3_m~2.screen	heal	220,162,32,22	#000000~150	-
 2d/mv/s01/OP_05_06/bg3_m~2.screen	fill	247,173,9,14	#f0f0f0	-
 2d/mv/s01/OP_05_06/bg3_m~2.screen	text	214,164,42,18	narrow:11-13:#000000:#ffffff::2:-12	NO GOOD
@@ -412,7 +416,7 @@ id	op	where	style	text
 2d/mv/s01/ED_02/bg1_s.screen	poly	179,95,216,88,212,113,173,114	#ffffff	-
 2d/mv/s01/ED_02/bg1_s.screen	text	173,89,42,26	narrow:11-13:#000000::::9	Hanada-\nsama
 2d/mv/s01/ED_02/bg2_s.screen	fill	22,8,34,71	#ffffff	-
-2d/mv/s01/ED_02/bg2_s.screen	text	12,16,58,60	narrow:13-15	Hanada-\nsan,\nexpress\ndelivery!
+2d/mv/s01/ED_02/bg2_s.screen	text	11,14,58,60	narrow:13-15	Hanada-\nsan,\nexpress\ndelivery!
 2d/mv/s01/ED_03/bg1_s.screen	fill	2,20,30,48	-	-
 2d/mv/s01/ED_03/bg1_s.screen	text	-12,34,58,18	bubble:12:#000000:#ffffff::2:-68	TREMBLE
 2d/mv/s01/ED_03/bg2_s.screen	fill	29,15,18,63	#ffffff	-
@@ -443,8 +447,8 @@ id	op	where	style	text
 2d/mv/s01/ED_07_B/bg0_s.screen	fill	215,4,34,63	#ffffff	-
 2d/mv/s01/ED_07_B/bg0_s.screen	text	207,8,46,54	bubble:12-15	Only\nround\none!?
 2d/mv/s01/ED_07_B/bg0_s.screen	fill	215,0,32,6	#ffffff	-
-2d/mv/s01/ED_07_B/bg0_s.screen	heal	162,4,24,50	#000000~200/#ffffff~30+1@patch	-
-2d/mv/s01/ED_07_B/bg0_s.screen	heal	174,33,12,14	*@smooth	-
+2d/mv/s01/ED_07_B/bg0_s.screen	heal	167,5,21,42	*@l	-
+2d/mv/s01/ED_07_B/bg0_s.screen	heal	176,44,10,11	#000000~200/#ffffff~30+1@l	-
 2d/mv/s01/ED_07_B/bg0_s.screen	text	160,18,42,16	bubble:12-13:#000000:#ffffff::1	Sheesh
 2d/mv/s01/ED_07_B/bg0_s.screen	heal	170,113,18,28	#000000~200/#ffffff~60+1	-
 2d/mv/s01/ED_07_B/bg0_s.screen	text	157,119,44,16	bubble:11:#000000:#ffffff::2:-70	NYAHAA

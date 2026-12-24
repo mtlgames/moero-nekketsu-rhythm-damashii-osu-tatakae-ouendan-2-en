@@ -5,6 +5,7 @@ id	op	where	style	text
 2d/mv/m04/IN_02/bg2_s.screen	fill	50,70,14,13	#ffffff	-
 2d/mv/m04/IN_02/bg2_s.screen	fill	58,0,4,2	#ffffff	-
 2d/mv/m04/IN_02/bg2_s.screen	fill	21,81,4,3	#ffffff	-
+2d/mv/m04/IN_02/bg2_s.screen	fill	30,82,2,1	#ffffff	-
 2d/mv/m04/IN_02/bg2_s.screen	text	21,6,43,78	narrow:11-16	Man shall not live by bread alone. Side dishes matter too!
 2d/mv/m04/IN_02/bg3_s.screen	fill	26,20,15,102	#ffffff	-
 2d/mv/m04/IN_02/bg3_s.screen	fill	12,20,14,67	#ffffff	-
@@ -255,7 +256,7 @@ id	op	where	style	text
 2d/mv/m04/KNC_02_A/bg2_s.screen	fill	0,0,256,40	-	-
 2d/mv/m04/KNC_02_A/bg2_s.screen	fill	0,127,256,129	-	-
 2d/mv/m04/KNC_02_A/bg2_s.screen	heal	0,41,70,22	#000000~130/#808080~90/#ffffff~60+1	-
-2d/mv/m04/KNC_02_A/bg2_s.screen	poly	20,123,38,126,58,127,80,126,94,122,104,117,106,120,96,126,80,130,58,131,38,130,20,126	#303030	-
+2d/mv/m04/KNC_02_A/bg2_s.screen	poly	20,123,38,126,58,127,80,126,94,122,104,117,105,118,95,124,80,128,58,129,38,128,20,125	#303030	-
 2d/mv/m04/KNC_02_A/bg2_s.screen	text	2,41,66,22	sfx:14-22:#000000:#ffffff::2:6	GLOOM
 2d/mv/m04/KNC_02_A/bg2_s.screen	text	0,0,96,30	narrow:11-15:#000000:#ffffff::2	"Leaning Tower Steak, Grilled Pisa Style"
 2d/mv/m04/KNC_02_A/bg2_s.screen	text	0,122,96,14	narrow:11-15:#000000:#ffffff::2	by Pisano Sato
@@ -266,8 +267,13 @@ id	op	where	style	text
 2d/mv/m04/KNC_02_B/bg1_s.screen	text	16,125,96,15	narrow:12-15:#000000:#ffffff::2	by Takeshi Arashiyama
 2d/mv/m04/KNC_02_B/bg2_s.screen	heal	0,0,256,34	#000000~130/#808080~90/#ffffff~60+1	-
 2d/mv/m04/KNC_02_B/bg2_s.screen	heal	0,125,256,131	#000000~130/#808080~90/#ffffff~60+1	-
-2d/mv/m04/KNC_02_B/bg2_s.screen	fill	0,0,256,15	-	-
+2d/mv/m04/KNC_02_B/bg2_s.screen	fill	0,0,256,32	-	-
 2d/mv/m04/KNC_02_B/bg2_s.screen	fill	0,134,256,122	-	-
+2d/mv/m04/KNC_02_B/bg2_s.screen	poly	55,35,58,30,65,28,74,27,84,28,91,30,95,35	#3a2a22	-
+2d/mv/m04/KNC_02_B/bg2_s.screen	fill	84,124,18,10	-	-
+2d/mv/m04/KNC_02_B/bg2_s.screen	fill	6,124,10,10	-	-
+2d/mv/m04/KNC_02_B/bg2_s.screen	poly	57,35,60,31,66,29,75,28,84,29,90,31,93,35	#8a6a5a	-
+2d/mv/m04/KNC_02_B/bg2_s.screen	poly	66,32,75,30,84,32	#8a6a5a	-
 2d/mv/m04/KNC_02_B/bg2_s.screen	text	0,0,96,30	narrow:11-15:#000000:#ffffff::2	"Leaning Tower Steak, Grilled Pisa Style"
 2d/mv/m04/KNC_02_B/bg2_s.screen	text	0,122,96,14	narrow:11-15:#000000:#ffffff::2	by Pisano Sato
 2d/mv/m04/ED_02_A/bg1_s.screen	heal	0,0,256,34	#000000~130/#808080~90/#ffffff~60+1	-

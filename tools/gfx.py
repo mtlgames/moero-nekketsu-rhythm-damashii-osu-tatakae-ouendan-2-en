@@ -77,7 +77,9 @@ def pictures():
     return [Picture(*r) for r in table(PICTURES)]
 
 
+@functools.lru_cache(maxsize=1024)
 def read(name):
+    """An original file: they don't change while a tool runs."""
     return (SRC / name).read_bytes()
 
 

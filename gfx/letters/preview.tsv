@@ -1150,9 +1150,9 @@ id	op	where	style	text
 2d/mv/preview/OS14_n.screen	fill	6,23,40,26	#a4deff	-
 2d/mv/preview/OS14_n.screen	text	3,23,43,27	bubble:11-12:#604058	Deadline:\n1 day left
 2d/mv/preview/OS14_h.screen	fill	6,23,40,26	#a4deff	-
-2d/mv/preview/OS14_h.screen	text	3,23,43,27	bubble:11-12:#604058	Deadline:\n1 day left
+2d/mv/preview/OS14_h.screen	text	3,22,43,27	bubble:11-12:#604058	Deadline:\n1 day left
 2d/mv/preview/OS14_x.screen	fill	6,23,40,26	#a4deff	-
-2d/mv/preview/OS14_x.screen	text	3,23,43,27	bubble:11-12:#604058	Deadline:\n1 day left
+2d/mv/preview/OS14_x.screen	text	3,22,43,27	bubble:11-12:#604058	Deadline:\n1 day left
 2d/mv/preview/m01/bg0_s.screen	heal	50,2,156,6	*@t	-
 2d/mv/preview/m01/bg0_s.screen	fill	53,8,153,19	#f6e8c8	-
 2d/mv/preview/m01/bg0_s.screen	text	70,4,70,23	sfx:18:#ffffff>#10a8f0:#000000::2	Monsters

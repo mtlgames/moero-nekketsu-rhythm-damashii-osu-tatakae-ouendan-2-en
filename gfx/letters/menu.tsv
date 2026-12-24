@@ -1,15 +1,7 @@
 id	op	where	style	text
 2d/menu/glry_bg_t.screen	rows	1,2,81,15	-	-
 2d/menu/glry_bg_t.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Album
-2d/menu/glry_bg_t.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/glry_bg_t.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/glry_bg_t.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/glry_bg_t.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/glry_bg_t.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/glry_bg_t.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/glry_bg_t.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/glry_bg_t.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/glry_bg_t.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/glry_bg_t.screen	join	31,43,187,108	ring	-
 2d/menu/glry_bg_t.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Choose an option.
 2d/menu/glry_bg_t0.screen	rows	1,2,81,15	-	-
 2d/menu/glry_bg_t0.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Album
@@ -19,41 +11,19 @@ id	op	where	style	text
 2d/menu/glry_bg_t2.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Album
 2d/menu/glry_bg_t3.screen	rows	1,2,81,15	-	-
 2d/menu/glry_bg_t3.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Album
+2d/menu/glry_bg_t10.screen	join	216,80,4,20	ring	-
+2d/menu/glry_bg_t10.screen	join	29,80,4,20	ring	-
 2d/menu/glry_bg_t10.screen	rows	1,2,81,15	-	-
 2d/menu/glry_bg_t10.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Album
-2d/menu/glry_bg_t10.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/glry_bg_t10.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/glry_bg_t10.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/glry_bg_t10.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/glry_bg_t10.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/glry_bg_t10.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/glry_bg_t10.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/glry_bg_t10.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/glry_bg_t10.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/glry_bg_t10.screen	join	31,43,187,108	ring	-
 2d/menu/glry_bg_t10.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	View the stage clear\npictures.
 2d/menu/glry_bg_t11.screen	rows	1,2,81,15	-	-
 2d/menu/glry_bg_t11.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Album
-2d/menu/glry_bg_t11.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/glry_bg_t11.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/glry_bg_t11.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/glry_bg_t11.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/glry_bg_t11.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/glry_bg_t11.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/glry_bg_t11.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/glry_bg_t11.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/glry_bg_t11.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/glry_bg_t11.screen	join	31,43,187,108	ring	-
 2d/menu/glry_bg_t11.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	View the story scene\npictures.
 2d/menu/glry_bg_t12.screen	rows	1,2,81,15	-	-
 2d/menu/glry_bg_t12.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Album
-2d/menu/glry_bg_t12.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/glry_bg_t12.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/glry_bg_t12.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/glry_bg_t12.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/glry_bg_t12.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/glry_bg_t12.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/glry_bg_t12.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/glry_bg_t12.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/glry_bg_t12.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/glry_bg_t12.screen	join	31,43,187,108	ring	-
 2d/menu/glry_bg_t12.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	View the special\npictures.
 2d/menu/hiscr_bg2_t0.screen	rows	1,2,81,15	-	-
 2d/menu/hiscr_bg2_t0.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Records
@@ -67,15 +37,7 @@ id	op	where	style	text
 2d/menu/hiscr_top3_t.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Records
 2d/menu/m_ghost_bg_t.screen	rows	1,2,85,15	-	-
 2d/menu/m_ghost_bg_t.screen	text	2,1,84,17	narrow:14-16:#ffffff:#200000	Versus Replay Data
-2d/menu/m_ghost_bg_t.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/m_ghost_bg_t.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/m_ghost_bg_t.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/m_ghost_bg_t.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/m_ghost_bg_t.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/m_ghost_bg_t.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/m_ghost_bg_t.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/m_ghost_bg_t.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/m_ghost_bg_t.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/m_ghost_bg_t.screen	join	31,43,187,108	ring	-
 2d/menu/m_ghost_bg_t.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Choose a slot.
 2d/menu/m_ghost_bg_t2.screen	rows	1,2,85,15	-	-
 2d/menu/m_ghost_bg_t2.screen	text	2,1,84,17	narrow:14-16:#ffffff:#200000	Versus Replay Data
@@ -99,87 +61,31 @@ id	op	where	style	text
 2d/menu/mghost_bg_t1.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Together
 2d/menu/option_bg_t0.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t0.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
-2d/menu/option_bg_t0.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/option_bg_t0.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/option_bg_t0.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/option_bg_t0.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/option_bg_t0.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/option_bg_t0.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/option_bg_t0.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/option_bg_t0.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/option_bg_t0.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/option_bg_t0.screen	join	31,43,187,108	ring	-
 2d/menu/option_bg_t0.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Choose an option.
 2d/menu/option_bg_t1.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t1.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
-2d/menu/option_bg_t1.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/option_bg_t1.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/option_bg_t1.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/option_bg_t1.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/option_bg_t1.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/option_bg_t1.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/option_bg_t1.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/option_bg_t1.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/option_bg_t1.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/option_bg_t1.screen	join	31,43,187,108	ring	-
 2d/menu/option_bg_t1.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	View your Cheer\nRecords.
 2d/menu/option_bg_t2.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t2.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
-2d/menu/option_bg_t2.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/option_bg_t2.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/option_bg_t2.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/option_bg_t2.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/option_bg_t2.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/option_bg_t2.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/option_bg_t2.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/option_bg_t2.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/option_bg_t2.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/option_bg_t2.screen	join	31,43,187,108	ring	-
 2d/menu/option_bg_t2.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Change the settings.
 2d/menu/option_bg_t3.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t3.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
-2d/menu/option_bg_t3.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/option_bg_t3.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/option_bg_t3.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/option_bg_t3.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/option_bg_t3.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/option_bg_t3.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/option_bg_t3.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/option_bg_t3.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/option_bg_t3.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/option_bg_t3.screen	join	31,43,187,108	ring	-
 2d/menu/option_bg_t3.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Check your current\nrank.
 2d/menu/option_bg_t4.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t4.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
-2d/menu/option_bg_t4.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/option_bg_t4.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/option_bg_t4.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/option_bg_t4.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/option_bg_t4.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/option_bg_t4.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/option_bg_t4.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/option_bg_t4.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/option_bg_t4.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/option_bg_t4.screen	join	31,43,187,108	ring	-
 2d/menu/option_bg_t4.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Send the stage demo or\nCheer Practice to\nanother Nintendo DS.
 2d/menu/option_bg_t5.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t5.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
-2d/menu/option_bg_t5.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/option_bg_t5.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/option_bg_t5.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/option_bg_t5.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/option_bg_t5.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/option_bg_t5.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/option_bg_t5.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/option_bg_t5.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/option_bg_t5.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/option_bg_t5.screen	join	31,43,187,108	ring	-
 2d/menu/option_bg_t5.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Manage your replay\ndata.
 2d/menu/option_bg_t6.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t6.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
-2d/menu/option_bg_t6.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/option_bg_t6.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/option_bg_t6.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/option_bg_t6.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/option_bg_t6.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/option_bg_t6.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/option_bg_t6.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/option_bg_t6.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/option_bg_t6.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/option_bg_t6.screen	join	31,43,187,108	ring	-
 2d/menu/option_bg_t6.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	View your Cheer\nAlbum.
 2d/menu/rank_bg_t1.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t1.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
@@ -188,77 +94,77 @@ id	op	where	style	text
 2d/menu/rank_bg_t1.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t1.screen	fill	92,1,80,28	#f4e8d4/#e8108c	-
 2d/menu/rank_bg_t1.screen	fill	93,2,78,26	#f4e8d4/#e8108c	-
-2d/menu/rank_bg_t1.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t1.screen	text	94,2,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t2.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t2.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t2.screen	fill	90,0,166,175	#29526a	-
 2d/menu/rank_bg_t2.screen	poly	89,0,92,0,92,175,76,175,76,21,84,20	#29526a	-
 2d/menu/rank_bg_t2.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t2.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t2.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t2.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t2.screen	fill	92,30,80,28	#f4e8d4/#e8108c	-
 2d/menu/rank_bg_t2.screen	fill	93,31,78,26	#f4e8d4/#e8108c	-
-2d/menu/rank_bg_t2.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t2.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t3.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t3.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t3.screen	fill	90,0,166,175	#29526a	-
 2d/menu/rank_bg_t3.screen	poly	89,0,92,0,92,175,76,175,76,21,84,20	#29526a	-
 2d/menu/rank_bg_t3.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t3.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t3.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t3.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t3.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t3.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t3.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t3.screen	fill	92,59,80,28	#f4e8d4/#e8108c	-
 2d/menu/rank_bg_t3.screen	fill	93,60,78,26	#f4e8d4/#e8108c	-
-2d/menu/rank_bg_t3.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t3.screen	text	94,60,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t4.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t4.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t4.screen	fill	90,0,166,175	#29526a	-
 2d/menu/rank_bg_t4.screen	poly	89,0,92,0,92,175,76,175,76,21,84,20	#29526a	-
 2d/menu/rank_bg_t4.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t4.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t4.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t4.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t4.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t4.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t4.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t4.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t4.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t4.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t4.screen	fill	92,88,80,28	#f8a878/#e8108c	-
 2d/menu/rank_bg_t4.screen	fill	93,89,78,26	#f8a878/#e8108c	-
-2d/menu/rank_bg_t4.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t4.screen	text	94,90,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t5.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t5.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t5.screen	fill	90,0,166,175	#29526a	-
 2d/menu/rank_bg_t5.screen	poly	89,0,92,0,92,175,76,175,76,21,84,20	#29526a	-
 2d/menu/rank_bg_t5.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t5.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t5.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t5.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t5.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t5.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t5.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t5.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t5.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t5.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t5.screen	fill	92,88,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t5.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t5.screen	text	94,90,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t5.screen	fill	92,117,80,28	#f8a878/#e8108c	-
 2d/menu/rank_bg_t5.screen	fill	93,118,78,26	#f8a878/#e8108c	-
-2d/menu/rank_bg_t5.screen	text	94,119,76,26	bubble:12-14:#101010	Full-Fledged Member
+2d/menu/rank_bg_t5.screen	text	94,118,76,26	bubble:12:#101010	Full-Fledged Member
 2d/menu/rank_bg_t6.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t6.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t6.screen	fill	90,0,166,175	#29526a	-
 2d/menu/rank_bg_t6.screen	poly	89,0,92,0,92,175,76,175,76,21,84,20	#29526a	-
 2d/menu/rank_bg_t6.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t6.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t6.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t6.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t6.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t6.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t6.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t6.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t6.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t6.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t6.screen	fill	92,88,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t6.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t6.screen	text	94,90,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t6.screen	fill	92,117,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t6.screen	text	94,119,76,26	bubble:12-14:#101010	Full-Fledged Member
+2d/menu/rank_bg_t6.screen	text	94,119,76,26	bubble:12:#101010	Full-Fledged Member
 2d/menu/rank_bg_t6.screen	fill	92,146,80,28	#f8a878/#e8108c	-
 2d/menu/rank_bg_t6.screen	fill	93,147,78,26	#f8a878/#e8108c	-
-2d/menu/rank_bg_t6.screen	text	94,148,76,26	bubble:12-14:#101010	Elite Member
+2d/menu/rank_bg_t6.screen	text	94,148,76,26	bubble:12:#101010	Elite Member
 2d/menu/rank_bg_t7.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t7.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t7.screen	fill	90,0,166,175	#29526a	-
@@ -268,20 +174,20 @@ id	op	where	style	text
 2d/menu/rank_bg_t7.screen	fill	80,96,12,79	#29526a	-
 2d/menu/rank_bg_t7.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t7.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t7.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t7.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t7.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t7.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t7.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t7.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t7.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t7.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t7.screen	fill	92,88,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t7.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t7.screen	text	94,90,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t7.screen	fill	92,117,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t7.screen	text	94,119,76,26	bubble:12-14:#101010	Full-Fledged Member
+2d/menu/rank_bg_t7.screen	text	94,119,76,26	bubble:12:#101010	Full-Fledged Member
 2d/menu/rank_bg_t7.screen	fill	92,146,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t7.screen	text	94,148,76,26	bubble:12-14:#101010	Elite Member
+2d/menu/rank_bg_t7.screen	text	94,148,76,26	bubble:12:#101010	Elite Member
 2d/menu/rank_bg_t7.screen	fill	174,1,80,28	#d8ecf4/#e8108c	-
 2d/menu/rank_bg_t7.screen	fill	175,3,78,25	#d8ecf4/#e8108c	-
-2d/menu/rank_bg_t7.screen	text	176,3,76,26	bubble:12-14:#101010	Reliable Leader
+2d/menu/rank_bg_t7.screen	text	176,3,76,26	bubble:12:#101010	Reliable Leader
 2d/menu/rank_bg_t8.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t8.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t8.screen	fill	90,0,166,175	#29526a	-
@@ -291,22 +197,22 @@ id	op	where	style	text
 2d/menu/rank_bg_t8.screen	fill	80,96,12,79	#29526a	-
 2d/menu/rank_bg_t8.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t8.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t8.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t8.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t8.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t8.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t8.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t8.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t8.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t8.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t8.screen	fill	92,88,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t8.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t8.screen	text	94,90,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t8.screen	fill	92,117,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t8.screen	text	94,119,76,26	bubble:12-14:#101010	Full-Fledged Member
+2d/menu/rank_bg_t8.screen	text	94,119,76,26	bubble:12:#101010	Full-Fledged Member
 2d/menu/rank_bg_t8.screen	fill	92,146,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t8.screen	text	94,148,76,26	bubble:12-14:#101010	Elite Member
+2d/menu/rank_bg_t8.screen	text	94,148,76,26	bubble:12:#101010	Elite Member
 2d/menu/rank_bg_t8.screen	fill	174,1,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t8.screen	text	176,3,76,26	bubble:12-14:#101010	Reliable Leader
+2d/menu/rank_bg_t8.screen	text	176,3,76,26	bubble:12:#101010	Reliable Leader
 2d/menu/rank_bg_t8.screen	fill	174,30,80,28	#d8ecf4/#e8108c	-
-2d/menu/rank_bg_t8.screen	fill	175,32,78,25	#d8ecf4/#e8108c	-
-2d/menu/rank_bg_t8.screen	text	176,32,76,26	bubble:12-14:#101010	Pride of the Town
+2d/menu/rank_bg_t8.screen	fill	175,31,78,26	#d8ecf4	-
+2d/menu/rank_bg_t8.screen	text	176,30,76,25	bubble:11:#101010	Pride of the Town
 2d/menu/rank_bg_t9.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t9.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t9.screen	fill	90,0,166,175	#29526a	-
@@ -316,24 +222,24 @@ id	op	where	style	text
 2d/menu/rank_bg_t9.screen	fill	80,96,12,79	#29526a	-
 2d/menu/rank_bg_t9.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t9.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t9.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t9.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t9.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t9.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t9.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t9.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t9.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t9.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t9.screen	fill	92,88,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t9.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t9.screen	text	94,92,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t9.screen	fill	92,117,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t9.screen	text	94,119,76,26	bubble:12-14:#101010	Full-Fledged Member
+2d/menu/rank_bg_t9.screen	text	94,118,76,26	bubble:12:#101010	Full-Fledged Member
 2d/menu/rank_bg_t9.screen	fill	92,146,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t9.screen	text	94,148,76,26	bubble:12-14:#101010	Elite Member
+2d/menu/rank_bg_t9.screen	text	94,148,76,26	bubble:12:#101010	Elite Member
 2d/menu/rank_bg_t9.screen	fill	174,1,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t9.screen	text	176,3,76,26	bubble:12-14:#101010	Reliable Leader
+2d/menu/rank_bg_t9.screen	text	176,3,76,26	bubble:12:#101010	Reliable Leader
 2d/menu/rank_bg_t9.screen	fill	174,30,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t9.screen	text	176,32,76,26	bubble:12-14:#101010	Pride of the Town
+2d/menu/rank_bg_t9.screen	text	176,31,76,26	bubble:12:#101010	Pride of the Town
 2d/menu/rank_bg_t9.screen	fill	174,59,80,28	#d8ecf4/#e8108c	-
 2d/menu/rank_bg_t9.screen	fill	175,61,78,25	#d8ecf4/#e8108c	-
-2d/menu/rank_bg_t9.screen	text	176,61,76,26	bubble:12-14:#101010	Cheering Demon
+2d/menu/rank_bg_t9.screen	text	176,61,76,26	bubble:12:#101010	Cheering Demon
 2d/menu/rank_bg_t10.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t10.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t10.screen	fill	90,0,166,175	#29526a	-
@@ -343,26 +249,26 @@ id	op	where	style	text
 2d/menu/rank_bg_t10.screen	fill	80,96,12,79	#29526a	-
 2d/menu/rank_bg_t10.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t10.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t10.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t10.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t10.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t10.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t10.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t10.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t10.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t10.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t10.screen	fill	92,88,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t10.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t10.screen	text	94,90,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t10.screen	fill	92,117,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t10.screen	text	94,119,76,26	bubble:12-14:#101010	Full-Fledged Member
+2d/menu/rank_bg_t10.screen	text	94,119,76,26	bubble:12:#101010	Full-Fledged Member
 2d/menu/rank_bg_t10.screen	fill	92,146,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t10.screen	text	94,148,76,26	bubble:12-14:#101010	Elite Member
+2d/menu/rank_bg_t10.screen	text	94,148,76,26	bubble:12:#101010	Elite Member
 2d/menu/rank_bg_t10.screen	fill	174,1,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t10.screen	text	176,3,76,26	bubble:12-14:#101010	Reliable Leader
+2d/menu/rank_bg_t10.screen	text	176,3,76,26	bubble:12:#101010	Reliable Leader
 2d/menu/rank_bg_t10.screen	fill	174,30,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t10.screen	text	176,32,76,26	bubble:12-14:#101010	Pride of the Town
+2d/menu/rank_bg_t10.screen	text	176,31,76,26	bubble:12:#101010	Pride of the Town
 2d/menu/rank_bg_t10.screen	fill	174,59,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t10.screen	text	176,61,76,26	bubble:12-14:#101010	Cheering Demon
+2d/menu/rank_bg_t10.screen	text	176,60,76,26	bubble:12:#101010	Cheering Demon
 2d/menu/rank_bg_t10.screen	fill	174,88,80,28	#f8d860/#e8108c	-
 2d/menu/rank_bg_t10.screen	fill	175,90,78,25	#f8d860/#e8108c	-
-2d/menu/rank_bg_t10.screen	text	176,90,76,26	bubble:12-14:#101010	Evangelist of Grit
+2d/menu/rank_bg_t10.screen	text	176,90,76,22	bubble:11:#101010	Evangelist of Grit
 2d/menu/rank_bg_t11.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t11.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t11.screen	fill	90,0,166,175	#29526a	-
@@ -372,28 +278,28 @@ id	op	where	style	text
 2d/menu/rank_bg_t11.screen	fill	80,96,12,79	#29526a	-
 2d/menu/rank_bg_t11.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t11.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t11.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t11.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t11.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t11.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t11.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t11.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t11.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t11.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t11.screen	fill	92,88,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t11.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t11.screen	text	94,92,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t11.screen	fill	92,117,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t11.screen	text	94,119,76,26	bubble:12-14:#101010	Full-Fledged Member
+2d/menu/rank_bg_t11.screen	text	94,119,76,26	bubble:12:#101010	Full-Fledged Member
 2d/menu/rank_bg_t11.screen	fill	92,146,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t11.screen	text	94,148,76,26	bubble:12-14:#101010	Elite Member
+2d/menu/rank_bg_t11.screen	text	94,148,76,26	bubble:12:#101010	Elite Member
 2d/menu/rank_bg_t11.screen	fill	174,1,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t11.screen	text	176,3,76,26	bubble:12-14:#101010	Reliable Leader
+2d/menu/rank_bg_t11.screen	text	176,3,76,26	bubble:12:#101010	Reliable Leader
 2d/menu/rank_bg_t11.screen	fill	174,30,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t11.screen	text	176,32,76,26	bubble:12-14:#101010	Pride of the Town
+2d/menu/rank_bg_t11.screen	text	176,31,76,26	bubble:12:#101010	Pride of the Town
 2d/menu/rank_bg_t11.screen	fill	174,59,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t11.screen	text	176,61,76,26	bubble:12-14:#101010	Cheering Demon
+2d/menu/rank_bg_t11.screen	text	176,60,76,26	bubble:12:#101010	Cheering Demon
 2d/menu/rank_bg_t11.screen	fill	174,88,80,28	#f8d860/#503018	-
-2d/menu/rank_bg_t11.screen	text	176,90,76,26	bubble:12-14:#101010	Evangelist of Grit
+2d/menu/rank_bg_t11.screen	text	176,90,76,26	bubble:12:#101010	Evangelist of Grit
 2d/menu/rank_bg_t11.screen	fill	174,117,80,28	#f8d860/#e8108c	-
 2d/menu/rank_bg_t11.screen	fill	175,119,78,25	#f8d860/#e8108c	-
-2d/menu/rank_bg_t11.screen	text	176,119,76,26	bubble:12-14:#101010	Savior
+2d/menu/rank_bg_t11.screen	text	176,117,76,26	bubble:12:#101010	Savior
 2d/menu/rank_bg_t12.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t12.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t12.screen	fill	90,0,166,175	#29526a	-
@@ -403,30 +309,30 @@ id	op	where	style	text
 2d/menu/rank_bg_t12.screen	fill	80,96,12,79	#29526a	-
 2d/menu/rank_bg_t12.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t12.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t12.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t12.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t12.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t12.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t12.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t12.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t12.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t12.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t12.screen	fill	92,88,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t12.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t12.screen	text	94,90,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t12.screen	fill	92,117,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t12.screen	text	94,119,76,26	bubble:12-14:#101010	Full-Fledged Member
+2d/menu/rank_bg_t12.screen	text	94,118,76,26	bubble:12:#101010	Full-Fledged Member
 2d/menu/rank_bg_t12.screen	fill	92,146,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t12.screen	text	94,148,76,26	bubble:12-14:#101010	Elite Member
+2d/menu/rank_bg_t12.screen	text	94,148,76,26	bubble:12:#101010	Elite Member
 2d/menu/rank_bg_t12.screen	fill	174,1,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t12.screen	text	176,3,76,26	bubble:12-14:#101010	Reliable Leader
+2d/menu/rank_bg_t12.screen	text	176,3,76,26	bubble:12:#101010	Reliable Leader
 2d/menu/rank_bg_t12.screen	fill	174,30,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t12.screen	text	176,32,76,26	bubble:12-14:#101010	Pride of the Town
+2d/menu/rank_bg_t12.screen	text	176,31,76,26	bubble:12:#101010	Pride of the Town
 2d/menu/rank_bg_t12.screen	fill	174,59,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t12.screen	text	176,61,76,26	bubble:12-14:#101010	Cheering Demon
+2d/menu/rank_bg_t12.screen	text	176,60,76,26	bubble:12:#101010	Cheering Demon
 2d/menu/rank_bg_t12.screen	fill	174,88,80,28	#f8d860/#503018	-
-2d/menu/rank_bg_t12.screen	text	176,90,76,26	bubble:12-14:#101010	Evangelist of Grit
+2d/menu/rank_bg_t12.screen	text	176,90,76,26	bubble:12:#101010	Evangelist of Grit
 2d/menu/rank_bg_t12.screen	fill	174,117,80,28	#f8d860/#503018	-
-2d/menu/rank_bg_t12.screen	text	176,119,76,26	bubble:12-14:#101010	Savior
+2d/menu/rank_bg_t12.screen	text	176,119,76,26	bubble:12:#101010	Savior
 2d/menu/rank_bg_t12.screen	fill	174,146,80,28	#f8d860/#e8108c	-
 2d/menu/rank_bg_t12.screen	fill	175,148,78,25	#f8d860/#e8108c	-
-2d/menu/rank_bg_t12.screen	text	176,148,76,26	bubble:12-14:#101010	God of Spirit
+2d/menu/rank_bg_t12.screen	text	176,147,76,26	bubble:12:#101010	God of Spirit
 2d/menu/rank_bg_t13.screen	rows	1,2,81,15	-	-
 2d/menu/rank_bg_t13.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Rank
 2d/menu/rank_bg_t13.screen	fill	90,0,166,175	#29526a	-
@@ -434,69 +340,45 @@ id	op	where	style	text
 2d/menu/rank_bg_t13.screen	fill	77,84,13,91	#29526a	-
 2d/menu/rank_bg_t13.screen	rows	90,175,166,8	-	-
 2d/menu/rank_bg_t13.screen	fill	92,1,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t13.screen	text	94,3,76,26	bubble:12-14:#101010	Novice Member
+2d/menu/rank_bg_t13.screen	text	94,3,76,26	bubble:12:#101010	Novice Member
 2d/menu/rank_bg_t13.screen	fill	92,30,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t13.screen	text	94,32,76,26	bubble:12-14:#101010	Half-Baked Cheerer
+2d/menu/rank_bg_t13.screen	text	94,31,76,26	bubble:12:#101010	Half-Baked Cheerer
 2d/menu/rank_bg_t13.screen	fill	92,59,80,28	#f4e8d4/#503018	-
-2d/menu/rank_bg_t13.screen	text	94,61,76,26	bubble:12-14:#101010	Promising Rookie
+2d/menu/rank_bg_t13.screen	text	94,61,76,26	bubble:12:#101010	Promising Rookie
 2d/menu/rank_bg_t13.screen	fill	92,88,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t13.screen	text	94,90,76,26	bubble:12-14:#101010	Crowd Pleaser
+2d/menu/rank_bg_t13.screen	text	94,90,76,26	bubble:12:#101010	Crowd Pleaser
 2d/menu/rank_bg_t13.screen	fill	92,117,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t13.screen	text	94,119,76,26	bubble:12-14:#101010	Full-Fledged Member
+2d/menu/rank_bg_t13.screen	text	94,118,76,26	bubble:12:#101010	Full-Fledged Member
 2d/menu/rank_bg_t13.screen	fill	92,146,80,28	#f8a878/#503018	-
-2d/menu/rank_bg_t13.screen	text	94,148,76,26	bubble:12-14:#101010	Elite Member
+2d/menu/rank_bg_t13.screen	text	94,148,76,26	bubble:12:#101010	Elite Member
 2d/menu/rank_bg_t13.screen	fill	174,1,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t13.screen	text	176,3,76,26	bubble:12-14:#101010	Reliable Leader
+2d/menu/rank_bg_t13.screen	text	176,3,76,26	bubble:12:#101010	Reliable Leader
 2d/menu/rank_bg_t13.screen	fill	174,30,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t13.screen	text	176,32,76,26	bubble:12-14:#101010	Pride of the Town
+2d/menu/rank_bg_t13.screen	text	176,31,76,26	bubble:12:#101010	Pride of the Town
 2d/menu/rank_bg_t13.screen	fill	174,59,80,28	#d8ecf4/#503018	-
-2d/menu/rank_bg_t13.screen	text	176,61,76,26	bubble:12-14:#101010	Cheering Demon
+2d/menu/rank_bg_t13.screen	text	176,61,76,26	bubble:12:#101010	Cheering Demon
 2d/menu/rank_bg_t13.screen	fill	174,88,80,28	#f8d860/#503018	-
-2d/menu/rank_bg_t13.screen	text	176,90,76,26	bubble:12-14:#101010	Evangelist of Grit
+2d/menu/rank_bg_t13.screen	text	176,89,76,26	bubble:12:#101010	Evangelist of Grit
 2d/menu/rank_bg_t13.screen	fill	174,117,80,28	#f8d860/#503018	-
-2d/menu/rank_bg_t13.screen	text	176,119,76,26	bubble:12-14:#101010	Savior
+2d/menu/rank_bg_t13.screen	text	176,119,76,26	bubble:12:#101010	Savior
 2d/menu/rank_bg_t13.screen	fill	174,146,80,28	#f8d860/#503018	-
-2d/menu/rank_bg_t13.screen	text	176,148,76,26	bubble:12-14:#101010	God of Spirit
+2d/menu/rank_bg_t13.screen	text	176,146,76,26	bubble:12:#101010	God of Spirit
 2d/menu/rank_bg_t13.screen	poly	54,108,74,116,44,187,22,178	#ff2828	-
 2d/menu/rank_bg_t13.screen	poly	54,108,64,112,33,182,22,178	#ff5050	-
 2d/menu/rank_bg_t13.screen	text	7,133,80,28	bubble:12-13:#ffffff:#600808:::67	True Rhythm\nManiac
 2d/menu/replay_bg_t1.screen	rows	1,2,81,15	-	-
 2d/menu/replay_bg_t1.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Replay Data
-2d/menu/replay_bg_t1.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/replay_bg_t1.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/replay_bg_t1.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/replay_bg_t1.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/replay_bg_t1.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/replay_bg_t1.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/replay_bg_t1.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/replay_bg_t1.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/replay_bg_t1.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/replay_bg_t1.screen	join	31,43,187,108	ring	-
 2d/menu/replay_bg_t1.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Choose a slot.
 2d/menu/replay_bg_t4.screen	rows	1,2,81,15	-	-
 2d/menu/replay_bg_t4.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Replay Data
 2d/menu/save_bg_t.screen	rows	1,2,121,15	-	-
 2d/menu/save_bg_t.screen	text	2,1,120,17	bubble:12-16:#ffffff:#200000	Save Replay Data
-2d/menu/save_bg_t.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/save_bg_t.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/save_bg_t.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/save_bg_t.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/save_bg_t.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/save_bg_t.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/save_bg_t.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/save_bg_t.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/save_bg_t.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/save_bg_t.screen	join	31,43,187,108	ring	-
 2d/menu/save_bg_t.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Choose a slot.
 2d/menu/setup_bg_t1.screen	rows	1,2,81,15	-	-
 2d/menu/setup_bg_t1.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Settings
-2d/menu/setup_bg_t1.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/setup_bg_t1.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/setup_bg_t1.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/setup_bg_t1.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/setup_bg_t1.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/setup_bg_t1.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/setup_bg_t1.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/setup_bg_t1.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/setup_bg_t1.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/setup_bg_t1.screen	join	31,43,187,108	ring	-
 2d/menu/setup_bg_t1.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Choose a setting.
 2d/menu/setup_bg_t2.screen	rows	1,2,81,15	-	-
 2d/menu/setup_bg_t2.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Settings
@@ -504,15 +386,7 @@ id	op	where	style	text
 2d/menu/setup_bg_t3.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Settings
 2d/menu/setup_bg_t4.screen	rows	1,2,81,15	-	-
 2d/menu/setup_bg_t4.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Settings
-2d/menu/setup_bg_t4.screen	copy	30,43,96,14,40,151	-	-
-2d/menu/setup_bg_t4.screen	copy	126,43,95,14,40,151	-	-
-2d/menu/setup_bg_t4.screen	copy	30,57,191,14,30,43	-	-
-2d/menu/setup_bg_t4.screen	copy	30,71,191,28,30,43	-	-
-2d/menu/setup_bg_t4.screen	copy	30,99,191,52,30,43	-	-
-2d/menu/setup_bg_t4.screen	poly	138,49,160,55,178,70,184,84,183,106,172,122,152,136,124,145,100,145,76,138,60,124,54,110,58,96,70,82,86,64,108,52,138,49,98,82,80,96,74,108,74,114,86,124,108,131,130,130,152,120,164,110,168,100,160,88,144,80,128,76,114,76,98,82,138,49	#7bc5de	-
-2d/menu/setup_bg_t4.screen	poly	76,84,90,68,108,58,130,55,152,62,146,70,128,66,110,68,94,78,84,90	#a4d8e8	-
-2d/menu/setup_bg_t4.screen	poly	66,116,80,130,102,139	#e8e8e0	-
-2d/menu/setup_bg_t4.screen	poly	98,139,124,139,148,131,166,117	#c8e4e8	-
+2d/menu/setup_bg_t4.screen	join	31,43,187,108	ring	-
 2d/menu/setup_bg_t4.screen	text	32,74,188,66	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	The Rumble Pak setting\nhas been changed.
 2d/menu/stgsel_bg_t2_00.screen	rows	1,2,81,15	-	-
 2d/menu/stgsel_bg_t2_00.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Alone
@@ -602,14 +476,15 @@ id	op	where	style	text
 2d/menu/stgsel_chr03_1.screen	rows	90,38,30,21	-	-
 2d/menu/stgsel_chr03_1.screen	poly	160,30,176,30,189,37,202,49,207,62,205,77,194,91,178,98,156,101,138,98,123,89,114,77,112,68,121,64,127,55,134,41,147,34,160,30,156,49,143,53,136,60,130,72,136,79,150,86,170,85,185,77,191,66,185,57,172,49,156,49,160,30	#ff0000	-
 2d/menu/stgsel_chr03_1.screen	text	94,35,136,62	bubble:15-17:#ffffff:#101010::2	Slide the map and\ntouch someone\nto cheer for!
+2d/menu/stgsel_chr03_2.screen	fill	58,59,66,36	#c4e2fa	-
 2d/menu/stgsel_chr03_2.screen	copy	48,24,8,8,96,0	-	-
 2d/menu/stgsel_chr03_2.screen	copy	96,8,8,8,104,8	-	-
 2d/menu/stgsel_chr03_2.screen	copy	24,104,8,8,32,104	-	-
 2d/menu/stgsel_chr03_2.screen	copy	0,32,8,8,64,24	-	-
-2d/menu/stgsel_chr03_2.screen	heal	27,39,133,18	*@smooth	-
-2d/menu/stgsel_chr03_2.screen	heal	46,57,94,18	*@smooth	-
-2d/menu/stgsel_chr03_2.screen	heal	36,75,114,20	*@smooth	-
-2d/menu/stgsel_chr03_2.screen	rows	20,38,30,21	-	-
+2d/menu/stgsel_chr03_2.screen	heal	25,38,42,19	#ffffff~90/#101010~130+2@l	-
+2d/menu/stgsel_chr03_2.screen	heal	34,57,26,38	#ff0000~120/#ffffff~40/#101010~130+2@l	-
+2d/menu/stgsel_chr03_2.screen	heal	118,38,46,58	#101010~150/#ff0000~120+2@r	-
+2d/menu/stgsel_chr03_2.screen	fill	58,41,66,18	#a4cef6	-
 2d/menu/stgsel_chr03_2.screen	poly	90,30,106,30,119,37,132,49,137,62,135,77,124,91,108,98,86,101,68,98,53,89,44,77,42,68,51,64,57,55,64,41,77,34,90,30,86,49,73,53,66,60,60,72,66,79,80,86,100,85,115,77,121,66,115,57,102,49,86,49,90,30	#ff0000	-
 2d/menu/stgsel_chr03_2.screen	rows	1,2,81,15	-	-
 2d/menu/stgsel_chr03_2.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Alone
@@ -669,18 +544,34 @@ id	op	where	style	text
 2d/menu/mvs_bg_t1.screen	text	2,110,252,62	bubble:13-14:#ffffff	Split into teams and see who cheers best.\n(Up to 4 players)\nPlayers without a DS Card can be sent\nthe data to join the match.
 2d/menu/mghost_bg_t1.screen	heal	24,133,208,18	#ffffff~240+1@tb	-
 2d/menu/mghost_bg_t1.screen	text	2,133,252,18	bubble:13-14:#ffffff	Pit your cheering against replay data.
+2d/menu/mtop_bg_b.screen	copy	62,136,12,18,50,159	-	-
 2d/menu/mtop_bg_b.screen	rows	127,3,129,17	-	-
 2d/menu/mtop_bg_b.screen	text	133,2,40,19	bubble:14:#e01818	Choose
 2d/menu/mtop_bg_b.screen	text	175,2,81,19	narrow:13-15:#101010::l	your cheering mode!
-2d/menu/mtop_bg_b.screen	poly	19,32,119,32,124,38,124,52,119,59,19,59,14,52,14,38	#180800	-
-2d/menu/mtop_bg_b.screen	poly	20,34,118,34,122,39,122,51,118,57,20,57,16,51,16,39	#626262	-
-2d/menu/mtop_bg_b.screen	text	14,32,110,28	bubble:17-19:#ffffff:#101010::2	Versus Play
-2d/menu/mtop_bg_b.screen	poly	128,78,238,78,244,86,244,108,238,116,128,116,122,108,122,86	#180800	-
-2d/menu/mtop_bg_b.screen	poly	129,80,237,80,242,87,242,107,237,114,129,114,124,107,124,87	#626262	-
-2d/menu/mtop_bg_b.screen	text	126,77,114,40	bubble:17-19:#ffffff:#101010::2	Versus\nReplay Data
-2d/menu/mtop_bg_b.screen	poly	50,134,146,134,151,140,151,153,146,160,50,160,45,153,45,140	#180800	-
-2d/menu/mtop_bg_b.screen	poly	51,136,145,136,149,141,149,152,145,158,51,158,47,152,47,141	#626262	-
-2d/menu/mtop_bg_b.screen	text	45,135,106,25	bubble:17-19:#ffffff:#101010::2	Co-op Play
+2d/menu/mtop_bg_b.screen	heal	19,33,27,21	*@l	-
+2d/menu/mtop_bg_b.screen	heal	92,33,31,21	*@r	-
+2d/menu/mtop_bg_b.screen	poly	46,33,45,34,43,35,42,36,41,37,40,38,39,39,38,40,38,41,37,42,36,43,36,44,35,45,35,46,34,47,34,48,34,49,33,50,33,51,33,52,33,53,103,53,103,52,103,51,103,50,102,49,102,48,102,47,101,46,101,45,100,44,100,43,99,42,98,41,98,40,97,39,96,38,95,37,94,36,93,35,91,34,90,33	#000000	-
+2d/menu/mtop_bg_b.screen	poly	50,33,48,34,47,35,45,36,44,37,43,38,42,39,41,40,40,41,39,42,39,43,38,44,37,45,37,46,36,47,36,48,36,49,36,50,35,51,35,52,35,53,101,53,101,52,101,51,100,50,100,49,100,48,100,47,99,46,99,45,98,44,97,43,97,42,96,41,95,40,94,39,93,38,92,37,91,36,89,35,88,34,86,33	#cdcdcd	-
+2d/menu/mtop_bg_b.screen	poly	53,33,50,34,49,35,47,36,46,37,44,38,43,39,42,40,41,41,40,42,40,43,39,44,39,45,38,46,38,47,37,48,37,49,37,50,36,51,36,52,36,53,100,53,100,52,100,51,99,50,99,49,99,48,98,47,98,46,97,45,97,44,96,43,96,42,95,41,94,40,93,39,92,38,90,37,89,36,87,35,86,34,83,33	#000000	-
+2d/menu/mtop_bg_b.screen	poly	59,33,56,34,53,35,51,36,49,37,48,38,46,39,45,40,44,41,43,42,42,43,41,44,41,45,40,46,40,47,39,48,39,49,39,50,38,51,38,52,38,53,98,53,98,52,98,51,97,50,97,49,97,48,96,47,96,46,95,45,95,44,94,43,93,42,92,41,91,40,90,39,88,38,87,37,85,36,83,35,80,34,77,33	#737373	-
+2d/menu/mtop_bg_b.screen	poly	97,31,104,34,88,54,80,54	#000000	-
+2d/menu/mtop_bg_b.screen	text	18,31,104,24	bubble:17-18:#ffffff:#101010::3	Versus Play
+2d/menu/mtop_bg_b.screen	heal	128,77,28,20	*@l	-
+2d/menu/mtop_bg_b.screen	heal	198,77,30,37	*@r	-
+2d/menu/mtop_bg_b.screen	poly	156,77,154,78,153,79,152,80,151,81,150,82,149,83,148,84,147,85,147,86,146,87,145,88,145,89,145,90,144,91,144,92,144,93,143,94,143,95,143,96,143,97,143,98,143,99,143,100,143,101,143,102,144,103,144,104,144,105,145,106,145,107,145,108,146,109,147,110,147,111,148,112,149,113,205,113,206,112,207,111,207,110,208,109,209,108,209,107,209,106,210,105,210,104,210,103,211,102,211,101,211,100,211,99,211,98,211,97,211,96,211,95,211,94,210,93,210,92,210,91,209,90,209,89,209,88,208,87,207,86,207,85,206,84,205,83,204,82,203,81,202,80,201,79,200,78,198,77	#000000	-
+2d/menu/mtop_bg_b.screen	poly	160,77,158,78,156,79,155,80,154,81,152,82,151,83,150,84,150,85,149,86,148,87,148,88,147,89,147,90,146,91,146,92,146,93,145,94,145,95,145,96,145,97,145,98,145,99,145,100,145,101,145,102,146,103,146,104,146,105,147,106,147,107,148,108,148,109,149,110,150,111,150,112,151,113,203,113,204,112,204,111,205,110,206,109,206,108,207,107,207,106,208,105,208,104,208,103,209,102,209,101,209,100,209,99,209,98,209,97,209,96,209,95,209,94,208,93,208,92,208,91,207,90,207,89,206,88,206,87,205,86,204,85,204,84,203,83,202,82,200,81,199,80,198,79,196,78,194,77	#cdcdcd	-
+2d/menu/mtop_bg_b.screen	poly	162,77,160,78,158,79,156,80,155,81,154,82,153,83,152,84,151,85,150,86,149,87,149,88,148,89,148,90,147,91,147,92,147,93,146,94,146,95,146,96,146,97,146,98,146,99,146,100,146,101,146,102,147,103,147,104,147,105,148,106,148,107,149,108,149,109,150,110,151,111,152,112,153,113,201,113,202,112,203,111,204,110,205,109,205,108,206,107,206,106,207,105,207,104,207,103,208,102,208,101,208,100,208,99,208,98,208,97,208,96,208,95,208,94,207,93,207,92,207,91,206,90,206,89,205,88,205,87,204,86,203,85,202,84,201,83,200,82,199,81,198,80,196,79,194,78,192,77	#000000	-
+2d/menu/mtop_bg_b.screen	poly	168,77,165,78,162,79,160,80,159,81,157,82,156,83,155,84,154,85,153,86,152,87,151,88,151,89,150,90,150,91,149,92,149,93,148,94,148,95,148,96,148,97,148,98,148,99,148,100,148,101,148,102,149,103,149,104,150,105,150,106,151,107,151,108,152,109,153,110,154,111,155,112,156,113,198,113,199,112,200,111,201,110,202,109,203,108,203,107,204,106,204,105,205,104,205,103,206,102,206,101,206,100,206,99,206,98,206,97,206,96,206,95,206,94,205,93,205,92,204,91,204,90,203,89,203,88,202,87,201,86,200,85,199,84,198,83,197,82,195,81,194,80,192,79,189,78,186,77	#737373	-
+2d/menu/mtop_bg_b.screen	text	126,76,101,22	bubble:15-17:#ffffff:#101010::3	Versus Replay
+2d/menu/mtop_bg_b.screen	text	174,94,55,22	bubble:15-17:#ffffff:#101010::3	Data
+2d/menu/mtop_bg_b.screen	copy	50,136,12,18,42,157	-	-
+2d/menu/mtop_bg_b.screen	heal	124,136,30,18	*@r	-
+2d/menu/mtop_bg_b.screen	poly	78,136,77,137,75,138,74,139,73,140,72,141,72,142,71,143,70,144,70,145,69,146,69,147,68,148,68,149,67,150,67,151,67,152,67,153,67,154,136,154,136,153,136,152,136,151,136,150,135,149,135,148,134,147,134,146,133,145,133,144,132,143,131,142,131,141,130,140,129,139,128,138,126,137,125,136	#000000	-
+2d/menu/mtop_bg_b.screen	poly	82,136,80,137,79,138,77,139,76,140,75,141,74,142,73,143,73,144,72,145,71,146,71,147,70,148,70,149,69,150,69,151,69,152,69,153,69,154,134,154,134,153,134,152,134,151,134,150,133,149,133,148,132,147,132,146,131,145,130,144,130,143,129,142,128,141,127,140,126,139,124,138,123,137,121,136	#cdcdcd	-
+2d/menu/mtop_bg_b.screen	poly	84,136,82,137,80,138,79,139,78,140,77,141,76,142,75,143,74,144,73,145,72,146,72,147,71,148,71,149,71,150,70,151,70,152,70,153,70,154,133,154,133,153,133,152,133,151,132,150,132,149,132,148,131,147,131,146,130,145,129,144,128,143,127,142,126,141,125,140,124,139,123,138,121,137,119,136	#000000	-
+2d/menu/mtop_bg_b.screen	poly	89,136,86,137,84,138,82,139,81,140,80,141,78,142,77,143,76,144,76,145,75,146,74,147,74,148,73,149,73,150,72,151,72,152,72,153,72,154,131,154,131,153,131,152,131,151,130,150,130,149,129,148,129,147,128,146,127,145,127,144,126,143,125,142,123,141,122,140,121,139,119,138,117,137,114,136	#737373	-
+2d/menu/mtop_bg_b.screen	text	49,133,103,24	bubble:17-18:#ffffff:#101010::3	Co-op Play
+2d/menu/mtop_bg_b.screen	poly	150,98,163,98,167,104,172,113,162,113,154,107	#4a4a4a	-
 2d/menu/top_bg_b.screen	rows	127,3,129,17	-	-
 2d/menu/top_bg_b.screen	text	133,2,40,19	bubble:14:#e01818	Choose
 2d/menu/top_bg_b.screen	text	173,2,83,19	narrow:13-16:#101010::l	your cheering style!
@@ -939,10 +830,8 @@ id	op	where	style	text
 2d/if/skipbtn.cells	text	29,1,22,12	bubble:11:#e81818:#ffffff	Skip
 3d/touch_s.tex	fill	0,0,24,11	-	-
 3d/touch_s.tex	fill	25,0,27,11	-	-
-3d/touch_s.tex	text	0,0,24,12	bubble:11:#ffffff:#ffffff::2	Skip
-3d/touch_s.tex	text	0,0,24,12	bubble:11:#ffc800:#ff0000::1	Skip
-3d/touch_s.tex	text	28,0,24,13	bubble:11:#ffffff:#ffffff::2	Skip
-3d/touch_s.tex	text	28,0,24,13	bubble:11:#ffc800:#ff0000::1	Skip
+3d/touch_s.tex	text	0,0,24,12	bubble:11-12:#ff0000:#ffffff	Skip
+3d/touch_s.tex	text	26,0,22,12	bubble:11:#ff0000:#ffffff	Skip
 2d/hk/rank.cells	fill	6,3,36,15	-	-
 2d/hk/rank.cells	text	6,4,40,13	bubble:12-15:#ffffde>#ff2010:#000000::1	Rank
 2d/hk/rank.cells	fill	206,2,36,15	-	-
@@ -990,9 +879,9 @@ id	op	where	style	text
 2d/menu/top_btn.cells	poly	608,97,581,97,598,101,608,105,608,109,608,113,608,117,608,121,608,125,608,125,608,125	#00000000	-
 2d/menu/top_btn.cells	poly	521,123,528,123,526,127,524,131,523,135,523,139,523,143,524,147,526,151,527,153,521,153	#00000000	-
 2d/menu/top_btn.cells	poly	531,134,535,144,543,151,554,156,563,157,563,163,551,162,540,156,533,147	#ff6229	-
-2d/menu/top_btn.cells	poly	608,106,600,102,590,100,599,106,605,114,608,124	#ff9468	-
+2d/menu/top_btn.cells	poly	593,126,595,119,599,112,605,107,609,110,609,126	#ff4a00	-
 2d/menu/top_btn.cells	fill	518,143,5,12	-	-
-2d/menu/top_btn.cells	text	523,99,92,50	bubble:19-23:#ffffff>#ffc0a0:#101010::2	Cheer\nTogether
+2d/menu/top_btn.cells	text	523,96,92,44	bubble:17-19:#ffffff>#ffc0a0:#101010::2	Cheer\nTogether
 2d/menu/top_btn.cells	cell	3,-38,-28,80,56,520,192	-	-
 2d/menu/top_btn.cells	copy	520,192,64,32,252,184	-	-
 2d/menu/top_btn.cells	copy	520,216,64,32,168,208	-	-
@@ -1011,8 +900,8 @@ id	op	where	style	text
 2d/menu/top_btn.cells	copy	520,288,32,16,336,184	-	-
 2d/menu/top_btn.cells	copy	544,288,32,16,444,184	-	-
 2d/menu/top_btn.cells	copy	560,288,32,16,376,184	-	-
-2d/menu/top_btn.cells	rows	522,292,70,17	-	-
-2d/menu/top_btn.cells	text	520,291,76,19	bubble:14-15:#ffffff:#101010::2	Options
+2d/menu/top_btn.cells	rows	522,292,61,17	-	-
+2d/menu/top_btn.cells	text	520,291,68,19	bubble:14-15:#ffffff:#101010::2	Options
 2d/menu/top_btn.cells	cell	5,-52,-41,112,88,520,384	-	-
 2d/menu/top_btn.cells	copy	520,384,64,64,0,336	-	-
 2d/menu/top_btn.cells	copy	520,440,64,32,400,300	-	-
@@ -1042,9 +931,9 @@ id	op	where	style	text
 2d/menu/top_btn.cells	poly	608,481,581,481,598,485,608,489,608,493,608,497,608,501,608,505,608,509,608,509,608,509	#00000000	-
 2d/menu/top_btn.cells	poly	521,507,528,507,526,511,524,515,523,519,523,523,523,527,524,531,526,535,527,537,521,537	#00000000	-
 2d/menu/top_btn.cells	poly	531,518,535,528,543,535,554,540,563,541,563,547,551,546,540,540,533,531	#ff6229	-
-2d/menu/top_btn.cells	poly	608,490,600,486,590,484,599,490,605,498,608,508	#ff9468	-
+2d/menu/top_btn.cells	poly	593,510,595,503,599,496,605,491,609,494,609,510	#ff4a00	-
 2d/menu/top_btn.cells	fill	518,527,5,12	-	-
-2d/menu/top_btn.cells	text	523,483,92,50	bubble:19-23:#ffffff>#ffc0a0:#101010::2	Cheer\nTogether
+2d/menu/top_btn.cells	text	523,480,92,44	bubble:17-19:#ffffff>#ffc0a0:#101010::2	Cheer\nTogether
 2d/menu/top_btn.cells	cell	8,-37,-27,80,56,520,576	-	-
 2d/menu/top_btn.cells	copy	520,576,64,32,84,428	-	-
 2d/menu/top_btn.cells	copy	520,600,64,32,0,452	-	-
@@ -1061,6 +950,8 @@ id	op	where	style	text
 2d/menu/top_btn.cells	copy	520,672,64,32,168,428	-	-
 2d/menu/top_btn.cells	rows	522,676,62,17	-	-
 2d/menu/top_btn.cells	text	520,675,68,19	bubble:14-15:#ffffff:#101010::2	Options
+2d/menu/top_btn.cells	poly	562,157,561,151,563,152,564,148,566,151,568,147,569,151,572,149,572,157	#000000	-
+2d/menu/top_btn.cells	poly	562,541,561,535,563,536,564,532,566,535,568,531,569,535,572,533,572,541	#000000	-
 2d/menu/lvsel_btn.cells	heal	17,2,112,25	*@r	-
 2d/menu/lvsel_btn.cells	text	13,5,120,21	bubble:17-19:#ffffff:#101010::2	Elegant Cheer
 2d/menu/lvsel_btn.cells	heal	163,2,112,25	*@r	-
@@ -1095,19 +986,20 @@ id	op	where	style	text
 2d/menu/lvsel_btn.cells	rows	340,144,120,16	-	-
 2d/menu/lvsel_btn.cells	text	340,143,34,18	narrow:13-15:#e01818	Choose
 2d/menu/lvsel_btn.cells	text	375,143,85,18	narrow:13-15:#101010::l	your difficulty!
-3d/menu/level_btn.tex	fill	2,8,115,13	-	-
+3d/menu/level_btn.tex	clear	306,87,36,4	-	-
+3d/menu/level_btn.tex	fill	2,8,118,13	-	-
 3d/menu/level_btn.tex	poly	10,21,117,21,120,37,2,37	#f81008	-
 3d/menu/level_btn.tex	poly	10,21,117,21,117,26,8,26	#ff9028	-
 3d/menu/level_btn.tex	poly	10,21,21,21,14,37,2,37	#f87830	-
-3d/menu/level_btn.tex	fill	151,8,115,13	-	-
+3d/menu/level_btn.tex	fill	151,8,118,13	-	-
 3d/menu/level_btn.tex	poly	159,21,266,21,269,37,151,37	#f81008	-
 3d/menu/level_btn.tex	poly	159,21,266,21,266,26,157,26	#ff9028	-
 3d/menu/level_btn.tex	poly	159,21,170,21,163,37,151,37	#f87830	-
-3d/menu/level_btn.tex	fill	299,8,115,13	-	-
+3d/menu/level_btn.tex	fill	299,8,118,13	-	-
 3d/menu/level_btn.tex	poly	307,21,414,21,417,37,299,37	#f81008	-
 3d/menu/level_btn.tex	poly	307,21,414,21,414,26,305,26	#ff9028	-
 3d/menu/level_btn.tex	poly	307,21,318,21,311,37,299,37	#f87830	-
-3d/menu/level_btn.tex	fill	2,92,115,13	-	-
+3d/menu/level_btn.tex	fill	2,92,118,13	-	-
 3d/menu/level_btn.tex	poly	10,105,117,105,120,121,2,121	#f81008	-
 3d/menu/level_btn.tex	poly	10,105,117,105,117,110,8,110	#ff9028	-
 3d/menu/level_btn.tex	poly	10,105,21,105,14,121,2,121	#f87830	-
@@ -1169,14 +1061,16 @@ id	op	where	style	text
 3d/pause_r.tex	rows	240,7,68,19	-	-
 3d/pause_r.tex	text	230,3,88,22	bubble:17-19:#ffffff:#101010::2	Quit
 3d/govr/govr_btn.tex	fill	0,0,110,29	-	-
-3d/govr/govr_btn.tex	text	0,1,108,28	bubble:22-26:#ffffff>#ff9048:#701808::2	Cheer again?
 3d/govr/govr_btn.tex	heal	9,37,54,30	#ffffff~120/#ffd8b0~70/#000000~62/#a08880~70+1@lr	-
+3d/govr/govr_btn.tex	heal	10,44,48,16	#410000~70/#6a0000~70@tb	-
+3d/govr/govr_btn.tex	heal	12,60,9,3	#410000~70/#6a0000~70@t	-
 3d/govr/govr_btn.tex	copy	0,73,73,45,0,28	-	-
-3d/govr/govr_btn.tex	text	8,34,58,31	bubble:22-26:#ffffff>#ffd0b0:#501008::2	Yes
-3d/govr/govr_btn.tex	text	8,80,58,31	bubble:22-26:#ffffff>#ffd0b0:#501008::2	No
 3d/govr/govr_btn.tex	heal	24,118,36,24	*@r	-
 3d/govr/govr_btn.tex	rows	60,118,2,24	-	-
 3d/govr/govr_btn.tex	text	12,124,62,18	bubble:16-18:#ffffff:#101010::2	Review
+3d/govr/govr_btn.tex	text	0,1,108,28	bubble:22-26:#ffffff>#ff9048:#701808::2	Cheer again?
+3d/govr/govr_btn.tex	text	8,34,58,31	bubble:22-26:#ffffff>#ffd0b0:#501008::2	Yes
+3d/govr/govr_btn.tex	text	8,80,58,31	bubble:22-26:#ffffff>#ffd0b0:#501008::2	No
 3d/menu/demo_btn.tex	fill	0,-2,112,65	-	-
 3d/menu/demo_btn.tex	fill	0,63,43,17	-	-
 3d/menu/demo_btn.tex	fill	61,63,51,17	-	-
@@ -1257,8 +1151,8 @@ id	op	where	style	text
 3d/menu/glry_top.tex	text	114,18,62,36	bubble:14-16:#e0e0e0:#202020::2	We Did\nIt!
 3d/menu/glry_top.tex	poly	88,109,87,115,85,121,81,127,75,132,69,136,61,139,53,140,45,141,37,140,29,139,21,136,15,132,9,127,5,121,3,115,2,109,3,103,5,97,9,91,15,86,21,82,29,79,37,78,45,77,53,78,61,79,69,82,75,86,81,91,85,97,87,103	#180800	-
 3d/menu/glry_top.tex	poly	85,109,84,115,82,120,78,125,73,130,67,133,60,136,53,137,45,138,37,137,30,136,23,133,17,130,12,125,8,120,6,115,5,109,6,103,8,98,12,93,17,88,23,85,30,82,37,81,45,80,53,81,60,82,67,85,73,88,78,93,82,98,84,103	#000000	-
-3d/menu/glry_top.tex	poly	82,109,81,114,79,119,76,123,71,127,66,131,59,133,52,135,45,135,38,135,31,133,24,131,19,127,14,123,11,119,9,114,8,109,9,104,11,99,14,95,19,91,24,87,31,85,38,83,45,83,52,83,59,85,66,87,71,91,76,95,79,99,81,104	#ff4a10	-
-3d/menu/glry_top.tex	poly	51,91,51,93,50,94,49,95,46,95,44,96,41,97,38,97,34,97,31,97,28,97,25,96,22,95,20,95,18,94,17,93,17,91,17,90,18,89,20,88,22,87,25,87,28,86,31,86,34,86,38,86,41,86,44,87,46,87,49,88,50,89,51,90	#ff9b7b	-
+3d/menu/glry_top.tex	poly	82,109,81,114,79,119,76,123,71,127,66,131,59,133,52,135,45,135,38,135,31,133,24,131,19,127,14,123,11,119,9,114,8,109,9,104,11,99,14,95,19,91,24,87,31,85,38,83,45,83,52,83,59,85,66,87,71,91,76,95,79,99,81,104	#ff0808	-
+3d/menu/glry_top.tex	poly	51,91,51,93,50,94,49,95,46,95,44,96,41,97,38,97,34,97,31,97,28,97,25,96,22,95,20,95,18,94,17,93,17,91,17,90,18,89,20,88,22,87,25,87,28,86,31,86,34,86,38,86,41,86,44,87,46,87,49,88,50,89,51,90	#ff7777	-
 3d/menu/glry_top.tex	text	8,88,74,42	bubble:17-19:#ffffff:#101010::2	Those\nDays
 3d/menu/glry_top.tex	poly	181,109,180,114,178,119,175,124,170,128,165,131,159,134,152,135,145,136,138,135,131,134,125,131,120,128,115,124,112,119,110,114,109,109,110,104,112,99,115,94,120,90,125,87,131,84,138,83,145,82,152,83,159,84,165,87,170,90,175,94,178,99,180,104	#180800	-
 3d/menu/glry_top.tex	poly	178,109,177,114,175,118,172,122,168,126,163,129,158,131,151,133,145,133,139,133,132,131,127,129,122,126,118,122,115,118,113,114,112,109,113,104,115,100,118,96,122,92,127,89,132,87,139,85,145,85,151,85,158,87,163,89,168,92,172,96,175,100,177,104	#101010	-
@@ -1484,7 +1378,7 @@ id	op	where	style	text
 3d/menu/option_btn.tex	text	93,323,52,36	bubble:15-17:#ffffff>#ffd8c0:#101010:l:2	Cheer\nAlbum
 3d/menu/setup_btn.tex	poly	54,23,53,27,50,31,47,35,42,37,36,39,31,40,25,39,19,37,14,35,11,31,8,27,8,23,8,18,11,14,14,10,19,8,25,6,30,6,36,6,42,8,47,10,50,14,53,18	#9c9c9c	-
 3d/menu/setup_btn.tex	text	10,11,42,26	bubble:17-19:#e8e8e8:#202020::2	Left
-3d/menu/setup_btn.tex	poly	54,71,53,75,50,79,47,83,42,85,36,87,31,88,25,87,19,85,14,83,11,79,8,75,8,71,8,66,11,62,14,58,19,56,25,54,30,54,36,54,42,56,47,58,50,62,53,66	#ff4a10	-
+3d/menu/setup_btn.tex	poly	54,71,53,75,50,79,47,83,42,85,36,87,31,88,25,87,19,85,14,83,11,79,8,75,8,71,8,66,11,62,14,58,19,56,25,54,30,54,36,54,42,56,47,58,50,62,53,66	#ff0808	-
 3d/menu/setup_btn.tex	text	10,59,42,26	bubble:17-19:#ffffff:#101010::2	Left
 3d/menu/setup_btn.tex	poly	118,23,117,27,114,31,111,35,106,37,100,39,95,40,89,39,83,37,78,35,75,31,72,27,72,23,72,18,75,14,78,10,83,8,89,6,95,6,100,6,106,8,111,10,114,14,117,18	#9c9c9c	-
 3d/menu/setup_btn.tex	text	74,11,42,26	bubble:17-19:#e8e8e8:#202020::2	Right
@@ -1500,7 +1394,7 @@ id	op	where	style	text
 3d/menu/setup_btn.tex	text	202,59,42,26	bubble:17-19:#ffffff:#101010::2	Off
 3d/menu/setup_btn2.tex	poly	54,23,53,27,50,31,47,35,42,37,36,39,31,40,25,39,19,37,14,35,11,31,8,27,8,23,8,18,11,14,14,10,19,8,25,6,30,6,36,6,42,8,47,10,50,14,53,18	#9c9c9c	-
 3d/menu/setup_btn2.tex	text	10,11,42,26	bubble:17-19:#e8e8e8:#202020::2	Left
-3d/menu/setup_btn2.tex	poly	54,71,53,75,50,79,47,83,42,85,36,87,31,88,25,87,19,85,14,83,11,79,8,75,8,71,8,66,11,62,14,58,19,56,25,54,30,54,36,54,42,56,47,58,50,62,53,66	#ff4a10	-
+3d/menu/setup_btn2.tex	poly	54,71,53,75,50,79,47,83,42,85,36,87,31,88,25,87,19,85,14,83,11,79,8,75,8,71,8,66,11,62,14,58,19,56,25,54,30,54,36,54,42,56,47,58,50,62,53,66	#ff0808	-
 3d/menu/setup_btn2.tex	text	10,59,42,26	bubble:17-19:#ffffff:#101010::2	Left
 3d/menu/setup_btn2.tex	poly	118,23,117,27,114,31,111,35,106,37,100,39,95,40,89,39,83,37,78,35,75,31,72,27,72,23,72,18,75,14,78,10,83,8,89,6,95,6,100,6,106,8,111,10,114,14,117,18	#9c9c9c	-
 3d/menu/setup_btn2.tex	text	74,11,42,26	bubble:17-19:#e8e8e8:#202020::2	Right
@@ -1654,46 +1548,46 @@ id	op	where	style	text
 3d/menu/hiscr_char.tex	text	56,93,50,18	narrow:11-14:#ffffff:#4a1870	Details Off
 3d/menu/mchr_btn.tex	rows	2,242,250,14	-	-
 3d/menu/mchr_btn.tex	text	0,241,256,15	bubble:13-14:#ffffff	Choose a character.
-3d/menu/mcoop_song1.tex	copy	34,22,1,26,66,22	-	-
-3d/menu/mcoop_song1.tex	rows	34,22,150,26	-	-
+3d/menu/mcoop_song1.tex	copy	80,22,1,26,66,22	-	-
+3d/menu/mcoop_song1.tex	rows	80,22,104,26	-	-
 3d/menu/mcoop_song1.tex	text	27,29,151,18	bubble:12-15:#ffffff:#101010:r:2	Zenryoku Shonen
-3d/menu/mcoop_song1.tex	copy	65,68,1,26,69,68	-	-
-3d/menu/mcoop_song1.tex	rows	65,68,119,26	-	-
+3d/menu/mcoop_song1.tex	copy	94,68,1,26,69,68	-	-
+3d/menu/mcoop_song1.tex	rows	94,68,90,26	-	-
 3d/menu/mcoop_song1.tex	text	62,75,116,18	bubble:12-15:#ffffff:#101010:r:2	Rirura Riruha
-3d/menu/mcoop_song1.tex	copy	83,114,1,26,101,114	-	-
-3d/menu/mcoop_song1.tex	rows	83,114,101,26	-	-
+3d/menu/mcoop_song1.tex	copy	96,114,1,26,101,114	-	-
+3d/menu/mcoop_song1.tex	rows	96,114,88,26	-	-
 3d/menu/mcoop_song1.tex	text	86,121,92,18	bubble:12-15:#ffffff:#101010:r:2	Okuru Kotoba
 3d/menu/mcoop_song1.tex	copy	62,250,1,28,83,250	-	-
 3d/menu/mcoop_song1.tex	rows	62,250,122,28	-	-
 3d/menu/mcoop_song1.tex	text	59,257,119,20	bubble:12-15:#ffffff:#101010:r:2	Julia ni Heartbreak
-3d/menu/mcoop_song1.tex	copy	96,344,1,26,86,344	-	-
-3d/menu/mcoop_song1.tex	rows	96,344,88,26	-	-
+3d/menu/mcoop_song1.tex	copy	100,344,1,26,86,344	-	-
+3d/menu/mcoop_song1.tex	rows	100,344,84,26	-	-
 3d/menu/mcoop_song1.tex	text	88,351,90,18	bubble:12-15:#ffffff:#101010:r:2	Shonen Heart
-3d/menu/mcoop_song1.tex	copy	34,390,1,26,97,390	-	-
-3d/menu/mcoop_song1.tex	rows	34,390,150,26	-	-
+3d/menu/mcoop_song1.tex	copy	110,390,1,26,97,390	-	-
+3d/menu/mcoop_song1.tex	rows	110,390,74,26	-	-
 3d/menu/mcoop_song1.tex	text	57,397,121,18	bubble:12-15:#ffffff:#101010:r:2	Kibun Jojo
-3d/menu/mcoop_song1.tex	copy	44,436,1,26,73,436	-	-
-3d/menu/mcoop_song1.tex	rows	44,436,140,26	-	-
+3d/menu/mcoop_song1.tex	copy	115,436,1,26,73,436	-	-
+3d/menu/mcoop_song1.tex	rows	115,436,69,26	-	-
 3d/menu/mcoop_song1.tex	text	41,443,137,18	bubble:12-15:#ffffff:#101010:r:2	Bambina
 3d/menu/mcoop_song2.tex	fill	26,22,158,9	-	-
 3d/menu/mcoop_song2.tex	copy	26,31,1,15,73,399	-	-
 3d/menu/mcoop_song2.tex	rows	26,31,158,15	-	-
 3d/menu/mcoop_song2.tex	text	27,26,151,21	bubble:12-15:#ffffff:#101010:r:2	Bang! Bang! Vacance!
-3d/menu/mcoop_song2.tex	fill	34,114,150,9	-	-
-3d/menu/mcoop_song2.tex	copy	34,123,1,15,73,399	-	-
-3d/menu/mcoop_song2.tex	rows	34,123,150,15	-	-
+3d/menu/mcoop_song2.tex	fill	144,114,40,9	-	-
+3d/menu/mcoop_song2.tex	copy	144,123,1,15,73,399	-	-
+3d/menu/mcoop_song2.tex	rows	144,123,40,15	-	-
 3d/menu/mcoop_song2.tex	text	34,121,144,18	bubble:12-15:#ffffff:#101010:r:2	Zoku
-3d/menu/mcoop_song2.tex	fill	46,160,138,9	-	-
-3d/menu/mcoop_song2.tex	copy	46,169,1,15,73,399	-	-
-3d/menu/mcoop_song2.tex	rows	46,169,138,15	-	-
+3d/menu/mcoop_song2.tex	fill	61,160,123,9	-	-
+3d/menu/mcoop_song2.tex	copy	61,169,1,15,73,399	-	-
+3d/menu/mcoop_song2.tex	rows	61,169,123,15	-	-
 3d/menu/mcoop_song2.tex	text	62,167,116,18	bubble:12-15:#ffffff:#101010:r:2	Music Hour
 3d/menu/mcoop_song2.tex	fill	26,251,158,10	-	-
 3d/menu/mcoop_song2.tex	copy	26,261,1,15,73,399	-	-
 3d/menu/mcoop_song2.tex	rows	26,261,158,15	-	-
 3d/menu/mcoop_song2.tex	text	27,255,151,22	bubble:12-15:#ffffff:#101010:r:2	Sekai wa Sore o Ai to Yobundaze
-3d/menu/mcoop_song2.tex	fill	34,390,150,9	-	-
-3d/menu/mcoop_song2.tex	copy	34,399,1,15,59,399	-	-
-3d/menu/mcoop_song2.tex	rows	34,399,150,15	-	-
+3d/menu/mcoop_song2.tex	fill	94,390,90,9	-	-
+3d/menu/mcoop_song2.tex	copy	94,399,1,15,59,399	-	-
+3d/menu/mcoop_song2.tex	rows	94,399,90,15	-	-
 3d/menu/mcoop_song2.tex	text	34,394,144,21	bubble:12-15:#ffffff:#101010:r:2	Samurai Blue
 3d/menu/mvs_song1.tex	copy	80,-1,1,26,34,-1	-	-
 3d/menu/mvs_song1.tex	rows	80,-1,104,26	-	-

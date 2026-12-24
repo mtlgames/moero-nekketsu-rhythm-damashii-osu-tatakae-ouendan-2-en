@@ -79,6 +79,10 @@ a byte left over. The first byte is a version: 8 (348 files) or 9 (1,730 files).
 ## English pictures into the ROM
 - **Lettering:** `gfx/letters/*.tsv` + `tools/letter.py` (operations at its top; fonts: `docs/fonts.md`) draw text over the
   Japanese PNGs. Hand-made PNGs win over it. `gfx/places.tsv` moves sprites that the game places one by one.
+  `tools/tidy.py [--write] [ID..]` finds text that touches its bubble's outline and specks left in bubbles, and repairs
+  them; `tools/changed.py` draws before/after sheets of pictures whose lettering changed since a git revision.
+- **Cache:** `tools/kept.py` keeps lettered pictures, tile files and review pairs in `work/cache/`, named by a hash of all
+  they are made from (tools, fonts, originals, lettering). It can be deleted at any time.
 - **Insert:** `tools/insert.py` puts all edited pictures of a tile file in together, adds tiles up to the layer's room and
   stops with a reason if something doesn't fit. `tools/build.py` runs it. `script/users.tsv` lists every map that uses a
   tile file (2,714 of them), also maps outside the inventory; `FALSE_PAIRS` in `insert.py` are maps that fit by name only.

@@ -61,7 +61,7 @@ id	op	where	style	text
 2d/mv/m01/KNC_04_B/bg2_s.screen	fill	28,23,19,85	#ffffff	-
 2d/mv/m01/KNC_04_B/bg2_s.screen	text	16,39,44,54	narrow:14	GROOOAR!!
 2d/mv/m01/KNC_06/bg3_s.screen	fill	26,32,18,76	#ffffff	-
-2d/mv/m01/KNC_06/bg3_s.screen	text	19,38,31,61	bubble:14	You're going down!
+2d/mv/m01/KNC_06/bg3_s.screen	text	21,41,31,61	bubble:14	You're going down!
 2d/mv/m01/ED_06_E/bg1_s.screen	fill	22,9,27,86	#ffffff	-
 2d/mv/m01/ED_06_E/bg1_s.screen	fill	21,30,14,14	#ffffff	-
 2d/mv/m01/ED_06_E/bg1_s.screen	text	16,21,38,64	narrow:13	Who'll settle the score? Find out next time!
@@ -75,6 +75,7 @@ id	op	where	style	text
 2d/mv/m01/ED_01/obj_s.cells	copy	48,128,32,64,132,0	-	-
 2d/mv/m01/ED_01/obj_s.cells	copy	48,184,32,64,48,56	-	-
 2d/mv/m01/ED_01/obj_s.cells	fill	28,158,23,61	#ffffff	-
+2d/mv/m01/ED_01/obj_s.cells	fill	62,192,2,1	#ffffff	-
 2d/mv/m01/ED_01/obj_s.cells	text	16,180,49,14	bubble:14	This is...
 2d/mv/m01/ED_02/obj_s.cells	cell	0,56,120,16,16,56,264	-	-
 2d/mv/m01/ED_02/obj_s.cells	cell	0,0,112,64,32,0,256	-	-
@@ -131,6 +132,7 @@ id	op	where	style	text
 2d/mv/m01/ED_05_B/obj_s.cells	fill	24,162,30,108	#ffffff	-
 2d/mv/m01/ED_05_B/obj_s.cells	fill	26,268,11,11	#ffffff	-
 2d/mv/m01/ED_05_B/obj_s.cells	fill	27,276,10,6	#ffffff	-
+2d/mv/m01/ED_05_B/obj_s.cells	fill	12,189,1,1	#ffffff	-
 2d/mv/m01/ED_05_B/obj_s.cells	text	14,180,48,76	narrow:12	The winner is Big Yuki-chaaan!!
 2d/mv/m01/ED_05_E/obj_s.cells	cell	0,0,0,96,128,0,128	-	-
 2d/mv/m01/ED_05_E/obj_s.cells	copy	64,192,32,64,64,64	-	-

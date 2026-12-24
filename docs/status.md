@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Phase 6 is done: the whole game is in English and in the build.
+- **Phase:** 8. QA in the emulator: not started. Phase 7 is done: `docs/polish.md` is ticked and the one-command check is green.
   (Phase 5's check, `boxtour.py check`, reads shots in `work/qa/`, not in git: on a fresh clone run `boxtour.py` first.)
 - **Done:**
   - Phase 0: repo, build, check, emulator.
@@ -35,14 +35,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
     crests, signs too small to read. Reviewers passed all 26 chapters of the story and every picture beside its original;
     `tools/offscreen.py` finds no text that runs off the screen. Verdicts are in `work/qa/`, not in git: on a fresh clone the
     two review tests are skipped.
+  - Phase 7: `docs/polish.md` groups the 1,364 small notes of the picture reviewers; each group is fixed or waived with a reason.
+    `tools/tidy.py` moves text off its bubble's outline and removes specks; coloured outlines no longer turn grey at their edge.
+    `tests/test_scope.py` checks that the build changes only the files the lettering, `script/strings.tsv` and `gfx/places.tsv`
+    name, and leaves code, header and file names alone. `tools/kept.py` caches lettered pictures in `work/cache/`.
+    The English build passed the whole debug check (223 scenes, 5 saves, 2,078 shots); a few pictures were touched up after it.
 - **Not covered by the debug tool:** screen 0x3 never comes up; wireless screens run with made-up players, and some of their
   dialogs and models were only seen by loading them in place of another file (SWAP); thumbnails of the parts on the result
   screen show only after a song that was really played (the `song_*` runs of `boxtour.py`).
-- **Next (phase 7):**
-  1. A check that the build changes nothing outside the files the lettering, `script/strings.tsv` and `gfx/places.tsv` name.
-  2. `docs/polish.md`: add the reviewers' notes on pictures, lines `ok ... minor: ...` in `work/qa/pictures/verdicts/*.tsv` (about 1,600,
-     many of pictures repaired since: only the last verdict of a picture counts). Fix or waive each group, tick it.
-  3. Set the check in `docs/status.json`, then the full debug check on the English build.
+- **Next (phase 8, QA in the emulator):**
+  1. Tour the English build with the debug tool (`tools/debug/check.py`, `explore.py`, `view.py --all`) and make contact sheets for
+     `work/qa/manifest.tsv`; have them reviewed with the skill's `vqa.py`, as `tools/review.py pictures` does for the pictures.
+  2. Every row of `script/graphics.tsv` in English in a zoomed cold-boot shot; stress saves (`tools/debug/save.py`); the skill's
+     `inkbox.py` and `textcover.py`.
+  3. Edit the `check` of phase 8 in `docs/status.json`: `$SKILL` is not a variable, use `$(python tools/skill.py)`.
 - **How text is changed:** `tools/batches.py fix FILE --since none` for the script, the same words in `gfx/letters/`
   (`tools/reletter.py`), then `tools/preview.py check SCENE` and `tools/offscreen.py SCENE`. `tools/debug/oneshot.py` plays a
   shot in the game with only its own pictures lettered: it shows when each bubble comes up (decision D15, D16). Any change makes its verdicts stale: `tools/review.py pictures`

@@ -28,6 +28,7 @@ from typing import NamedTuple
 import numpy as np
 
 import gfx
+import kept
 import nitro
 import omv
 from gfx import REPO, SRC, DoesNotFit, Obj
@@ -405,13 +406,22 @@ def insert(edits):
     for name, job in jobs.items():
         same, data = by_tiles[name], gfx.read(name)
         work = _screens if same[0].kind == "screen" else _cells
-        try:
-            data, maps = work(data, gfx.read_tiles(data), {u.map: gfx.read(u.map) for u in same}, job, min(u.room for u in same))
-        except DoesNotFit as e:
-            bad += [((same[0].kind, m, name), str(e)) for m in job]
-            continue
-        files.update(maps)
-        files[name] = data
+        maps, room = {u.map: gfx.read(u.map) for u in same}, min(u.room for u in same)
+        place = kept.path("inserted", name, same[0].kind, room, data, *(x for m in maps.items() for x in m),
+                          *(x for m, px in job.items() for x in (m, *(px if isinstance(px, Boxes) else (px, None)))))
+        have = kept.load(place)
+        if have is None:
+            try:
+                data, maps = work(data, gfx.read_tiles(data), maps, job, room)
+            except DoesNotFit as e:
+                bad += [((same[0].kind, m, name), str(e)) for m in job]
+                continue
+            have = {n: np.frombuffer(d, np.uint8) for n, d in [("tiles", data), *zip(map("map{}".format, range(len(maps))), maps.values())]}
+            kept.save(place, names=np.array(list(maps)), **have)
+        else:
+            maps = have.pop("names").tolist()
+        files[name] = have["tiles"].tobytes()
+        files.update((m, have[f"map{i}"].tobytes()) for i, m in enumerate(maps))
     return files, bad
 
 

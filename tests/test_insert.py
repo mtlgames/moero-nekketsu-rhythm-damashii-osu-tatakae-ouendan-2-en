@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools/debug")]
 import gfx
 import insert
+import kept
 import letter
 import marker
 import omv
@@ -137,6 +138,26 @@ def test_fonts_have_every_letter():
     for style in letter.STYLES.values():
         have = TTFont(ROOT / "fonts" / style.font).getBestCmap()
         assert not [chr(c) for c in range(0x20, 0x7F) if c not in have], style.font
+
+
+def test_an_outline_keeps_its_colour():
+    from PIL import Image
+    im = Image.new("RGBA", (80, 30), (0, 0, 0, 0))
+    letter._text(im, letter.Op("", "text", (0, 0, 80, 30), "bubble:14:#ffffff:#ffffff::2", "Cheer", ""))
+    px = np.array(im)
+    assert len(np.unique(px[..., 3])) > 2 and (px[px[..., 3] > 0][:, :3] == 255).all()  # soft edges, but no grey
+
+
+def test_kept_pictures_are_the_drawn_ones(tmp_path, monkeypatch):
+    ids = {"2d/menu/option_bg_t1.screen", "3d/menu/dlg_msg01.tex", "2d/mv/m02/KNB_02/obj_s.cells"}  # the last has boxes
+    monkeypatch.setattr(kept, "CACHE", tmp_path)
+    fresh, again = (letter.edits(ids)[0] for _ in range(2))
+    assert fresh.keys() == again.keys() and len(fresh) >= 3
+    assert any(isinstance(p, insert.Boxes) for p in fresh.values())
+    for a, b in zip(fresh.values(), again.values()):
+        assert type(a) is type(b) and all(np.array_equal(x, y) for x, y in (zip(a, b) if isinstance(a, insert.Boxes) else [(a, b)]))
+    one, two = (insert.insert(fresh) for _ in range(2))
+    assert one == two and one[0] and not one[1]
 
 
 def test_what_the_build_inserts_fits():

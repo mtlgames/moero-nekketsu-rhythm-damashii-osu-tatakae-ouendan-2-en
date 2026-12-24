@@ -8,7 +8,7 @@ id	op	where	style	text
 2d/mv/s12/OP_01_02/bg4_s.screen	fill	0,0,54,96	-	-
 2d/mv/s12/OP_01_02/bg4_s.screen	text	0,0,48,86	narrow:11-13:#000000:#ffffff::2	Rina\nShiratori\n(17), figure\nskating's\nrising star
 2d/mv/s12/OP_01_02/obj_m.cells	fill	9,12,15,40	#ffffff	-
-2d/mv/s12/OP_01_02/obj_m.cells	text	3,14,29,32	narrow:12-14	Mana!
+2d/mv/s12/OP_01_02/obj_m.cells	text	3,18,29,32	narrow:12-14	Mana!
 2d/mv/s12/OP_01_02/obj_m.cells	cell	1,-40,0,80,56,0,64	-	-
 2d/mv/s12/OP_01_02/obj_m.cells	text	0,64,80,56	bubble:12:#000000:#ffffff::2	Mana Shiratori\n(16),\nRina's sister
 2d/mv/s12/OP_01_02/obj_m.cells	cell	2,-12,0,64,48,0,128	-	-
@@ -19,7 +19,7 @@ id	op	where	style	text
 2d/mv/s12/OP_01_02/bg1_m.screen	text	17,42,31,40	narrow:12-13	Mana!
 2d/mv/s12/OP_01_02/bg1_m.screen	fill	17,96,16,40	#ffffff	-
 2d/mv/s12/OP_01_02/bg1_m.screen	fill	32,96,16,33	#ffffff	-
-2d/mv/s12/OP_01_02/bg1_m.screen	text	13,98,42,36	bubble:12-14::::o	Here,\ntake it!
+2d/mv/s12/OP_01_02/bg1_m.screen	text	11,97,42,36	bubble:12-14::::o	Here,\ntake it!
 2d/mv/s12/OP_01_02/bg2_m.screen	fill	20,2,15,59	#ffffff	-
 2d/mv/s12/OP_01_02/bg2_m.screen	fill	32,2,15,49	#ffffff	-
 2d/mv/s12/OP_01_02/bg2_m.screen	fill	45,3,15,48	#ffffff	-
@@ -156,7 +156,7 @@ id	op	where	style	text
 2d/mv/s12/OP_07_08/obj_m.cells	fill	16,571,18,136	#ffffff	-
 2d/mv/s12/OP_07_08/obj_m.cells	fill	23,705,10,11	#ffffff	-
 2d/mv/s12/OP_07_08/obj_m.cells	fill	34,571,18,61	#ffffff	-
-2d/mv/s12/OP_07_08/obj_m.cells	text	10,576,56,124	bubble:14-18	I want\nto see\nRina\none\nmore\ntime!
+2d/mv/s12/OP_07_08/obj_m.cells	text	8,576,56,124	bubble:14-18	I want\nto see\nRina\none\nmore\ntime!
 2d/mv/s12/IN_01/obj_s.cells	cell	0,0,0,48,72,0,80	-	-
 2d/mv/s12/IN_01/obj_s.cells	copy	8,80,8,8,112,0	-	-
 2d/mv/s12/IN_01/obj_s.cells	copy	16,80,24,8,68,0	-	-
@@ -190,7 +190,7 @@ id	op	where	style	text
 2d/mv/s12/IN_03/bg1_s.screen	fill	33,24,19,67	#ffffff	-
 2d/mv/s12/IN_03/bg1_s.screen	text	5,16,54,88	bubble::::o	I'm\ntrusting\nthem\nto you
 2d/mv/s12/IN_04/bg2_s.screen	fill	38,5,21,113	#ffffff	-
-2d/mv/s12/IN_04/bg2_s.screen	text	26,16,46,92	bubble:13-16	Let's\nskate\ntogether!
+2d/mv/s12/IN_04/bg2_s.screen	text	26,16,46,92	bubble:12	Let's\nskate\ntogether!
 2d/mv/s12/IN_05/bg3_s.screen	fill	23,24,22,60	#ffffff	-
 2d/mv/s12/IN_05/bg3_s.screen	text	6,20,52,66	bubble:16-20::::o	Coach
 2d/mv/s12/IN_05/bg2_s.screen	fill	24,13,18,100	#ffffff	-
@@ -200,7 +200,8 @@ id	op	where	style	text
 2d/mv/s12/KNA_01/bg2_s.screen	fill	76,4,18,103	#ffffff	-
 2d/mv/s12/KNA_01/bg2_s.screen	fill	93,3,18,23	#ffffff	-
 2d/mv/s12/KNA_01/bg2_s.screen	text	34,8,74,100	bubble:14-18	I can't\njump as\nwell as\nRina
-2d/mv/s12/KNA_02/bg0_s.screen	heal	88,6,28,74	#403018~90/#ffffff+1@patch	-
+2d/mv/s12/KNA_02/bg0_s.screen	heal	101,60,14,17	#403018~110/#ffffff~40+2@smooth	-
+2d/mv/s12/KNA_02/bg0_s.screen	heal	88,6,28,58	#403018~110/#ffffff~40+2@smooth	-
 2d/mv/s12/KNA_02/bg0_s.screen	text	74,12,52,52	bubble:12-14:#403018:#ffffff::2	Come on,\nup you\nget
 2d/mv/s12/KNA_02/bg1_s.screen	fill	12,21,16,70	#ffffff	-
 2d/mv/s12/KNA_02/bg1_s.screen	fill	16,88,12,13	#ffffff	-
@@ -213,7 +214,7 @@ id	op	where	style	text
 2d/mv/s12/KNA_05_BD/bg1_s.screen	fill	0,0,208,48	-	-
 2d/mv/s12/KNA_05_BD/bg1_s.screen	text	0,0,208,44	sfx:32-42:#f0ffff>#0088ff:#000000::3:4	SPLAAAT
 2d/mv/s12/KNA_05_BD/obj_s.cells	poly	34,22,46,22,54,32,52,44,36,68,21,66,20,56,26,38	#ffffff	-
-2d/mv/s12/KNA_05_BD/obj_s.cells	text	13,28,46,34	bubble:14-16:#000000:::-20	OWWW
+2d/mv/s12/KNA_05_BD/obj_s.cells	text	12,28,46,34	bubble:14-16:#000000:::-20	OWWW
 2d/mv/s12/KNA_06_BD/obj_s.cells	fill	0,0,32,32	-	-
 2d/mv/s12/KNA_06_BD/obj_s.cells	text	0,3,38,22	bubble:12-13:#000000:#ffffff::2:-12	PANT
 2d/mv/s12/KNA_06_BD/bg3_s.screen	fill	17,17,16,73	#ffffff	-
@@ -225,15 +226,15 @@ id	op	where	style	text
 2d/mv/s12/KNA_06_GD/bg1_s.screen	text	29,6,52,80	bubble:12-14	Rina,\nyou're\nwatching,\naren't you?
 2d/mv/s12/KNA_07/bg2_s.screen	fill	17,10,18,47	#ffffff	-
 2d/mv/s12/KNA_07/bg2_s.screen	fill	35,8,19,81	#ffffff	-
-2d/mv/s12/KNA_07/bg2_s.screen	text	11,8,45,88	bubble:12-15	There's\na long\nway to\ngo,\nMana!
+2d/mv/s12/KNA_07/bg2_s.screen	text	12,8,45,88	bubble:12-15	There's\na long\nway to\ngo,\nMana!
 2d/mv/s12/KNA_07/bg3_s.screen	fill	14,25,22,41	#ffffff	-
 2d/mv/s12/KNA_07/bg3_s.screen	text	7,24,36,42	bubble:15-19	Yes!
 2d/mv/s12/KNB_01/bg3_s.screen	fill	42,1,16,55	#ffffff	-
 2d/mv/s12/KNB_01/bg3_s.screen	fill	58,1,17,106	#ffffff	-
-2d/mv/s12/KNB_01/bg3_s.screen	text	30,8,48,104	bubble:12-15	She's\ncome a\nlong way,\nbut...
+2d/mv/s12/KNB_01/bg3_s.screen	text	34,7,48,104	bubble:12-15	She's\ncome a\nlong way,\nbut...
 2d/mv/s12/KNB_01/bg2_s.screen	fill	9,3,17,110	#ffffff	-
 2d/mv/s12/KNB_01/bg2_s.screen	fill	25,2,16,80	#ffffff	-
-2d/mv/s12/KNB_01/bg2_s.screen	text	5,8,50,100	bubble:12-15	If only\nshe had\nRina's\nspin...
+2d/mv/s12/KNB_01/bg2_s.screen	text	3,8,50,100	bubble:12-15	If only\nshe had\nRina's\nspin...
 2d/mv/s12/KNB_02/bg2_s.screen	fill	7,12,19,83	#ffffff	-
 2d/mv/s12/KNB_02/bg2_s.screen	fill	25,13,20,50	#ffffff	-
 2d/mv/s12/KNB_02/bg2_s.screen	fill	44,13,19,50	#ffffff	-
@@ -260,7 +261,7 @@ id	op	where	style	text
 2d/mv/s12/KNB_06_GD/obj_s.cells	fill	33,4,16,89	#ffffff	-
 2d/mv/s12/KNB_06_GD/obj_s.cells	text	12,12,42,84	bubble:12-14	Am I a\nlittle\ncloser\nto Rina\nnow...?
 2d/mv/s12/KNB_07/bg0_s.screen	fill	110,107,138,17	#ffffff	-
-2d/mv/s12/KNB_07/bg0_s.screen	text	110,109,114,14	bubble:10-12:#e82828	All-Japan Figure Skating
+2d/mv/s12/KNB_07/bg0_s.screen	text	110,107,114,14	bubble:10-12:#e82828	All-Japan Figure Skating
 2d/mv/s12/KNB_07/bg3_s.screen	fill	13,11,18,94	#ffffff	-
 2d/mv/s12/KNB_07/bg3_s.screen	fill	29,5,18,115	#ffffff	-
 2d/mv/s12/KNB_07/bg3_s.screen	fill	28,113,16,8	#ffffff	-
@@ -268,7 +269,7 @@ id	op	where	style	text
 2d/mv/s12/KNC_01/bg2_s.screen	fill	38,5,19,93	#ffffff	-
 2d/mv/s12/KNC_01/bg2_s.screen	fill	57,5,19,79	#ffffff	-
 2d/mv/s12/KNC_01/bg2_s.screen	fill	76,6,18,48	#ffffff	-
-2d/mv/s12/KNC_01/bg2_s.screen	text	33,8,62,98	bubble:14-18	This is\nwhere I\nmake\nTeam\nJapan!
+2d/mv/s12/KNC_01/bg2_s.screen	text	33,6,62,98	bubble:14-18	This is\nwhere I\nmake\nTeam\nJapan!
 2d/mv/s12/KNC_02/bg3_s.screen	fill	19,13,17,74	#ffffff	-
 2d/mv/s12/KNC_02/bg3_s.screen	fill	35,14,18,36	#ffffff	-
 2d/mv/s12/KNC_02/bg3_s.screen	text	4,10,58,80	bubble:13-16::::o	Mana,\nskating...

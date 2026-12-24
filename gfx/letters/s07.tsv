@@ -23,7 +23,7 @@ id	op	where	style	text
 2d/mv/s07/OP_01_02/obj_m.cells	fill	117,3,15,64	#ffffff	-
 2d/mv/s07/OP_01_02/obj_m.cells	fill	123,3,45,81	#ffffff	-
 2d/mv/s07/OP_01_02/obj_m.cells	text	2,10,52,90	bubble:11-14	You can't\nkeep\nwetting\nthe bed!
-2d/mv/s07/OP_01_02/obj_m.cells	text	113,6,58,90	bubble:11-14	Y-yeah! I\nwon't wet\nthe bed\nanymore!
+2d/mv/s07/OP_01_02/obj_m.cells	text	114,3,58,90	bubble:11-14	Y-yeah! I\nwon't wet\nthe bed\nanymore!
 2d/mv/s07/OP_03_04/bg0_s.screen	fill	62,4,34,53	#ffffff/#000000	-
 2d/mv/s07/OP_03_04/bg0_s.screen	text	63,6,32,49	bubble:11-13	That\nnight
 2d/mv/s07/OP_03_04/obj_s.cells	cell	0,0,-9,128,80,0,96	-	-
@@ -219,7 +219,7 @@ id	op	where	style	text
 2d/mv/s07/KNB_06_GD/bg2_s.screen	text	2,14,66,72	bubble:11-13	Run for it,\nkid,\nquick!
 2d/mv/s07/KNB_07_BD/bg2_s.screen	fill	36,2,13,84	#ffffff	-
 2d/mv/s07/KNB_07_BD/bg2_s.screen	fill	25,3,6,17	#ffffff	-
-2d/mv/s07/KNB_07_BD/bg2_s.screen	text	14,18,40,60	narrow:12-13	Mister\nSumo,\nyou're a...
+2d/mv/s07/KNB_07_BD/bg2_s.screen	text	14,15,40,60	narrow:12-13	Mister\nSumo,\nyou're a...
 2d/mv/s07/KNB_07_BD/bg1_s.screen	fill	28,8,23,45	#ffffff	-
 2d/mv/s07/KNB_07_BD/bg1_s.screen	fill	5,9,15,87	#ffffff	-
 2d/mv/s07/KNB_07_BD/bg1_s.screen	fill	36,54,6,41	#ffffff	-

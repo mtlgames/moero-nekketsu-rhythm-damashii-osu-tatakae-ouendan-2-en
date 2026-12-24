@@ -36,4 +36,6 @@ here (`../osu-tatakae-ouendan-en/docs/skill-gotchas.md`).
 - `emulator-qa.md`: `vqa.py` writes verdicts only when a whole chunk is done, so stopping a run loses its finished batches: choose `--jobs` before starting (6 reviewers did 1,825 pictures in about 75 minutes).
 - `emulator-qa.md`: `vqa.py` drops verdicts on names with `~`, `@` or `+` (its line pattern takes only letters, digits, `_ . / \ -`) and reports "NO VERDICT" on every run. Give sheets plain names, or widen the pattern.
 - `translation.md` story pass: `qa_gate.py verdict` counts `None. Round 1 had none either.` under Critical/Important as a finding and turns an `ok` into `issue`; the reviewer brief must ask for the bare word `None.`
+- `graphics.md` (lettering with PIL): `layer.paste(colour, mask=soft_mask)` on a transparent black layer blends the colour with black at the soft edges, so white outlines turn grey. Build the layer with `Image.merge("RGBA", (*Image.new("RGB", size, colour).split(), mask))`.
+- `graphics.md` (review): reviewers' "ok, minor" notes add up (1,364 of 2,540 pictures here). Group them by cause before the last review: one drawing mistake and one placement tool settled most of them, but every picture they touch needs a new verdict.
 - `emulator-qa.md`: `CMD > log; echo "exit $?"` in a background task always ends with exit code 0: read the printed code, not the notification.

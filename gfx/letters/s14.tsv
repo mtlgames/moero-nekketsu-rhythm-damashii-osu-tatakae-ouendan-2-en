@@ -17,7 +17,7 @@ id	op	where	style	text
 2d/mv/s14/OP_01_02/obj_m.cells	fill	70,13,37,54	#ffffff	-
 2d/mv/s14/OP_01_02/obj_m.cells	text	66,13,47,52	narrow:12-14	Not one\nmore\nline...
 2d/mv/s14/OP_01_02/obj_m.cells	fill	136,2,19,68	#ffffff	-
-2d/mv/s14/OP_01_02/obj_m.cells	text	131,14,30,50	narrow:11-14	I can't\nwrite!
+2d/mv/s14/OP_01_02/obj_m.cells	text	131,11,30,50	narrow:11-14	I can't\nwrite!
 2d/mv/s14/OP_01_02/bg0_m.screen	heal	0,140,118,38	#ff6000~100/#c02000~70/#ffb000~80/#000000+1@patch	-
 2d/mv/s14/OP_01_02/bg0_m.screen	text	0,138,118,40	sfx:30-44:#ffd000>#ff3000:#000000::3:10	SMASH
 2d/mv/s14/OP_03_04/obj_s.cells	fill	15,0,27,44	#ffffff	-
@@ -34,7 +34,7 @@ id	op	where	style	text
 2d/mv/s14/OP_03_04/obj_s.cells	fill	210,20,23,52	#ffffff	-
 2d/mv/s14/OP_03_04/obj_s.cells	text	210,20,30,50	narrow:13-16	...of\nlove!
 2d/mv/s14/OP_03_04/bg0_m.screen	fill	18,14,18,91	#ffffff	-
-2d/mv/s14/OP_03_04/bg0_m.screen	text	7,30,37,62	bubble:11	Without\nlove...
+2d/mv/s14/OP_03_04/bg0_m.screen	text	8,30,37,62	bubble:11	Without\nlove...
 2d/mv/s14/OP_03_04/bg0_m.screen	fill	219,12,22,76	#ffffff	-
 2d/mv/s14/OP_03_04/bg0_m.screen	poly	243,3,218,3,208,14,203,30,202,50,204,70,208,86,216,98,243,101	#000000	-
 2d/mv/s14/OP_03_04/bg0_m.screen	poly	242,6,220,6,213,15,209,30,208,50,209,69,213,84,220,95,242,97	#ffffff	-
@@ -45,6 +45,8 @@ id	op	where	style	text
 2d/mv/s14/OP_05_06/bg0_s.screen	rows	38,10,28,18	-	-
 2d/mv/s14/OP_05_06/bg0_s.screen	rows	38,28,31,23	-	-
 2d/mv/s14/OP_05_06/bg0_s.screen	heal	80,2,20,40	#000000~350/#ffffff~60+1@smooth	-
+2d/mv/s14/OP_05_06/bg0_s.screen	fill	66,16,3,2	#ffffff	-
+2d/mv/s14/OP_05_06/bg0_s.screen	fill	46,9,2,1	#ffffff	-
 2d/mv/s14/OP_05_06/bg0_s.screen	text	34,11,39,14	narrow:11-12:#e82020	Deadline:
 2d/mv/s14/OP_05_06/bg0_s.screen	text	36,25,37,28	bubble:11-13:#101010	1 day\nleft
 2d/mv/s14/OP_05_06/bg0_s.screen	text	66,16,48,18	sfx:13-15:#000000:#ffffff::2:-65	FLUTTER...
@@ -111,11 +113,11 @@ id	op	where	style	text
 2d/mv/s14/IN_01_e/bg3_s.screen	fill	24,52,42,26	#e01818/#701010	-
 2d/mv/s14/IN_01_e/bg3_s.screen	fill	33,78,9,9	#c01010	-
 2d/mv/s14/IN_01_e/bg3_s.screen	text	24,53,42,24	narrow:11:#ffffff	Intro to\nCheering
-2d/mv/s14/IN_01_n/bg2_s.screen	fill	18,51,38,27	#b02818/#f0d0a0	-
-2d/mv/s14/IN_01_n/bg2_s.screen	text	18,52,38,25	narrow:11:#ffffff	Life of a\nCicada
-2d/mv/s14/IN_01_n/bg2_s.screen	fill	180,52,38,27	#d88840/#804020	-
+2d/mv/s14/IN_01_n/bg2_s.screen	poly	25,65,53,61,53,80,26,85	#a02010	-
+2d/mv/s14/IN_01_n/bg2_s.screen	text	21,61,36,25	narrow:11:#ffffff::::6	Life of a\nCicada
+2d/mv/s14/IN_01_n/bg2_s.screen	poly	184,68,211,59,213,81,186,91	#f0d8b0	-
 2d/mv/s14/IN_01_n/bg2_s.screen	heal	183,77,12,16	#f0d8c0~110/#b01808~100@smooth	-
-2d/mv/s14/IN_01_n/bg2_s.screen	text	180,53,38,25	narrow:11:#ffffff:#902010::1	All About\nCats
+2d/mv/s14/IN_01_n/bg2_s.screen	text	181,63,37,25	narrow:11:#100808::::14	All About\nCats
 2d/mv/s14/IN_01_n/bg3_s.screen	fill	13,31,44,28	#d8b878/#685030	-
 2d/mv/s14/IN_01_n/bg3_s.screen	text	13,32,44,26	narrow:11:#101010	The Young\nNoble
 2d/mv/s14/IN_01_h/bg3_s.screen	fill	26,61,44,16	#c01818/#ffffff	-
@@ -131,7 +133,7 @@ id	op	where	style	text
 2d/mv/s14/IN_03_e/bg1_s.screen	fill	0,0,264,80	-	-
 2d/mv/s14/IN_03_e/bg1_s.screen	text	6,2,200,76	bubble:14-18:#707070	Glamorous delusions!?\nSwoon,\nbest-selling author!!
 2d/mv/s14/IN_04/bg1_s.screen	fill	24,2,40,108	#ffffff	-
-2d/mv/s14/IN_04/bg1_s.screen	text	14,20,68,80	bubble:14-16:::o	I've got\nto write,\nfast!
+2d/mv/s14/IN_04/bg1_s.screen	text	13,20,68,80	bubble:14-16:::o	I've got\nto write,\nfast!
 2d/mv/s14/IN_05_n/bg0_s.screen	fill	10,39,56,87	#ffffff	-
 2d/mv/s14/IN_05_n/bg0_s.screen	fill	116,18,28,54	-	-
 2d/mv/s14/IN_05_n/bg0_s.screen	text	3,40,74,76	bubble:11-13	The scene\nwhere she\nmeets her\nfirst man...
@@ -158,6 +160,7 @@ id	op	where	style	text
 2d/mv/s14/KNA_05_BD/bg1_s.screen	heal	99,106,26,15	#101018~200@lr	-
 2d/mv/s14/KNA_05_BD/bg1_s.screen	text	98,106,28,15	narrow:11:#101018	Soba
 2d/mv/s14/KNA_05_GD/bg2_s.screen	fill	26,4,38,45	#ffffff	-
+2d/mv/s14/KNA_05_GD/bg2_s.screen	fill	25,36,1,3	#ffffff	-
 2d/mv/s14/KNA_05_GD/bg2_s.screen	text	9,8,66,40	narrow:13-16	Let's\nca-noodle
 2d/mv/s14/KNA_05_BD/obj_s.cells	cell	0,0,0,72,104,320,0	-	-
 2d/mv/s14/KNA_05_BD/obj_s.cells	copy	320,0,64,64,152,0	-	-
@@ -304,7 +307,7 @@ id	op	where	style	text
 2d/mv/s14/ED_02/bg1_s.screen	fill	0,0,72,60	-	-
 2d/mv/s14/ED_02/bg1_s.screen	poly	2,4,14,9,20,0,28,6,38,0,46,7,60,3,60,14,70,19,62,28,70,37,59,40,62,52,48,48,40,58,32,49,20,57,17,45,3,47,9,35,0,27,9,19	#000000	-
 2d/mv/s14/ED_02/bg1_s.screen	poly	7,8,15,12,21,5,29,10,38,4,45,11,56,8,56,17,64,20,58,28,64,35,55,37,57,47,47,44,40,52,33,45,22,51,20,41,9,43,13,34,5,27,13,19	#ffffff	-
-2d/mv/s14/ED_02/bg1_s.screen	text	5,12,60,30	narrow:11-13	Ms.\nKamogawa!
+2d/mv/s14/ED_02/bg1_s.screen	text	6,10,60,30	narrow:11-13	Ms.\nKamogawa!
 2d/mv/s14/ED_02/bg2_s.screen	fill	6,0,56,64	#ffffff	-
 2d/mv/s14/ED_02/bg2_s.screen	text	4,6,66,56	bubble:12-15	A word\nfor all\nyour fans!
 2d/mv/s14/ED_03/bg3_s.screen	fill	0,0,248,136	-	-
@@ -332,6 +335,7 @@ id	op	where	style	text
 2d/mv/s14/ED_07_G/bg2_s.screen	fill	38,6,22,47	#ffffff	-
 2d/mv/s14/ED_07_G/bg2_s.screen	fill	16,2,30,6	#ffffff	-
 2d/mv/s14/ED_07_G/bg2_s.screen	fill	18,6,20,46	#ffffff	-
+2d/mv/s14/ED_07_G/bg2_s.screen	fill	47,5,3,1	#ffffff	-
 2d/mv/s14/ED_07_G/bg2_s.screen	text	6,8,64,44	narrow:11-14	...have a\nlovely\nromance!
 2d/mv/s14/ED_07_B/bg0_s.screen	rows	86,32,40,14	-	-
 2d/mv/s14/ED_07_B/bg0_s.screen	rows	86,42,50,6	-	-
@@ -346,6 +350,18 @@ id	op	where	style	text
 2d/mv/s14/ED_07_B/bg1_s.screen	heal	76,76,14,18	#000000~200+1@smooth	-
 2d/mv/s14/ED_07_B/bg1_s.screen	heal	30,52,46,30	*@smooth	-
 2d/mv/s14/ED_07_B/bg1_s.screen	heal	30,80,56,17	*@smooth	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	52,35,2,3	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	40,35,3,1	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	43,38,3,3	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	35,19,2,4	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	58,29,2,2	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	54,20,2,2	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	45,23,1,1	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	36,42,1,1	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	26,26,1,2	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	31,18,3,1	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	17,21,1,1	#ffffff	-
+2d/mv/s14/ED_07_B/bg1_s.screen	fill	49,17,1,2	#ffffff	-
 2d/mv/s14/ED_07_B/bg1_s.screen	text	10,19,58,24	bubble:13:#e82020	Deadline:
 2d/mv/s14/ED_07_B/bg1_s.screen	text	14,46,58,44	bubble:16-18:#101010	2 days\nleft
 2d/mv/s14/ED_08_S/bg0_s.screen	heal	40,30,180,86	#000000~450+1@smooth	-
@@ -353,7 +369,8 @@ id	op	where	style	text
 2d/mv/s14/ED_08_S/bg0_s.screen	text	56,52,144,24	bubble:19-24:#101010	- The End
 2d/mv/s14/ED_08_G/bg0_s.screen	heal	40,38,180,74	#000000~450+1@smooth	-
 2d/mv/s14/ED_08_G/bg0_s.screen	text	30,42,196,32	bubble:17-19:#101010	Shot Down by Love
-2d/mv/s14/ED_08_G/bg0_s.screen	text	60,78,136,32	bubble:22-28:#101010	- The End
+2d/mv/s14/ED_08_G/bg0_s.screen	fill	115,89,3,3	#ffffff	-
+2d/mv/s14/ED_08_G/bg0_s.screen	text	56,75,136,32	bubble:22-28:#101010	- The End
 2d/mv/s14/ED_08_B/bg0_s.screen	heal	40,38,180,74	#000000~450+1@smooth	-
 2d/mv/s14/ED_08_B/bg0_s.screen	text	30,42,196,32	bubble:17-19:#101010	Shot Down by Love
 2d/mv/s14/ED_08_B/bg0_s.screen	text	30,78,196,32	bubble:17-22:#101010	- To be continued...
@@ -368,6 +385,7 @@ id	op	where	style	text
 2d/mv/s14/OV_01/obj_s.cells	copy	420,138,32,32,120,48	-	-
 2d/mv/s14/OV_01/obj_s.cells	copy	444,138,32,32,204,48	-	-
 2d/mv/s14/OV_01/obj_s.cells	fill	430,96,32,50	#ffffff	-
+2d/mv/s14/OV_01/obj_s.cells	fill	462,104,1,4	#ffffff	-
 2d/mv/s14/OV_01/obj_s.cells	text	425,98,44,48	narrow:12-14	I...\nI just...
 2d/mv/s14/OV_01/obj_s.cells	fill	360,0,32,64	-	-
 2d/mv/s14/OV_01/obj_s.cells	text	355,22,42,18	bubble:13-15:#101010:#ffffff::2:-70	SLUMP
@@ -384,6 +402,11 @@ id	op	where	style	text
 2d/mv/s14/OV_03/bg1_s.screen	heal	76,74,14,18	#000000~200+1@smooth	-
 2d/mv/s14/OV_03/bg1_s.screen	heal	30,50,46,30	*@smooth	-
 2d/mv/s14/OV_03/bg1_s.screen	heal	30,78,56,17	*@smooth	-
+2d/mv/s14/OV_03/bg1_s.screen	fill	43,17,4,4	#ffffff	-
+2d/mv/s14/OV_03/bg1_s.screen	fill	35,37,3,3	#ffffff	-
+2d/mv/s14/OV_03/bg1_s.screen	fill	24,23,2,2	#ffffff	-
+2d/mv/s14/OV_03/bg1_s.screen	fill	59,18,1,1	#ffffff	-
+2d/mv/s14/OV_03/bg1_s.screen	fill	52,26,1,1	#ffffff	-
 2d/mv/s14/OV_03/bg1_s.screen	text	10,17,58,24	bubble:13:#e82020	Deadline:
 2d/mv/s14/OV_03/bg1_s.screen	text	14,46,58,44	bubble:16-18:#101010	1 day\nleft
 2d/mv/s14/OV_04/obj_s.cells	cell	3,-48,-2,64,24,0,140	-	-

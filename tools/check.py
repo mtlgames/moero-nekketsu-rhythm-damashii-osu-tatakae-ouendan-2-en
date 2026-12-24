@@ -22,7 +22,7 @@ def main():
     if any((ROOT / "rom").glob("*.nds")) and not (data / "data/2d").is_dir():
         import nitro
         nitro.unpack(data)  # once, before several test files want it
-    long = ("test_identity", "test_extract", "test_insert")  # first
+    long = ("test_identity", "test_extract", "test_insert", "test_scope")  # first
     tests = sorted((ROOT / "tests").glob("test_*.py"), key=lambda p: (p.stem not in long, p.name))
     failed = []
     with ThreadPoolExecutor(2) as pool:

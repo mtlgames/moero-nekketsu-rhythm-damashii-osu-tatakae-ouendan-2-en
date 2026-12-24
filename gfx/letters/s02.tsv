@@ -25,20 +25,23 @@ id	op	where	style	text
 2d/mv/s02/OP_01_02/obj_s.cells	fill	147,289,54,106	#ffffff	-
 2d/mv/s02/OP_01_02/obj_s.cells	fill	149,285,31,123	#ffffff	-
 2d/mv/s02/OP_01_02/obj_s.cells	fill	147,290,55,33	#ffffff	-
-2d/mv/s02/OP_01_02/obj_s.cells	text	154,294,62,104	bubble:13-16:::o	The famous Versailles Girls' Academy choir!!
+2d/mv/s02/OP_01_02/obj_s.cells	text	152,294,62,104	bubble:13-16:::o	The famous Versailles Girls' Academy choir!!
 2d/mv/s02/OP_01_02/obj_s.cells	cell	3,0,0,88,80,240,264	-	-
 2d/mv/s02/OP_01_02/obj_s.cells	text	240,264,88,80	bubble:11-13:#000000:#ffffff:l:2	Yuria Satake (16)\nLeft her city\nschool to join\nthe famous choir
 2d/mv/s02/OP_01_02/obj_m.cells	cell	0,0,-96,32,96,0,104	-	-
 2d/mv/s02/OP_01_02/obj_m.cells	copy	0,136,32,64,36,32	-	-
 2d/mv/s02/OP_01_02/obj_m.cells	copy	0,104,32,32,0,0	-	-
 2d/mv/s02/OP_01_02/obj_m.cells	fill	0,124,15,73	#ffffff	-
-2d/mv/s02/OP_01_02/obj_m.cells	text	0,122,20,76	narrow:11-12	I'd\nlike\nto\njoin!
+2d/mv/s02/OP_01_02/obj_m.cells	text	1,122,20,76	narrow:11-12	I'd\nlike\nto\njoin!
 2d/mv/s02/OP_01_02/obj_m.cells	cell	1,-8,0,40,40,40,104	-	-
 2d/mv/s02/OP_01_02/obj_m.cells	text	42,110,36,28	bubble:12:#000000:#ffffff::2:12	RATTLE
 2d/mv/s02/OP_01_02/obj_m.cells	cell	2,0,0,40,64,88,104	-	-
 2d/mv/s02/OP_01_02/obj_m.cells	copy	88,104,32,64,200,0	-	-
 2d/mv/s02/OP_01_02/obj_m.cells	copy	120,104,8,48,188,0	-	-
 2d/mv/s02/OP_01_02/obj_m.cells	fill	102,109,11,39	#ffffff	-
+2d/mv/s02/OP_01_02/obj_m.cells	fill	113,131,1,2	#ffffff	-
+2d/mv/s02/OP_01_02/obj_m.cells	fill	113,143,1,2	#ffffff	-
+2d/mv/s02/OP_01_02/obj_m.cells	fill	113,120,1,1	#ffffff	-
 2d/mv/s02/OP_01_02/obj_m.cells	text	93,122,30,26	bubble:11-14	Sa...
 2d/mv/s02/OP_03_04/obj_s.cells	cell	0,0,0,40,56,0,112	-	-
 2d/mv/s02/OP_03_04/obj_s.cells	copy	0,112,32,32,132,0	-	-
@@ -46,7 +49,7 @@ id	op	where	style	text
 2d/mv/s02/OP_03_04/obj_s.cells	copy	32,128,8,32,32,16	-	-
 2d/mv/s02/OP_03_04/obj_s.cells	copy	32,112,8,16,76,0	-	-
 2d/mv/s02/OP_03_04/obj_s.cells	fill	13,118,12,38	#ffffff	-
-2d/mv/s02/OP_03_04/obj_s.cells	text	5,128,30,24	bubble:11-14	Sa...
+2d/mv/s02/OP_03_04/obj_s.cells	text	4,128,30,24	bubble:11-14	Sa...
 2d/mv/s02/OP_03_04/obj_s.cells	cell	1,0,0,48,104,48,112	-	-
 2d/mv/s02/OP_03_04/obj_s.cells	copy	48,112,32,64,280,0	-	-
 2d/mv/s02/OP_03_04/obj_s.cells	copy	48,152,32,64,228,40	-	-
@@ -71,7 +74,7 @@ id	op	where	style	text
 2d/mv/s02/OP_05_06/obj_s.cells	copy	32,96,16,64,84,0	-	-
 2d/mv/s02/OP_05_06/obj_s.cells	copy	32,152,8,16,32,56	-	-
 2d/mv/s02/OP_05_06/obj_s.cells	fill	9,101,15,63	#ffffff	-
-2d/mv/s02/OP_05_06/obj_s.cells	text	3,124,36,30	bubble:11-14	Y-yes...
+2d/mv/s02/OP_05_06/obj_s.cells	text	1,124,36,30	bubble:11-14	Y-yes...
 2d/mv/s02/OP_05_06/obj_m.cells	cell	0,0,0,56,104,0,208	-	-
 2d/mv/s02/OP_05_06/obj_m.cells	copy	0,208,32,64,180,0	-	-
 2d/mv/s02/OP_05_06/obj_m.cells	copy	0,264,32,32,120,56	-	-
@@ -104,7 +107,7 @@ id	op	where	style	text
 2d/mv/s02/KNA_03/obj_s.cells	copy	64,120,8,24,140,16	-	-
 2d/mv/s02/KNA_03/obj_s.cells	copy	24,184,16,16,24,80	-	-
 2d/mv/s02/KNA_03/obj_s.cells	fill	18,118,29,59	#ffffff	-
-2d/mv/s02/KNA_03/obj_s.cells	text	10,132,54,40	bubble:14-20	SIIING!
+2d/mv/s02/KNA_03/obj_s.cells	text	10,128,54,40	bubble:14-20	SIIING!
 2d/mv/s02/KNA_04_BD/obj_s.cells	cell	1,0,0,72,128,0,136	-	-
 2d/mv/s02/KNA_04_BD/obj_s.cells	text	0,160,72,80	bubble:16-20:#000000:#ffffff::2	a\ndevil's\nscream
 2d/mv/s02/KNA_04_GD/obj_s.cells	cell	0,0,0,72,128,0,136	-	-
@@ -115,6 +118,7 @@ id	op	where	style	text
 2d/mv/s02/KNA_06_BD/obj_s.cells	copy	64,176,8,8,64,48	-	-
 2d/mv/s02/KNA_06_BD/obj_s.cells	fill	3,128,38,102	#ffffff	-
 2d/mv/s02/KNA_06_BD/obj_s.cells	fill	0,128,3,7	#ffffff	-
+2d/mv/s02/KNA_06_BD/obj_s.cells	fill	41,158,1,1	#ffffff	-
 2d/mv/s02/KNA_06_BD/obj_s.cells	text	4,152,46,70	bubble:12-16	Then quit, the lot of you!!
 2d/mv/s02/KNA_06_GD/obj_s.cells	cell	0,0,0,88,136,0,144	-	-
 2d/mv/s02/KNA_06_GD/obj_s.cells	copy	0,144,64,64,276,0	-	-
@@ -123,7 +127,8 @@ id	op	where	style	text
 2d/mv/s02/KNA_06_GD/obj_s.cells	copy	64,200,16,48,64,56	-	-
 2d/mv/s02/KNA_06_GD/obj_s.cells	copy	24,248,16,32,24,104	-	-
 2d/mv/s02/KNA_06_GD/obj_s.cells	fill	15,144,36,105	#ffffff	-
-2d/mv/s02/KNA_06_GD/obj_s.cells	text	10,174,58,64	bubble:14-18	Bravo, my savior!!
+2d/mv/s02/KNA_06_GD/obj_s.cells	fill	51,190,1,2	#ffffff	-
+2d/mv/s02/KNA_06_GD/obj_s.cells	text	8,174,58,64	bubble:14-18	Bravo, my savior!!
 2d/mv/s02/KNA_06_GD/obj_s.cells	cell	1,-24,0,56,72,96,144	-	-
 2d/mv/s02/KNA_06_GD/obj_s.cells	text	96,152,56,56	bubble:12-14:#000000:#ffffff::2	Oh, I'm\nnot...
 2d/mv/s02/KNA_07/obj_s.cells	cell	0,-40,-48,72,112,0,120	-	-
@@ -133,6 +138,7 @@ id	op	where	style	text
 2d/mv/s02/KNA_07/obj_s.cells	copy	64,168,8,48,140,48	-	-
 2d/mv/s02/KNA_07/obj_s.cells	fill	19,120,32,88	#ffffff	-
 2d/mv/s02/KNA_07/obj_s.cells	fill	26,120,23,94	#ffffff	-
+2d/mv/s02/KNA_07/obj_s.cells	fill	49,211,1,2	#ffffff	-
 2d/mv/s02/KNA_07/obj_s.cells	text	9,140,48,70	narrow:12-15	We'll babysit to earn club funds!!
 2d/mv/s02/KNB_03/obj_s.cells	cell	0,-80,0,80,96,0,104	-	-
 2d/mv/s02/KNB_03/obj_s.cells	copy	16,104,64,64,184,0	-	-
@@ -161,7 +167,7 @@ id	op	where	style	text
 2d/mv/s02/KNB_06_GD/obj_s.cells	copy	0,264,8,16,0,112	-	-
 2d/mv/s02/KNB_06_GD/obj_s.cells	copy	80,192,8,8,80,40	-	-
 2d/mv/s02/KNB_06_GD/obj_s.cells	fill	24,152,28,117	#ffffff	-
-2d/mv/s02/KNB_06_GD/obj_s.cells	text	12,180,58,72	bubble:14-18	Keep it up, my savior!!
+2d/mv/s02/KNB_06_GD/obj_s.cells	text	10,180,58,72	bubble:14-18	Keep it up, my savior!!
 2d/mv/s02/KNB_06_GD/obj_s.cells	cell	1,-40,-32,56,72,96,152	-	-
 2d/mv/s02/KNB_06_GD/obj_s.cells	text	96,160,56,56	bubble:12-14:#000000:#ffffff::2	Oh, I'm\nnot...
 2d/mv/s02/KNB_07/obj_s.cells	cell	0,-48,-64,88,112,0,120	-	-
@@ -180,11 +186,13 @@ id	op	where	style	text
 2d/mv/s02/KNC_01/obj_s.cells	fill	12,104,9,24	#ffffff	-
 2d/mv/s02/KNC_01/obj_s.cells	fill	31,104,9,68	#ffffff	-
 2d/mv/s02/KNC_01/obj_s.cells	fill	31,158,32,14	#ffffff	-
-2d/mv/s02/KNC_01/obj_s.cells	text	13,110,52,62	narrow:11-14	President!\nThe principal...
+2d/mv/s02/KNC_01/obj_s.cells	fill	63,114,1,2	#ffffff	-
+2d/mv/s02/KNC_01/obj_s.cells	text	16,110,52,62	narrow:11-14	President!\nThe principal...
 2d/mv/s02/KNC_01/obj_s.cells	cell	1,0,-63,64,64,104,104	-	-
 2d/mv/s02/KNC_01/obj_s.cells	copy	104,104,64,64,100,0	-	-
 2d/mv/s02/KNC_01/obj_s.cells	fill	109,104,35,51	#ffffff	-
-2d/mv/s02/KNC_01/obj_s.cells	text	110,109,48,42	bubble:12-16	He's in danger!
+2d/mv/s02/KNC_01/obj_s.cells	fill	144,121,1,1	#ffffff	-
+2d/mv/s02/KNC_01/obj_s.cells	text	108,108,48,42	bubble:12-16	He's in danger!
 2d/mv/s02/KNC_01/obj_s.cells	cell	2,0,-34,96,48,176,104	-	-
 2d/mv/s02/KNC_01/obj_s.cells	text	176,108,96,40	sfx:18-24:#ff0000:#000000::2:5	STOMP STOMP
 2d/mv/s02/KNC_03/obj_s.cells	cell	0,0,-79,96,96,0,104	-	-
@@ -224,6 +232,7 @@ id	op	where	style	text
 2d/mv/s02/ED_01/obj_s.cells	copy	32,280,24,8,32,128	-	-
 2d/mv/s02/ED_01/obj_s.cells	fill	0,162,35,119	#ffffff	-
 2d/mv/s02/ED_01/obj_s.cells	fill	0,163,38,47	#ffffff	-
+2d/mv/s02/ED_01/obj_s.cells	fill	35,210,1,1	#ffffff	-
 2d/mv/s02/ED_01/obj_s.cells	text	2,182,37,80	narrow:12-15	25th National Choir Contest
 2d/mv/s02/ED_01/obj_s.cells	cell	1,-16,0,56,72,72,152	-	-
 2d/mv/s02/ED_01/obj_s.cells	text	72,168,56,40	bubble:17:#000000:#ffffff::2:12	YAAAY
@@ -233,7 +242,7 @@ id	op	where	style	text
 2d/mv/s02/ED_02/obj_s.cells	copy	0,152,56,64,0,0	-	-
 2d/mv/s02/ED_02/obj_s.cells	copy	16,216,40,24,16,64	-	-
 2d/mv/s02/ED_02/obj_s.cells	fill	25,152,19,65	#ffffff	-
-2d/mv/s02/ED_02/obj_s.cells	text	12,160,40,56	bubble:12-14	And the winner is...
+2d/mv/s02/ED_02/obj_s.cells	text	14,160,40,56	bubble:12-14	And the winner is...
 2d/mv/s02/ED_02/obj_s.cells	cell	1,-10,-1,80,144,72,152	-	-
 2d/mv/s02/ED_02/obj_s.cells	copy	80,216,56,64,76,64	-	-
 2d/mv/s02/ED_02/obj_s.cells	copy	80,152,56,64,76,0	-	-
@@ -244,7 +253,7 @@ id	op	where	style	text
 2d/mv/s02/ED_02/obj_s.cells	copy	136,152,8,24,132,0	-	-
 2d/mv/s02/ED_02/obj_s.cells	copy	136,216,8,8,132,64	-	-
 2d/mv/s02/ED_02/obj_s.cells	fill	83,179,33,99	#ffffff	-
-2d/mv/s02/ED_02/obj_s.cells	text	85,184,42,88	narrow:12-15	the Versailles Girls' Academy choir!!
+2d/mv/s02/ED_02/obj_s.cells	text	84,187,42,88	narrow:12-15	the Versailles Girls' Academy choir!!
 2d/mv/s02/PLA_GK/obj_s.cells	cell	0,0,-3,208,96,0,104	-	-
 2d/mv/s02/PLA_GK/obj_s.cells	text	6,114,196,68	sfx:32-48:#ffff40>#ff1000:#000000::3:6	UOOOOOOH!
 2d/mv/s02/PLA_GK/obj_s.cells	cell	1,0,0,56,32,216,104	-	-
@@ -290,7 +299,7 @@ id	op	where	style	text
 2d/mv/s02/OV_03/obj_s.cells	cell	11,42,33,40,32,48,80	-	-
 2d/mv/s02/OV_03/obj_s.cells	text	48,80,40,32	bubble:16:#000000:#ffffff::2	Amen
 2d/mv/s02/OP_01_02/bg0_m.screen	fill	5,7,33,14	#f6f6f6	-
-2d/mv/s02/OP_01_02/bg0_m.screen	text	5,7,33,14	bubble:11-13:#736363	CHOIR
+2d/mv/s02/OP_01_02/bg0_m.screen	text	5,7,33,14	bubble:11-12:#736363	CHOIR
 2d/mv/s02/OP_01_02/bg1_m.screen	fill	5,7,34,14	#f6f6f6	-
 2d/mv/s02/OP_01_02/bg1_m.screen	text	5,7,34,14	bubble:11-13:#736363	CHOIR
 2d/mv/s02/OP_03_04/bg1_s.screen	heal	85,2,27,29	#000000/#ffffff+1@patch	-
@@ -301,7 +310,7 @@ id	op	where	style	text
 2d/mv/s02/OP_03_04/bg1_s.screen	heal	95,30,12,8	#000000~100/#888888~90+1@smooth	-
 2d/mv/s02/OP_03_04/bg1_s.screen	text	74,11,48,26	bubble:17:#000000:#ffffff::2:-8	EEP!
 2d/mv/s02/OP_03_04/bg0_m.screen	fill	83,2,152,61	#ffffff	-
-2d/mv/s02/OP_03_04/bg0_m.screen	text	84,2,154,62	narrow:11-14	Disbanded... disbanded... Our choir may be disbanded... Our proud Versailles choir has flopped at contests for years. Funds cut, members quit, only I, the president, remain... Unless we win this year's National Choir Contest...
+2d/mv/s02/OP_03_04/bg0_m.screen	text	84,1,154,62	narrow:11-14	Disbanded... disbanded... Our choir may be disbanded... Our proud Versailles choir has flopped at contests for years. Funds cut, members quit, only I, the president, remain... Unless we win this year's National Choir Contest...
 2d/mv/s02/OP_03_04/bg1_m.screen	fill	0,0,72,47	-	-
 2d/mv/s02/OP_03_04/bg1_m.screen	fill	0,47,6,50	-	-
 2d/mv/s02/OP_03_04/bg1_m.screen	heal	0,47,190,111	#c000ff~100/#ff90ff~90+2@patch	-
@@ -317,11 +326,11 @@ id	op	where	style	text
 2d/mv/s02/OP_03_04/bg1_m.screen	text	-10,40,182,96	sfx:56-72:#ffc0ff>#8000e0:#000000::4:-30	BOOM
 2d/mv/s02/OP_05_06/bg0_s.screen	fill	14,2,36,66	#000000	-
 2d/mv/s02/OP_05_06/bg0_s.screen	fill	183,0,32,56	#000000	-
-2d/mv/s02/OP_05_06/bg0_s.screen	text	2,6,62,54	bubble:12-14:#ffffff	This can't be...
+2d/mv/s02/OP_05_06/bg0_s.screen	text	0,6,62,54	bubble:12-14:#ffffff	This can't be...
 2d/mv/s02/OP_05_06/bg0_s.screen	text	172,2,62,48	bubble:12-14:#ffffff	I even changed schools...
 2d/mv/s02/OP_05_06/bg1_s.screen	fill	179,17,53,89	#ffffff	-
 2d/mv/s02/OP_05_06/bg1_s.screen	fill	201,13,22,100	#ffffff	-
-2d/mv/s02/OP_05_06/bg1_s.screen	text	170,26,64,86	bubble:14-17	Yuria! Let us join forces and fight on!!
+2d/mv/s02/OP_05_06/bg1_s.screen	text	169,26,64,86	bubble:14-16	Yuria! Let us join forces and fight on!!
 2d/mv/s02/OP_05_06/bg2_m2.screen	fill	222,5,25,66	#ffffff	-
 2d/mv/s02/OP_05_06/bg2_m2.screen	fill	226,4,7,71	#ffffff	-
 2d/mv/s02/OP_05_06/bg2_m2.screen	text	218,14,32,58	narrow:11-12	So, where are the others?
@@ -329,11 +338,15 @@ id	op	where	style	text
 2d/mv/s02/OP_05_06/bg2_m3.screen	fill	226,4,7,71	#ffffff	-
 2d/mv/s02/OP_05_06/bg2_m3.screen	text	218,14,32,58	narrow:11-12	So, where are the others?
 2d/mv/s02/OP_05_06/bg2_m3.screen	fill	17,7,16,54	#ffffff	-
+2d/mv/s02/OP_05_06/bg2_m3.screen	fill	16,25,1,2	#ffffff	-
+2d/mv/s02/OP_05_06/bg2_m3.screen	fill	16,32,1,1	#ffffff	-
 2d/mv/s02/OP_05_06/bg2_m3.screen	text	9,16,32,36	narrow:12-16	Gone!!
 2d/mv/s02/OP_05_06/bg2_m.screen	fill	222,5,25,66	#ffffff	-
 2d/mv/s02/OP_05_06/bg2_m.screen	fill	226,4,7,71	#ffffff	-
 2d/mv/s02/OP_05_06/bg2_m.screen	text	218,14,32,58	narrow:11-12	So, where are the others?
 2d/mv/s02/OP_05_06/bg2_m.screen	fill	17,7,16,54	#ffffff	-
+2d/mv/s02/OP_05_06/bg2_m.screen	fill	16,25,1,2	#ffffff	-
+2d/mv/s02/OP_05_06/bg2_m.screen	fill	16,32,1,1	#ffffff	-
 2d/mv/s02/OP_05_06/bg2_m.screen	text	9,16,32,36	narrow:12-16	Gone!!
 2d/mv/s02/OP_05_06/bg2_m.screen	fill	210,110,31,69	#ffffff	-
 2d/mv/s02/OP_05_06/bg2_m.screen	text	205,122,39,54	narrow:11-14	Then... the club funds?
@@ -351,6 +364,8 @@ id	op	where	style	text
 2d/mv/s02/IN_04_e/bg1_s.screen	fill	0,0,216,80	-	-
 2d/mv/s02/IN_04_e/bg1_s.screen	text	8,0,202,80	bubble:20-24:#ffffff:#404040:::3	Ring out, harmony!\nWin back the\ngolden voices!
 2d/mv/s02/IN_05_e/bg1_s.screen	fill	34,15,39,111	#ffffff	-
+2d/mv/s02/IN_05_e/bg1_s.screen	fill	73,85,1,3	#ffffff	-
+2d/mv/s02/IN_05_e/bg1_s.screen	fill	73,106,1,1	#ffffff	-
 2d/mv/s02/IN_05_e/bg1_s.screen	text	18,30,74,86	bubble:14-22:::o	First, we need members!
 2d/mv/s02/IN_06/bg2_s.screen	fill	0,0,224,80	-	-
 2d/mv/s02/IN_06/bg2_s.screen	text	0,0,224,64	sfx:36-52:#ffff40>#ff1000:#000000::3:5	UOOOOOOH!
@@ -364,7 +379,7 @@ id	op	where	style	text
 2d/mv/s02/KNA_01/bg2_s.screen	fill	24,0,35,90	#ffffff	-
 2d/mv/s02/KNA_01/bg2_s.screen	text	17,10,46,74	bubble:12-14	President, look how many want to join!
 2d/mv/s02/KNA_02/bg2_s.screen	fill	18,13,19,91	#ffffff	-
-2d/mv/s02/KNA_02/bg2_s.screen	text	10,30,34,58	narrow:11-13	Splendidly done!!
+2d/mv/s02/KNA_02/bg2_s.screen	text	11,30,34,58	narrow:11-13	Splendidly done!!
 2d/mv/s02/KNA_02/bg1_s.screen	fill	19,14,23,69	#ffffff	-
 2d/mv/s02/KNA_02/bg1_s.screen	text	11,28,42,48	bubble:12-16	Ready, and...
 2d/mv/s02/KNA_04_BD/bg1_s.screen	fill	0,0,200,56	-	-
@@ -381,7 +396,7 @@ id	op	where	style	text
 2d/mv/s02/KNA_04_GD/bg0_s.screen	poly	93,92,184,28,204,18	#ff98ac	-
 2d/mv/s02/KNA_04_GD/bg0_s.screen	text	2,4,204,40	sfx:32-42:#ffffff>#ffc0d0:#a02020::2	DOO-WAAAH
 2d/mv/s02/KNB_02/bg1_s.screen	fill	26,13,15,73	#ffffff	-
-2d/mv/s02/KNB_02/bg1_s.screen	text	10,30,46,40	narrow:13-15	A lullaby...
+2d/mv/s02/KNB_02/bg1_s.screen	text	9,30,46,40	narrow:13-15	A lullaby...
 2d/mv/s02/KNB_04_GD/bg0_s.screen	fill	0,0,208,96	-	-
 2d/mv/s02/KNB_04_GD/bg0_s.screen	poly	93,92,4,14,30,30	#ff98ac	-
 2d/mv/s02/KNB_04_GD/bg0_s.screen	poly	93,92,34,32,58,34	#f04868	-
@@ -403,6 +418,7 @@ id	op	where	style	text
 2d/mv/s02/KNB_06_BD/bg0_s.screen	poly	79,69,83,69,80,79,76,79	#101010	-
 2d/mv/s02/KNB_06_BD/bg0_s.screen	text	24,27,90,26	sfx:20-24:#000000:#ffffff::3:-73	WAAAH
 2d/mv/s02/KNB_06_BD/bg1_s.screen	fill	1,0,53,97	#ffffff	-
+2d/mv/s02/KNB_06_BD/bg1_s.screen	fill	50,97,1,1	#ffffff	-
 2d/mv/s02/KNB_06_BD/bg1_s.screen	text	3,8,58,88	bubble:14	You\nwon't get\npaid\nfor this!
 2d/mv/s02/KNC_02/bg1_s.screen	fill	28,12,20,114	#ffffff	-
 2d/mv/s02/KNC_02/bg1_s.screen	text	12,54,50,26	narrow:14-16	FORTISSIMO!!
@@ -422,6 +438,7 @@ id	op	where	style	text
 2d/mv/s02/KNC_06_GD/bg1_s.screen	fill	0,0,57,87	#ffffff	-
 2d/mv/s02/KNC_06_GD/bg1_s.screen	fill	206,0,38,91	#ffffff	-
 2d/mv/s02/KNC_06_GD/bg1_s.screen	fill	208,0,32,94	#ffffff	-
+2d/mv/s02/KNC_06_GD/bg1_s.screen	fill	57,31,1,1	#ffffff	-
 2d/mv/s02/KNC_06_GD/bg1_s.screen	text	3,8,60,60	bubble:14-16	Thank you, choir!
 2d/mv/s02/KNC_06_GD/bg1_s.screen	text	196,16,50,76	bubble:12-14	From now on, you have my support
 2d/mv/s02/PLA_GK/bg0_m.screen	fill	32,46,39,87	#f6eeee	-
@@ -458,6 +475,8 @@ id	op	where	style	text
 2d/mv/s02/ED_05/bg2_s.screen	fill	28,13,36,78	#ffffff	-
 2d/mv/s02/ED_05/bg2_s.screen	text	11,28,56,54	bubble:14-16	You all did so well
 2d/mv/s02/ED_05/bg1_s.screen	fill	2,14,20,81	#ffffff	-
+2d/mv/s02/ED_05/bg1_s.screen	fill	22,50,1,1	#ffffff	-
+2d/mv/s02/ED_05/bg1_s.screen	fill	22,46,1,1	#ffffff	-
 2d/mv/s02/ED_05/bg1_s.screen	text	3,34,30,34	bubble:14-18	Sir!
 2d/mv/s02/ED_06_B/bg2_s.screen	fill	29,0,66,95	#ffffff	-
 2d/mv/s02/ED_06_B/bg2_s.screen	text	18,12,80,90	bubble:14-18	For now, disbanding can wait a year!
@@ -468,7 +487,7 @@ id	op	where	style	text
 2d/mv/s02/ED_06_G/bg2_s.screen	text	8,24,43,44	narrow:13	As\npromised,
 2d/mv/s02/ED_06_G/bg2_s.screen	poly	47,56,46,58	#101010	-
 2d/mv/s02/ED_06_G/bg1_s.screen	fill	14,0,37,79	#ffffff	-
-2d/mv/s02/ED_06_G/bg1_s.screen	text	10,18,54,54	bubble:13-16	you won't be disbanded!
+2d/mv/s02/ED_06_G/bg1_s.screen	text	8,18,54,54	bubble:13-16	you won't be disbanded!
 2d/mv/s02/ED_06_S/bg2_s.screen	fill	18,0,22,73	#ffffff	-
 2d/mv/s02/ED_06_S/bg2_s.screen	text	10,24,40,40	narrow:13-16	The choir is
 2d/mv/s02/ED_06_S/bg1_s.screen	fill	12,0,40,71	#ffffff	-
@@ -479,12 +498,16 @@ id	op	where	style	text
 2d/mv/s02/ED_07_B/bg2_s.screen	text	0,12,48,64	bubble:12-14:#000000:#ffffff::2	This old\nguy's got\nno clout
 2d/mv/s02/ED_07_G/bg1_s.screen	fill	15,0,41,71	#ffffff	-
 2d/mv/s02/ED_07_G/bg1_s.screen	fill	26,71,19,13	#ffffff	-
+2d/mv/s02/ED_07_G/bg1_s.screen	fill	45,71,3,1	#ffffff	-
 2d/mv/s02/ED_07_G/bg1_s.screen	text	9,16,50,60	bubble:13-16	Thank you so much!
 2d/mv/s02/ED_07_G/bg2_s.screen	fill	1,1,43,91	#ffffff	-
 2d/mv/s02/ED_07_G/bg2_s.screen	fill	1,0,17,95	#ffffff	-
 2d/mv/s02/ED_07_G/bg2_s.screen	text	3,20,50,70	bubble:13-16	It's all thanks to you, Yuria!
 2d/mv/s02/ED_07_S/bg0_s.screen	fill	192,0,28,76	#ffffff	-
 2d/mv/s02/ED_07_S/bg0_s.screen	fill	192,0,7,78	#ffffff	-
+2d/mv/s02/ED_07_S/bg0_s.screen	fill	191,31,1,3	#ffffff	-
+2d/mv/s02/ED_07_S/bg0_s.screen	fill	191,55,1,2	#ffffff	-
+2d/mv/s02/ED_07_S/bg0_s.screen	fill	220,29,1,1	#ffffff	-
 2d/mv/s02/ED_07_S/bg0_s.screen	text	178,10,46,58	bubble:11-13	Thank you so much!
 2d/mv/s02/ED_07_S/bg0_s.screen	heal	108,106,18,31	*@tb	-
 2d/mv/s02/ED_07_S/bg0_s.screen	text	98,113,38,16	bubble:11:#311810:#fff6c0	WINNER
@@ -494,6 +517,7 @@ id	op	where	style	text
 2d/mv/s02/OV_01/bg0_s.screen	fill	26,62,16,5	-	-
 2d/mv/s02/OV_01/bg0_s.screen	text	2,12,68,40	bubble:16-18:#000000:#ffffff::2:8	Good effort
 2d/mv/s02/OV_01/bg1_s.screen	fill	11,0,47,76	#ffffff	-
+2d/mv/s02/OV_01/bg1_s.screen	fill	25,76,3,1	#ffffff	-
 2d/mv/s02/OV_01/bg1_s.screen	text	7,18,58,56	bubble:13-16	I'm terribly sorry,
 2d/mv/s02/OV_01/bg2_s.screen	fill	3,0,62,92	#ffffff	-
 2d/mv/s02/OV_01/bg2_s.screen	text	6,16,66,72	bubble:13-16	but the choir will be disbanded
@@ -506,4 +530,4 @@ id	op	where	style	text
 2d/mv/s02/OV_03/bg2_s.screen	poly	191,70,188,97	#736a6a	-
 2d/mv/s02/OV_03/bg2_s.screen	poly	176,97,188,97	#736a6a	-
 2d/mv/s02/OV_03/bg2_s.screen	fill	158,52,35,17	#d5bd9c/#625a5a	-
-2d/mv/s02/OV_03/bg2_s.screen	text	158,52,35,17	bubble:11-13:#393131	CHOIR
+2d/mv/s02/OV_03/bg2_s.screen	text	158,52,35,17	bubble:11-12:#393131	CHOIR

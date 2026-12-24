@@ -45,7 +45,7 @@ id	op	where	style	text
 2d/mv/s05/OP_01_02/obj_m.cells	fill	104,144,3,4	#ffffff	-
 2d/mv/s05/OP_01_02/obj_m.cells	fill	108,151,11,88	#ffffff	-
 2d/mv/s05/OP_01_02/obj_m.cells	fill	120,151,12,40	#ffffff	-
-2d/mv/s05/OP_01_02/obj_m.cells	text	106,144,26,94	narrow:12-14	He IS! At ME!
+2d/mv/s05/OP_01_02/obj_m.cells	text	105,144,26,94	narrow:12-14	He IS! At ME!
 2d/mv/s05/OP_01_02/obj_m.cells	cell	3,0,0,56,64,144,144	-	-
 2d/mv/s05/OP_01_02/obj_m.cells	text	144,146,56,60	sfx:11:#000000:#ffffff::2:0	Matsuko\nShirogane\n(50),\nhousewife
 2d/mv/s05/OP_01_02/obj_m.cells	cell	4,-1,0,56,96,200,144	-	-
@@ -88,7 +88,7 @@ id	op	where	style	text
 2d/mv/s05/OP_03_04/obj_s.cells	copy	201,312,15,6,213,64	-	-
 2d/mv/s05/OP_03_04/obj_s.cells	copy	216,312,4,6,228,64	-	-
 2d/mv/s05/OP_03_04/obj_s.cells	fill	205,266,14,39	#ffffff	-
-2d/mv/s05/OP_03_04/obj_s.cells	text	201,267,22,37	narrow:11-16:::o	Three!
+2d/mv/s05/OP_03_04/obj_s.cells	text	201,269,22,37	narrow:11-16:::o	Three!
 2d/mv/s05/OP_03_04/obj_s.cells	cell	4,0,0,64,80,248,248	-	-
 2d/mv/s05/OP_03_04/obj_s.cells	copy	248,248,50,64,264,0	-	-
 2d/mv/s05/OP_03_04/obj_s.cells	copy	250,312,30,14,266,64	-	-
@@ -201,6 +201,8 @@ id	op	where	style	text
 2d/mv/s05/KNA_02_BD/obj_s.cells	fill	48,173,8,40	#ffffff	-
 2d/mv/s05/KNA_02_BD/obj_s.cells	fill	48,176,5,36	-	-
 2d/mv/s05/KNA_02_BD/obj_s.cells	poly	49,172,53,172,56,182,52,194,56,204,56,214,53,214,53,204,49,194,53,182	#000000	-
+2d/mv/s05/KNA_02_BD/obj_s.cells	fill	59,174,1,3	#ffffff	-
+2d/mv/s05/KNA_02_BD/obj_s.cells	fill	59,164,1,3	#ffffff	-
 2d/mv/s05/KNA_02_BD/obj_s.cells	text	54,158,28,26	narrow:11-14:::o	GWEH!
 2d/mv/s05/KNA_02_BD/obj_s.cells	cell	2,0,0,48,72,96,136	-	-
 2d/mv/s05/KNA_02_BD/obj_s.cells	copy	96,136,32,64,416,0	-	-
@@ -233,6 +235,8 @@ id	op	where	style	text
 2d/mv/s05/KNA_02_GD/obj_s.cells	fill	242,86,12,29	#ffffff	-
 2d/mv/s05/KNA_02_GD/obj_s.cells	fill	245,111,9,4	#ffffff	-
 2d/mv/s05/KNA_02_GD/obj_s.cells	fill	247,113,6,4	#ffffff	-
+2d/mv/s05/KNA_02_GD/obj_s.cells	fill	254,109,1,2	#ffffff	-
+2d/mv/s05/KNA_02_GD/obj_s.cells	fill	254,99,1,1	#ffffff	-
 2d/mv/s05/KNA_02_GD/obj_s.cells	text	236,94,27,22	bubble:8:#000000	HMPH!
 2d/mv/s05/KNA_02_GD/obj_s.cells	cell	5,-24,0,48,40,0,160	-	-
 2d/mv/s05/KNA_02_GD/obj_s.cells	poly	47,179,42,183,43,189,36,190,34,196,27,194,21,198,16,193,9,193,9,187,2,184,6,179,2,174,9,171,9,165,16,165,21,160,27,164,34,162,36,168,43,169,42,175	#000000	-
@@ -258,7 +262,7 @@ id	op	where	style	text
 2d/mv/s05/KNA_03_GD/obj_s.cells	fill	28,168,16,98	#ffffff	-
 2d/mv/s05/KNA_03_GD/obj_s.cells	fill	28,262,13,12	#ffffff	-
 2d/mv/s05/KNA_03_GD/obj_s.cells	fill	13,168,14,36	#ffffff	-
-2d/mv/s05/KNA_03_GD/obj_s.cells	text	6,218,44,52	narrow:11	The Sunrise Gals have arrived!
+2d/mv/s05/KNA_03_GD/obj_s.cells	text	5,218,44,52	narrow:11	The Sunrise Gals have arrived!
 2d/mv/s05/KNA_03_GD/obj_s.cells	cell	1,-24,16,72,40,64,144	-	-
 2d/mv/s05/KNA_03_GD/obj_s.cells	text	64,144,72,40	sfx:15-18:#f00000:#000000::2:-20	NNNGH!
 2d/mv/s05/KNB_01/obj_s.cells	cell	1,0,0,128,136,0,136	-	-
@@ -339,7 +343,7 @@ id	op	where	style	text
 2d/mv/s05/KNC_02_GD/obj_s.cells	fill	9,113,28,7	#ffffff	-
 2d/mv/s05/KNC_02_GD/obj_s.cells	fill	13,146,13,4	#ffffff	-
 2d/mv/s05/KNC_02_GD/obj_s.cells	fill	26,197,7,11	#ffffff	-
-2d/mv/s05/KNC_02_GD/obj_s.cells	text	6,162,36,40	narrow:11	SEXY\nSHOWER!\nExtra\nlove!
+2d/mv/s05/KNC_02_GD/obj_s.cells	text	8,160,36,40	narrow:11	SEXY\nSHOWER!\nExtra\nlove!
 2d/mv/s05/KNC_03_BD/obj_s.cells	cell	0,0,0,56,112,0,112	-	-
 2d/mv/s05/KNC_03_BD/obj_s.cells	copy	0,112,32,64,180,0	-	-
 2d/mv/s05/KNC_03_BD/obj_s.cells	copy	32,112,18,64,152,0	-	-
@@ -455,7 +459,7 @@ id	op	where	style	text
 2d/mv/s05/ED_07_G/obj_s.cells	fill	0,128,6,6	#ffffff	-
 2d/mv/s05/ED_07_G/obj_s.cells	fill	8,132,13,104	#ffffff	-
 2d/mv/s05/ED_07_G/obj_s.cells	fill	22,131,13,82	#ffffff	-
-2d/mv/s05/ED_07_G/obj_s.cells	text	0,128,39,107	narrow:11-12	For such lovely ladies, my heart goes JIN2!
+2d/mv/s05/ED_07_G/obj_s.cells	text	1,126,39,107	narrow:11-12	For such lovely ladies, my heart goes JIN2!
 2d/mv/s05/ED_07_G/obj_s.cells	cell	1,0,0,88,32,64,128	-	-
 2d/mv/s05/ED_07_G/obj_s.cells	text	64,128,86,32	sfx:18-24:#000000:#ffffff::2:-8	WOW!!
 2d/mv/s05/ED_07_S/obj_s.cells	cell	0,0,-31,96,32,0,32	-	-
@@ -610,7 +614,7 @@ id	op	where	style	text
 2d/mv/s05/KNC_04_BD/bg1_s.screen	text	0,14,72,40	sfx:12-15:#000000:#ffffff	We overdid\nit...
 2d/mv/s05/KNC_05/bg1_s.screen	fill	20,22,17,101	#ffffff	-
 2d/mv/s05/KNC_05/bg1_s.screen	fill	38,23,15,29	#ffffff	-
-2d/mv/s05/KNC_05/bg1_s.screen	text	13,23,46,99	narrow:11-14:::o	You MOO-rons won't get away with this!
+2d/mv/s05/KNC_05/bg1_s.screen	text	12,23,46,99	narrow:11-14:::o	You MOO-rons won't get away with this!
 2d/mv/s05/PLB_GK/bg_m.screen	fill	152,1,70,38	#f8f8f8/#606860	-
 2d/mv/s05/PLB_GK/bg_m.screen	text	153,3,68,35	bubble:11:#005030	Shibahama\nHighway\nEntrance
 2d/mv/s05/PLB_GK/bg5_s.screen	fill	0,0,224,84	-	-
