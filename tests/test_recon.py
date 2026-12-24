@@ -17,6 +17,14 @@ def rows():
     return [line.split("\t") for line in lines[1:]]
 
 
+def test_no_file_name_leads_out_of_the_folder(tmp_path):
+    from nitro import inside
+    assert inside(tmp_path, "data/2d/x.NCGR_") == tmp_path / "data/2d/x.NCGR_"
+    for name in ("../x", "data/../../x", "/x", "C:/x"):
+        with pytest.raises(ValueError):
+            inside(tmp_path, name)
+
+
 @pytest.fixture(scope="module")
 def rom():
     dumps = sorted((ROOT / "rom").glob("*.nds"))

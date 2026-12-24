@@ -64,15 +64,24 @@ def expand(data):
     return ndspy.lz10.decompress(data)
 
 
+def inside(out, name):
+    """out / name; refuses a name from a game file that leads out of the folder (`..`, a drive, an absolute path)."""
+    path = out / name
+    if not path.resolve().is_relative_to(out.resolve()):
+        raise ValueError(f"{name!r} leads out of {out}")
+    return path
+
+
 def unpack(out):
     import ndspy.codeCompression
     import ndspy.rom
-    rom = ndspy.rom.NintendoDSRom.fromFile(str(next((REPO / "rom").glob("*.nds"))))
+    import check_rom
+    rom = ndspy.rom.NintendoDSRom.fromFile(str(check_rom.check()[0]))
     for i, name in rom_names(rom).items():
         data = rom.files[i]
         if name.endswith("_"):
             data = expand(data)
-        path = out / name
+        path = inside(out, name)
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
     (out / "arm9.bin").write_bytes(rom.arm9)
@@ -108,7 +117,7 @@ def unpack_child(srl, out):
         data = expand(narc.files[i]) if name.endswith("_") else narc.files[i]
         if re.search(r"\.N[CS]\w\w$", name):
             name += "_"
-        path = out / name
+        path = inside(out, name)
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
     print(f"{srl.name}: {len(narc.files)} files at ARM9 {at:#x} -> {out}")
@@ -701,8 +710,9 @@ def render_models(src, out):
             key = hashlib.sha1(im.tobytes() + repr(im.size).encode()).hexdigest()
             if key not in seen:
                 seen[key] = [f"{model}/{name}.png", fmt, im.size, []]
-                (out / model).mkdir(parents=True, exist_ok=True)
-                im.save(out / model / f"{name}.png", compress_level=1)
+                path = inside(out, f"{model}/{name}.png")
+                path.parent.mkdir(parents=True, exist_ok=True)
+                im.save(path, compress_level=1)
             seen[key][3].append(f"{model}:{name}")
     with open(out / "index.tsv", "w", encoding="utf-8", newline="\n") as f:
         f.write("png\tformat\tsize\ttextures\n")
