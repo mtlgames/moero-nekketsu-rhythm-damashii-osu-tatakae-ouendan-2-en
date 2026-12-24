@@ -228,8 +228,8 @@ id	op	where	style	text
 2d/mv/s07/KNB_07_GD/bg2_s.screen	text	7,28,52,50	bubble:12-14	Thank\nyou...
 2d/mv/s07/KNB_07_GD/bg1_s.screen	fill	15,8,18,120	#ffffff	-
 2d/mv/s07/KNB_07_GD/bg1_s.screen	fill	224,2,18,105	#ffffff	-
-2d/mv/s07/KNB_07_GD/bg1_s.screen	text	2,28,52,52	bubble:11-12	Thank\nyou...
-2d/mv/s07/KNB_07_GD/bg1_s.screen	text	207,40,46,54	bubble:11-12	...Mister\nSumo!!
+2d/mv/s07/KNB_07_GD/bg1_s.screen	text	2,28,52,52	bubble:11-12	...Mister\nSumo!!
+2d/mv/s07/KNB_07_GD/bg1_s.screen	text	198,28,52,50	bubble:12-14	Thank\nyou...
 2d/mv/s07/KNB_08/bg0_s.screen	heal	80,2,72,19	#000000/#ffffff+1@patch	-
 2d/mv/s07/KNB_08/bg0_s.screen	text	76,2,80,18	bubble:13:#000000:#ffffff::2:6	SPLAAASH
 2d/mv/s07/KNB_08/bg0_s.screen	poly	25,68,37,62,86,121,72,135	#ff3838	-

@@ -117,7 +117,7 @@ id	op	where	style	text
 2d/mv/s11/OP_01_02/obj_m.cells	fill	23,169,7,4	#ffffff	-
 2d/mv/s11/OP_01_02/obj_m.cells	fill	24,221,2,2	#ffffff	-
 2d/mv/s11/OP_01_02/obj_m.cells	fill	23,184,1,1	#ffffff	-
-2d/mv/s11/OP_01_02/obj_m.cells	text	23,170,56,60	narrow:12-15	Okayama-san,\nwould you\nkindly go...
+2d/mv/s11/OP_01_02/obj_m.cells	text	23,170,56,60	bubble:12-15	...and slay\nsome ogres?
 2d/mv/s11/OP_01_02/obj_m.cells	cell	1,-19,-2,80,96,96,152	-	-
 2d/mv/s11/OP_01_02/obj_m.cells	copy	96,152,29,96,68,0	-	-
 2d/mv/s11/OP_01_02/obj_m.cells	copy	125,152,1,96,96,0	-	-
@@ -148,7 +148,7 @@ id	op	where	style	text
 2d/mv/s11/OP_01_02/obj_m.cells	poly	119,162,152,161,156,172,156,230,150,240,121,240,114,230,110,200,112,175	#ffffff	-
 2d/mv/s11/OP_01_02/obj_m.cells	fill	151,233,5,7	#ffffff	-
 2d/mv/s11/OP_01_02/obj_m.cells	fill	153,163,3,3	#ffffff	-
-2d/mv/s11/OP_01_02/obj_m.cells	text	109,170,54,58	bubble:12-16	...and slay\nsome ogres?
+2d/mv/s11/OP_01_02/obj_m.cells	text	109,166,54,64	narrow:12-15	Okayama-san,\nwould you\nkindly go...
 2d/mv/s11/OP_01_02/obj_m.cells	poly	133,58,141,47,151,41,163,40,174,45,183,56,188,72,190,92,188,108,182,123,172,135,160,140,148,139,139,133,133,124	#ffffff	-
 2d/mv/s11/OP_01_02/obj_m.cells	fill	134,47,9,8	#ffffff	-
 2d/mv/s11/OP_01_02/obj_m.cells	fill	134,130,5,4	#ffffff	-

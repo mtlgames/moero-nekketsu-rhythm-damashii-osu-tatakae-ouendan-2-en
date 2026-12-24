@@ -8,6 +8,14 @@ close to its outline (sorted by their words), the others were read one by one. W
 ## Text
 
 - [x] `s08/KNC_04_GD` (bg3_s, bg2_s): both bubbles stand together for about 3 seconds, right one first; a text that works in either order: `Ahhh...` / `BLISS!`. Fixed.
+- [x] Reading order, after the second outside review of phase 7. Every shot with two or more texts was gone through with
+  `tools/order.py list`, 176 shots and the opening strips in question were looked at as the game plays them, and all pictures swapped
+  for a reviewer were checked: swapped only if both bubbles come up together.
+  - Both up at once and backwards, now swapped: `s10/KNA_03_GD`, `s10/KNB_02_GD`, `s10/ED_02`, `s11/OP_01_02`.
+  - `s07/KNB_07_GD`: "Thank you..." went to the other bubble when the second one came up; it stays in its own again.
+  - Now words that work in either order: `s08/KNA_02`, `s02/KNA_04` and `s02/KNB_04` (the four share one caption), `s15/KNE_05`,
+    the "Big bro!!" of `s04/KNA_07_BD`, `s04/KNB_06_BD` and `s04/KNC_06_BD`, `sb03/ED_04`.
+  - `tests/test_order.py` fails on a sentence cut with dots or a comma that reads backwards, and on a text that changes its bubble.
 
 ## Pictures: fixed
 

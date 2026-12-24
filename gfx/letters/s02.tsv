@@ -109,9 +109,9 @@ id	op	where	style	text
 2d/mv/s02/KNA_03/obj_s.cells	fill	18,118,29,59	#ffffff	-
 2d/mv/s02/KNA_03/obj_s.cells	text	10,128,54,40	bubble:14-20	SIIING!
 2d/mv/s02/KNA_04_BD/obj_s.cells	cell	1,0,0,72,128,0,136	-	-
-2d/mv/s02/KNA_04_BD/obj_s.cells	text	0,160,72,80	bubble:16-20:#000000:#ffffff::2	a\ndevil's\nscream
+2d/mv/s02/KNA_04_BD/obj_s.cells	text	0,160,72,80	bubble:16-20:#000000:#ffffff::2	A\ndevil's\nscream...
 2d/mv/s02/KNA_04_GD/obj_s.cells	cell	0,0,0,72,128,0,136	-	-
-2d/mv/s02/KNA_04_GD/obj_s.cells	text	0,184,72,80	bubble:16-20:#000000:#ffffff::2	an\nangel's\nsmile
+2d/mv/s02/KNA_04_GD/obj_s.cells	text	0,184,72,80	bubble:16-20:#000000:#ffffff::2	An\nangel's\nsmile...
 2d/mv/s02/KNA_06_BD/obj_s.cells	cell	0,0,-120,72,120,0,128	-	-
 2d/mv/s02/KNA_06_BD/obj_s.cells	copy	0,128,64,64,76,0	-	-
 2d/mv/s02/KNA_06_BD/obj_s.cells	copy	0,184,64,64,0,56	-	-
@@ -149,9 +149,9 @@ id	op	where	style	text
 2d/mv/s02/KNB_03/obj_s.cells	fill	31,118,24,58	#ffffff	-
 2d/mv/s02/KNB_03/obj_s.cells	text	23,132,50,38	bubble:14-20	COME ON!
 2d/mv/s02/KNB_04_BD/obj_s.cells	cell	0,0,-28,72,160,0,168	-	-
-2d/mv/s02/KNB_04_BD/obj_s.cells	text	0,200,72,96	bubble:14-18:#000000:#ffffff::2	a wake-up\ncall for\nbabies
+2d/mv/s02/KNB_04_BD/obj_s.cells	text	0,200,72,96	bubble:14-18:#000000:#ffffff::2	A wake-up\ncall for\nbabies...
 2d/mv/s02/KNB_04_GD/obj_s.cells	cell	0,0,0,72,128,0,136	-	-
-2d/mv/s02/KNB_04_GD/obj_s.cells	text	0,184,72,80	bubble:14-18:#000000:#ffffff::2	a\nmother's\nwarmth
+2d/mv/s02/KNB_04_GD/obj_s.cells	text	0,184,72,80	bubble:14-18:#000000:#ffffff::2	A\nmother's\nwarmth...
 2d/mv/s02/KNB_04_GD/obj_s.cells	cell	1,0,0,96,32,80,136	-	-
 2d/mv/s02/KNB_04_GD/obj_s.cells	text	80,136,96,32	sfx:22-28:#000000:#ffffff::2:5	ZZZ
 2d/mv/s02/KNB_05_BD/obj_s.cells	cell	0,-8,0,64,48,0,104	-	-
@@ -385,7 +385,7 @@ id	op	where	style	text
 2d/mv/s02/KNA_04_BD/bg1_s.screen	fill	0,0,200,56	-	-
 2d/mv/s02/KNA_04_BD/bg1_s.screen	text	10,2,180,52	sfx:34-44:#ffb0ff>#8000d0:#000000::3:4	BLEEEGH
 2d/mv/s02/KNA_04_GD/bg3_s.screen	fill	0,0,32,136	-	-
-2d/mv/s02/KNA_04_GD/bg3_s.screen	text	0,0,32,56	bubble:12-15:#000000:#ffffff::2	Their\nsong\nis...
+2d/mv/s02/KNA_04_GD/bg3_s.screen	text	0,0,32,56	bubble:12-15:#000000:#ffffff::2	...is\ntheir\nsong!
 2d/mv/s02/KNA_04_GD/bg0_s.screen	fill	0,0,208,96	-	-
 2d/mv/s02/KNA_04_GD/bg0_s.screen	poly	93,92,4,14,30,30	#ff98ac	-
 2d/mv/s02/KNA_04_GD/bg0_s.screen	poly	93,92,34,32,58,34	#f04868	-

@@ -247,7 +247,7 @@ id	op	where	style	text
 2d/mv/s04/KNA_07_BD/obj_s.cells	copy	0,112,64,64,68,0	-	-
 2d/mv/s04/KNA_07_BD/obj_s.cells	copy	0,176,64,48,0,64	-	-
 2d/mv/s04/KNA_07_BD/obj_s.cells	fill	30,128,17,73	#ffffff	-
-2d/mv/s04/KNA_07_BD/obj_s.cells	text	13,144,48,40	narrow:11-14	Big\nbro...
+2d/mv/s04/KNA_07_BD/obj_s.cells	text	13,144,48,40	narrow:11-14	Big\nbro!!
 2d/mv/s04/KNA_07_BD/obj_s.cells	cell	1,0,0,64,112,64,112	-	-
 2d/mv/s04/KNA_07_BD/obj_s.cells	copy	64,112,64,64,204,0	-	-
 2d/mv/s04/KNA_07_BD/obj_s.cells	copy	64,176,64,48,136,64	-	-
@@ -308,7 +308,7 @@ id	op	where	style	text
 2d/mv/s04/KNB_06_BD/obj_s.cells	copy	0,112,64,112,0,0	-	-
 2d/mv/s04/KNB_06_BD/obj_s.cells	copy	0,176,64,16,68,64	-	-
 2d/mv/s04/KNB_06_BD/obj_s.cells	fill	20,126,17,72	#ffffff	-
-2d/mv/s04/KNB_06_BD/obj_s.cells	text	5,142,48,40	narrow:11-14	Big\nbro...
+2d/mv/s04/KNB_06_BD/obj_s.cells	text	5,142,48,40	narrow:11-14	Big\nbro!!
 2d/mv/s04/KNB_06_BD/obj_s.cells	cell	1,-9,-1,64,112,64,112	-	-
 2d/mv/s04/KNB_06_BD/obj_s.cells	copy	64,112,64,112,136,0	-	-
 2d/mv/s04/KNB_06_BD/obj_s.cells	copy	64,176,64,16,204,64	-	-
@@ -350,7 +350,7 @@ id	op	where	style	text
 2d/mv/s04/KNC_06_BD/obj_s.cells	copy	56,176,32,48,240,64	-	-
 2d/mv/s04/KNC_06_BD/obj_s.cells	copy	80,112,32,112,204,0	-	-
 2d/mv/s04/KNC_06_BD/obj_s.cells	fill	75,131,18,74	#ffffff	-
-2d/mv/s04/KNC_06_BD/obj_s.cells	text	58,148,46,38	narrow:11-14	Big\nbro...
+2d/mv/s04/KNC_06_BD/obj_s.cells	text	58,148,46,38	narrow:11-14	Big\nbro!!
 2d/mv/s04/KNC_06_BD/obj_s.cells	cell	0,0,0,56,112,0,112	-	-
 2d/mv/s04/KNC_06_BD/obj_s.cells	copy	0,112,32,112,60,0	-	-
 2d/mv/s04/KNC_06_BD/obj_s.cells	copy	0,176,32,16,120,64	-	-

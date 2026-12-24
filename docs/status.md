@@ -43,6 +43,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     After the outside review of the phase: no dialogue or caption is under 11 pixels any more (`script/small_text.tsv` lists the
     signs that are, a test fails on any other), the dots inside the menus' blue ring are gone, two swapped answers of stage 1
     are in speaking order, and healed art is cached under a hash of the tools too (an edit of `letter.py` redraws everything).
+    After the second outside review: every shot was gone through for its reading order, 17 pictures changed (`docs/polish.md`), and
+    `tools/order.py` tests it (`list SHOT` prints what stands together, in reading order; sentences cut without dots or a comma
+    are only in that list). The picture reviewers, who see stills, now get the frame at which each text comes up. `order.py` and `tools/offscreen.py` now know where the sprites of the bottom screen stand.
 - **Not covered by the debug tool:** screen 0x3 never comes up; wireless screens run with made-up players, and some of their
   dialogs and models were only seen by loading them in place of another file (SWAP); thumbnails of the parts on the result
   screen show only after a song that was really played (the `song_*` runs of `boxtour.py`).
@@ -53,7 +56,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `inkbox.py` and `textcover.py`.
   3. Edit the `check` of phase 8 in `docs/status.json`: `$SKILL` is not a variable, use `$(python tools/skill.py)`.
 - **How text is changed:** `tools/batches.py fix FILE --since none` for the script, the same words in `gfx/letters/`
-  (`tools/reletter.py`), then `tools/preview.py check SCENE` and `tools/offscreen.py SCENE`. `tools/debug/oneshot.py` plays a
+  (`tools/reletter.py`), then `tools/preview.py check SCENE`, `tools/offscreen.py SCENE` and `tools/order.py`. `tools/debug/oneshot.py` plays a
   shot in the game with only its own pictures lettered: it shows when each bubble comes up (decision D15, D16). Any change makes its verdicts stale: `tools/review.py pictures`
   reviews what changed (one at a time: they share `work/qa/pictures/chunks`), `tools/review.py story CHAPTER` the chapter, and
   the skill's `qa_gate.py verdict` records the chapter's report. The words of a shout stacked in rows (`sfx` styles) count as one.

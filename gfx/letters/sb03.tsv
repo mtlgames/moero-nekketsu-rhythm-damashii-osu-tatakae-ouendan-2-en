@@ -487,7 +487,7 @@ id	op	where	style	text
 2d/mv/sb03/ED_03/bg0_s.screen	fill	165,49,5,24	#ffffff	-
 2d/mv/sb03/ED_03/bg0_s.screen	text	150,8,68,74	bubble:14-16	That's odd.\nI'm sure\nI threw\nhim out...
 2d/mv/SB03/ED_04/bg3_s.screen	fill	0,0,48,80	-	-
-2d/mv/SB03/ED_04/bg3_s.screen	text	0,20,48,42	bubble:14-16:#000000:#ffffff::2:8	Just\nkidding!
+2d/mv/SB03/ED_04/bg3_s.screen	text	0,20,48,42	bubble:14-16:#000000:#ffffff::2:8	Who\nknows!
 2d/mv/SB03/ED_04/bg2_s.screen	fill	48,3,14,109	#ffffff	-
 2d/mv/SB03/ED_04/bg2_s.screen	fill	28,4,15,54	#ffffff	-
 2d/mv/SB03/ED_04/bg2_s.screen	fill	67,4,15,109	#ffffff	-

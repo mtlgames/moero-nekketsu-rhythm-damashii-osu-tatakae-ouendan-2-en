@@ -19,7 +19,9 @@ lower piece in the shape of the piece that lies on it in the game is no fault. C
 - English cut off at the picture's or the bubble's edge, overlapping other English, hidden, or unreadable.
 - Reading order: English is read left to right, top to bottom. Two captions or bubbles of one speaker, or one sentence cut in two,
   that now read backwards because they kept the Japanese right-to-left places. Say which should change places. Two speakers whose
-  bubble tails fix the places are fine.
+  bubble tails fix the places are fine, and so are separate shouts of a word or two that read well in either order.
+  A still doesn't show when a bubble comes up. If the end of this brief lists a picture under "Times", its texts come up one
+  after the other in the game, at those frames (60 a second): the player reads them in that order, so their places are right as they are.
 - Damage a player notices at once: a bubble outline cut open, a big flat block over the art or a face, black or smeared patches.
 
 `ok`, with an optional note `minor: ...`: small blemishes one has to look for (a slightly flat repair, a stray pixel, type that is

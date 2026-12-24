@@ -222,10 +222,10 @@ id	op	where	style	text
 2d/mv/s10/KNA_03_GD/obj_s.cells	copy	128,232,8,8,200,112	-	-
 2d/mv/s10/KNA_03_GD/obj_s.cells	fill	6,121,16,60	#ffffff	-
 2d/mv/s10/KNA_03_GD/obj_s.cells	fill	26,121,15,61	#ffffff	-
-2d/mv/s10/KNA_03_GD/obj_s.cells	text	0,123,50,54	narrow:12-15	...a romance manga heroine!!
+2d/mv/s10/KNA_03_GD/obj_s.cells	text	0,123,50,54	narrow:12-15	Wooow!!\nI look\nlike...
 2d/mv/s10/KNA_03_GD/obj_s.cells	fill	109,121,17,95	#ffffff	-
 2d/mv/s10/KNA_03_GD/obj_s.cells	fill	129,122,16,82	#ffffff	-
-2d/mv/s10/KNA_03_GD/obj_s.cells	text	102,126,46,86	narrow:13-16	Wooow!!\nI look\nlike...
+2d/mv/s10/KNA_03_GD/obj_s.cells	text	102,126,46,86	narrow:12-15	...a romance manga heroine!!
 2d/mv/s10/KNA_04/bg1_s.screen	fill	20,3,16,62	#ffffff	-
 2d/mv/s10/KNA_04/bg1_s.screen	fill	37,3,16,59	#ffffff	-
 2d/mv/s10/KNA_04/bg1_s.screen	text	18,4,38,62	narrow:12-15	Sharp\nand\nmanly...
@@ -260,10 +260,10 @@ id	op	where	style	text
 2d/mv/s10/KNB_02_GD/obj_s.cells	copy	96,184,40,8,160,64	-	-
 2d/mv/s10/KNB_02_GD/obj_s.cells	copy	120,192,16,8,184,72	-	-
 2d/mv/s10/KNB_02_GD/obj_s.cells	fill	10,123,16,96	#ffffff	-
-2d/mv/s10/KNB_02_GD/obj_s.cells	text	0,130,40,76	narrow:12-14	...is heroic!
+2d/mv/s10/KNB_02_GD/obj_s.cells	text	0,130,40,76	narrow:12-14	Whoa!! Now this...
 2d/mv/s10/KNB_02_GD/obj_s.cells	fill	101,124,18,51	#ffffff	-
 2d/mv/s10/KNB_02_GD/obj_s.cells	fill	122,123,18,52	#ffffff	-
-2d/mv/s10/KNB_02_GD/obj_s.cells	text	86,122,54,54	bubble:12-14	Whoa!! Now this...
+2d/mv/s10/KNB_02_GD/obj_s.cells	text	86,122,54,54	bubble:12-14	...is heroic!
 2d/mv/s10/KNB_02_BD/bg0_s.screen	fill	50,0,18,30	-	-
 2d/mv/s10/KNB_02_BD/bg0_s.screen	fill	52,30,12,9	-	-
 2d/mv/s10/KNB_02_BD/bg0_s.screen	text	28,6,42,18	bubble:13-14:#000000:#ffffff::2:-10	Niiice
@@ -424,10 +424,10 @@ id	op	where	style	text
 2d/mv/s10/ED_02/obj_s.cells	fill	1,221,15,42	#ffffff	-
 2d/mv/s10/ED_02/obj_s.cells	fill	18,220,15,84	#ffffff	-
 2d/mv/s10/ED_02/obj_s.cells	fill	34,221,15,56	#ffffff	-
-2d/mv/s10/ED_02/obj_s.cells	text	1,224,56,80	narrow:13-16	...by chopping off those bangs!!
+2d/mv/s10/ED_02/obj_s.cells	text	1,224,56,80	narrow:13-16	Damn you!! I'll get even...
 2d/mv/s10/ED_02/obj_s.cells	fill	103,226,16,58	#ffffff	-
 2d/mv/s10/ED_02/obj_s.cells	fill	121,226,14,58	#ffffff	-
-2d/mv/s10/ED_02/obj_s.cells	text	96,220,45,66	narrow:11-13	Damn you!! I'll get even...
+2d/mv/s10/ED_02/obj_s.cells	text	96,220,45,66	narrow:11-13	...by chopping off those bangs!!
 2d/mv/s10/ED_02/obj_s.cells	cell	2,0,0,80,88,160,216	-	-
 2d/mv/s10/ED_02/obj_s.cells	text	160,236,80,48	sfx:24-30:#ffff60>#ff2000:#000000::2:-40	GRAAAH!
 2d/mv/s10/ED_03/bg3_s.screen	fill	26,60,18,26	-	-

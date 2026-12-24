@@ -219,9 +219,9 @@ id	op	where	style	text
 2d/mv/s08/KNA_01/obj_s.cells	fill	0,29,6,48	#ffffff	-
 2d/mv/s08/KNA_01/obj_s.cells	text	2,22,38,59	narrow:14	Behold the pride of our inn...
 2d/mv/s08/KNA_02/obj_s.cells	fill	23,21,17,66	#ffffff	-
-2d/mv/s08/KNA_02/obj_s.cells	text	9,31,41,43	bubble:15	...this is...!?
+2d/mv/s08/KNA_02/obj_s.cells	text	9,31,41,43	bubble:12-15	Is this...!?
 2d/mv/s08/KNA_02/obj_s.cells	fill	119,20,16,31	#ffffff	-
-2d/mv/s08/KNA_02/obj_s.cells	text	111,19,32,28	bubble:20	Th...
+2d/mv/s08/KNA_02/obj_s.cells	text	111,19,32,28	bubble:12-16	Huh!?
 2d/mv/s08/KNA_03_BD/bg2_s.screen	heal	78,9,24,30	#000000~80/#ffffff~110+2@patch	-
 2d/mv/s08/KNA_03_BD/bg2_s.screen	text	70,16,34,18	bubble:12:#000000:#ffffff::2:-20	FLOP
 2d/mv/s08/KNA_03_BD/bg1_s.screen	heal	0,0,22,28	#000000~80/#ffffff~110+2@patch	-

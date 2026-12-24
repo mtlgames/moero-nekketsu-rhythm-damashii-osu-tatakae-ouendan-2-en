@@ -55,6 +55,11 @@ def animations(name):
     return out
 
 
+def top(sprite):
+    """Where the sprite's screen begins: the bottom screen's sprites are placed as if it hung right below the top one."""
+    return HIGH if sprite.head == 1 else 0
+
+
 def places():
     """{(map file, tiles file): {(shot, cell or None, x, y)}}, names in small letters."""
     out = collections.defaultdict(set)
@@ -84,7 +89,8 @@ def places():
                     cells = animations(f"2d/{p.names[0]}.NANR_").get(n & 0xFF, ()) if p.type else (n & 0xFF,)
                     for x, y in rests(p.tracks[2], lo, hi):
                         for c in cells:
-                            out[f"2d/{p.cells}.ncer_".lower(), f"2d/{p.tiles}.ncgr_".lower()].add((s.name, c, x >> 12, y >> 12))
+                            out[f"2d/{p.cells}.ncer_".lower(), f"2d/{p.tiles}.ncgr_".lower()].add(
+                                (s.name, c, x >> 12, (y >> 12) - top(p)))
     return out
 
 

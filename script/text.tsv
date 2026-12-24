@@ -78,7 +78,7 @@ id	scene	shot	jp	en
 2d/mv/s00/close/obj_s.cells	s00	s00/close 3-6	こっそり/さぼるとは/何事だ!! | 出直して/来い!!	Sneaking out of practice, are you!? | Come back and do it right!!
 2d/mv/s01/OP_01_02/bg0_s.screen	s01	s01/OP_01_02 0-1230	花田家 | 花田金物店	The Hanadas | Hanada Hardware
 2d/mv/s01/OP_01_02/obj_s.cells	s01	s01/OP_01_02 90-93	うわー！/もうこんな/時間だ！ | ギャハハハハ | 花田 剛(24)/ただいま/就職活動中 | エントリーシート/どこだっ!?	Waaah! Is that the time!? | GYAHAHAHA | Tsuyoshi Hanada (24) Currently job hunting | Where's my form!?
-2d/mv/s01/OP_01_02/bg1_s.screen	s01	s01/OP_01_02 195-1230	履歴書！ | 会社案内！ | ポイ | ポイ | 不採用 | ×	Brochure! | Resume! | TOSS | TOSS | REJECTED | ~
+2d/mv/s01/OP_01_02/bg1_s.screen	s01	s01/OP_01_02 195-1230	履歴書！ | 会社案内！ | ポイ | ポイ | 不採用 | ×	Resume! | Brochure! | TOSS | TOSS | REJECTED | ~
 2d/mv/s01/OP_01_02/bg2_s.screen	s01	s01/OP_01_02 303-1230	不採用 | 不採用 | ダメ/です | 残念ながら/不採用です	REJECTED | REJECTED | NO GOOD | Sorry, you're REJECTED
 2d/mv/s01/OP_01_02/bg3_s.screen	s01	s01/OP_01_02 303-312	ポイ | 不採用	TOSS | REJECTED
 2d/mv/s01/OP_01_02/bg4_s.screen	s01	s01/OP_01_02 312-321	不採用	REJECTED
@@ -224,17 +224,17 @@ id	scene	shot	jp	en
 2d/mv/s02/KNA_02/bg1_s.screen	s02	s02/KNA_02 36-192	せーの！	Ready, and...
 2d/mv/s02/KNA_03/obj_s.cells	s02	s02/KNA_03 0-150	ハイィ	SIIING!
 2d/mv/s02/KNA_04_BD/bg1_s.screen	s02	s02/KNA_04_BD 0-249	ボヘェ〜	BLEEEGH
-2d/mv/s02/KNA_04_BD/obj_s.cells	s02	s02/KNA_04_BD 0-249	悪魔の叫び	a devil's scream
-2d/mv/s02/KNA_04_GD/bg3_s.screen	s02	s02/KNA_04_BD 0-249	その歌声は	Their song is...
-2d/mv/s02/KNA_04_GD/obj_s.cells	s02	s02/KNA_04_GD 0-246	天使の微笑	an angel's smile
+2d/mv/s02/KNA_04_BD/obj_s.cells	s02	s02/KNA_04_BD 0-249	悪魔の叫び	A devil's scream...
+2d/mv/s02/KNA_04_GD/bg3_s.screen	s02	s02/KNA_04_BD 0-249	その歌声は	...is their song!
+2d/mv/s02/KNA_04_GD/obj_s.cells	s02	s02/KNA_04_GD 0-246	天使の微笑	An angel's smile...
 2d/mv/s02/KNA_04_GD/bg0_s.screen	s02	s02/KNA_04_GD 24-66	ドゥワー	DOO-WAAAH
 2d/mv/s02/KNA_06_BD/obj_s.cells	s02	s02/KNA_06_BD 0-246	全員/やめちまえー!!	Then quit, the lot of you!!
 2d/mv/s02/KNA_06_GD/obj_s.cells	s02	s02/KNA_06_GD 15-18	良いじゃないかー/救世主!! | そ、そんな…	Bravo, my savior!! | Oh, I'm not...
 2d/mv/s02/KNA_07/obj_s.cells	s02	s02/KNA_07 12-15	子守で部費を/稼ぐのよ!!	We'll babysit to earn club funds!!
 2d/mv/s02/KNB_02/bg1_s.screen	s02	s02/KNB_02 12-18	ララバイ・・・	A lullaby...
 2d/mv/s02/KNB_03/obj_s.cells	s02	s02/KNB_03 0-150	カモン	COME ON!
-2d/mv/s02/KNB_04_BD/obj_s.cells	s02	s02/KNB_04_BD 0-249	寝る子も起こす	a wake-up call for babies
-2d/mv/s02/KNB_04_GD/obj_s.cells	s02	s02/KNB_04_GD 0-246	母の温もり | スヤー	a mother's warmth | ZZZ
+2d/mv/s02/KNB_04_BD/obj_s.cells	s02	s02/KNB_04_BD 0-249	寝る子も起こす	A wake-up call for babies...
+2d/mv/s02/KNB_04_GD/obj_s.cells	s02	s02/KNB_04_GD 0-246	母の温もり | スヤー	A mother's warmth... | ZZZ
 2d/mv/s02/KNB_04_GD/bg0_s.screen	s02	s02/KNB_04_GD 24-66	ねんねこりんりん/ねんね〜こりん	Hush-a-bye, baby, hush-a-byyye
 2d/mv/s02/KNB_05_BD/bg3_s.screen	s02	s02/KNB_05_BD 0-240	オギャー	WAAAH!
 2d/mv/s02/KNB_05_BD/obj_s.cells	s02	s02/KNB_05_BD 0-60	アヒー	AIEEE
@@ -439,7 +439,7 @@ id	scene	shot	jp	en
 2d/mv/s04/KNA_06_BD/bg3_s.screen	s04	s04/KNA_06_BD 0-159	ような/遅いような	...or is that slow?
 2d/mv/s04/KNA_06_BD/obj_s.cells	s04	s04/KNA_06_BD 0-159	シュバ | ドン！	SWISH | BAM!
 2d/mv/s04/KNA_06_GD/obj_s.cells	s04	s04/KNA_06_GD 0-210	シュバ | ドン！	SWISH | BAM!
-2d/mv/s04/KNA_07_BD/obj_s.cells	s04	s04/KNA_07_BD 0-210	兄ちゃんの | のろまー!! | ワシの/部屋が…	Big bro... | SLOWPOKE!! | My stable...
+2d/mv/s04/KNA_07_BD/obj_s.cells	s04	s04/KNA_07_BD 0-210	兄ちゃんの | のろまー!! | ワシの/部屋が…	Big bro!! | SLOWPOKE!! | My stable...
 2d/mv/s04/KNA_07_GD/obj_s.cells	s04	s04/KNA_07_GD 0-210	目にも/とまらぬ/ツッパリ/だー!!	Palm thrusts too fast for the eye to follow!!
 2d/mv/s04/IN_04_n/bg2_s.screen	s04	s04/KNA_08 0-237	粘りが/たりない・・・	I'm not sticky enough...
 2d/mv/s04/KNB_01/bg1_s.screen	s04	s04/KNB_01 0-159	マッチョ系/ムキムキ錦 | 四日目	The muscle man, Mukimukinishiki | Day 4
@@ -451,7 +451,7 @@ id	scene	shot	jp	en
 2d/mv/s04/KNB_05_GD/bg0_s.screen	s04	s04/KNB_05_GD 0-180	ワー	YAAAY
 2d/mv/s04/KNB_05_GD/bg2_s.screen	s04	s04/KNB_05_GD 0-180	ねばぁ	STICKYY
 2d/mv/s04/KNB_06_BD/bg1_s.screen	s04	s04/KNB_06_BD 0-219	さてと… | 転職/MAGAZINE	Right, then... | New Job Magazine
-2d/mv/s04/KNB_06_BD/obj_s.cells	s04	s04/KNB_06_BD 0-219	兄ちゃんの | 根性なしー	Big bro... | WIMP!!
+2d/mv/s04/KNB_06_BD/obj_s.cells	s04	s04/KNB_06_BD 0-219	兄ちゃんの | 根性なしー	Big bro!! | WIMP!!
 2d/mv/s04/KNB_06_GD/bg2_s.screen	s04	s04/KNB_06_GD 0-219	海老山、/土俵際で/すごい粘り/だー!!	Ebiyama sticks it out at the ring's edge!!
 2d/mv/s04/KNC_01/bg1_s.screen	s04	s04/KNC_01 0-159	パワー系/出過ノ杉 | 九日目	The powerhouse, Desuginosugi | Day 9
 2d/mv/s04/KNC_02/bg2_s.screen	s04	s04/KNC_02 0-231	出過ノ杉 VS 海老山	Desuginosugi VS Ebiyama
@@ -462,7 +462,7 @@ id	scene	shot	jp	en
 2d/mv/s04/KNC_05_BD/obj_s.cells	s04	s04/KNC_05_BD 0-180	パオー | ドン！	PAROOO | BAM!
 2d/mv/s04/KNC_05_GD/obj_s.cells	s04	s04/KNC_05_GD 0-210	パオーン | ドン！	PAROOO! | BAM!
 2d/mv/s04/KNC_06_BD/bg1_s.screen	s04	s04/KNC_06_BD 0-246	ホー | アンタも/かい!! | 転職/MAGAZINE	Hmmm... | You too!? | New Job Magazine
-2d/mv/s04/KNC_06_BD/obj_s.cells	s04	s04/KNC_06_BD 0-246	兄ちゃんの | バカー!!	Big bro... | DUMMY!!
+2d/mv/s04/KNC_06_BD/obj_s.cells	s04	s04/KNC_06_BD 0-246	兄ちゃんの | バカー!!	Big bro!! | DUMMY!!
 2d/mv/s04/KNB_06_GD/bg3_s.screen	s04	s04/KNC_06_GD 0-219	海老山、/迫力の/押し出しだ/パオーン!!	Ebiyama with a mighty push-out! PAROOO!!
 2d/mv/s04/KND_01/bg0_s.screen	s04	s04/KND_01 0-231	十四日目 | 鷹王子 VS 海老山	Day 14 | Takaoji VS Ebiyama
 2d/mv/s04/PLA_GK/bg5_s.screen	s04	s04/PLA_GK 0-21	ウオオオオオ	UOOOOH!
@@ -821,7 +821,7 @@ id	scene	shot	jp	en
 2d/mv/s08/IN_05_n/bg1_s.screen	s08	s08/IN_05_e 0-252	失敗しないように/しなくちゃ!!	I can't mess this up!!
 2d/mv/s08/IN_06/bg2_s.screen	s08	s08/IN_06 0-207	ゴォォォォォ	FWOOOSH
 2d/mv/s08/KNA_01/obj_s.cells	s08	s08/KNA_01 0-180	こちらが/当旅館自慢の | 日本庭園/ざーすの!	Behold the pride of our inn... | ...the Japanese garden, indeed!
-2d/mv/s08/KNA_02/obj_s.cells	s08	s08/KNA_02 0-162	これは!? | こっ	...this is...!? | Th...
+2d/mv/s08/KNA_02/obj_s.cells	s08	s08/KNA_02 0-162	これは!? | こっ	Is this...!? | Huh!?
 2d/mv/s08/KNA_03_BD/bg2_s.screen	s08	s08/KNA_03_BD 21-27	ビチ	FLOP
 2d/mv/s08/KNA_03_BD/bg1_s.screen	s08	s08/KNA_03_BD 27-33	ビチ	FLOP
 2d/mv/s08/KNA_03_BD/bg3_s.screen	s08	s08/KNA_03_BD 48-237	オリャー/――!!	HIYAAAAA!!
@@ -1585,7 +1585,7 @@ id	scene	shot	jp	en
 2d/mv/s15/KNE_02_BD/bg1_s.screen	s15	s15/KNE_02_BD 0-210	ズドーン	KABOOM
 2d/mv/s15/KNE_03_BD/bg1_s.screen	s15	s15/KNE_03_BD 0-228	ズガガガガガ	KRAKAKAKA
 2d/mv/s15/KNE_04_BD/bg2_s.screen	s15	s15/KNE_04_BD 54-315	シュゥゥゥゥゥ	FSSSHHHHH
-2d/mv/s15/KNE_05_e/bg2_s.screen	s15	s15/KNE_05_e 0-174	愛を	Love...
+2d/mv/s15/KNE_05_e/bg2_s.screen	s15	s15/KNE_05_e 0-174	愛を	LOVE!!
 2d/mv/s15/KNE_05_e/bg3_s.screen	s15	s15/KNE_05_e 0-174	信じろー!!	BELIEVE IN IT!!
 2d/mv/s15/KNE_05_x/bg3_s.screen	s15	s15/KNE_05_x 0-174	信じてー!!	Believe in it!!
 2d/mv/s15/KNF_01_BDn/obj_s.cells	s15	s15/KNF_01_BDe 0-216	ズドーン	KABOOM
@@ -1907,7 +1907,7 @@ id	scene	shot	jp	en
 2d/mv/sb03/ED_01/bg1_s.screen	sb03	sb03/ED_01 45-48	ママー	Mooom!
 2d/mv/sb03/ED_02/obj_s.cells	sb03	sb03/ED_02 36-270	サル君まだ/部屋にあったよ? | あら	Mr. Monkey was still in my room! | Oh my
 2d/mv/sb03/ED_03/bg0_s.screen	sb03	sb03/ED_03 0-237	変ねえ/確かに捨てたん/だけど…	That's odd. I'm sure I threw him out...
-2d/mv/SB03/ED_04/bg3_s.screen	sb03	sb03/ED_04 6-210	なーんてね	Just kidding!
+2d/mv/SB03/ED_04/bg3_s.screen	sb03	sb03/ED_04 6-210	なーんてね	Who knows!
 2d/mv/SB03/ED_04/bg2_s.screen	sb03	sb03/ED_04 21-210	アナタに会いたくて/帰ってきたんじゃ/ないの?	Maybe he missed you so much he came back?
 2d/mv/sb03/ED_05/bg2_s.screen	sb03	sb03/ED_05 0-345	サルくん…	Mr. Monkey...
 2d/mv/sb03/ED_06_B/obj_s.cells	sb03	sb03/ED_06_B 60-288	なんかズイブン/汚れてるわね…	He sure got filthy, though...

@@ -174,7 +174,7 @@ id	op	where	style	text
 2d/mv/s15/KNE_04_BD/bg2_s.screen	fill	0,0,256,256	-	-
 2d/mv/s15/KNE_04_BD/bg2_s.screen	text	0,12,208,36	sfx:24-32:#000000:#ffffff::2:9	FSSSHHHHH
 2d/mv/s15/KNE_05_e/bg2_s.screen	fill	15,18,29,40	#ffffff	-
-2d/mv/s15/KNE_05_e/bg2_s.screen	text	8,24,44,30	bubble:13-14	Love...
+2d/mv/s15/KNE_05_e/bg2_s.screen	text	8,24,44,30	bubble:13-14	LOVE!!
 2d/mv/s15/KNE_05_e/bg3_s.screen	fill	22,14,25,78	#ffffff	-
 2d/mv/s15/KNE_05_e/bg3_s.screen	text	14,32,40,48	narrow:12-14	BELIEVE\nIN IT!!
 2d/mv/s15/KNE_05_x/bg3_s.screen	fill	22,14,25,78	#ffffff	-

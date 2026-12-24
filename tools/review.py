@@ -15,6 +15,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 from preview import pair_name
@@ -57,7 +58,29 @@ def review(chapter, scenes):
     return chapter.stem, "done" if ok else f"FAILED (exit {p.returncode}): {(p.stdout + p.stderr)[-300:]}"
 
 
-def pictures(parts, jobs, passes):
+def times(names):
+    """Lines for the brief: which of these pictures (pair names) hold texts that come up one after the other. The first text may
+    have been on the screen before, drawn by another picture (s07/KNB_07_GD)."""
+    import gfx
+    import order
+    where, shots, out = order.appearances(), order.texts(), []
+    ops = order.letter.operations()
+    for pic in {p.id: p for p in gfx.pictures()}.values():
+        if pic.kind != "screen" or pair_name(pic.id) not in names:
+            continue
+        words = {op.text.replace("\\n", " ") for op in ops.get(pic.id, ()) if op.op == "text"}
+        for shot, screen in sorted({w[:2] for w in where.get((pic.map.lower(), pic.tiles.lower()), ())}):
+            start = {}
+            for t in shots.get(shot, ()):
+                if t.screen == screen and t.words in words:
+                    start[t.words] = min(t.start, start.get(t.words, t.start))
+            if start and max(start.values()) - min(start.values()) >= order.LATE:
+                out.append(f"- {pair_name(pic.id)}: " + ", ".join(f'"{w}" at frame {t}' for w, t in sorted(start.items(), key=lambda k: k[1])))
+                break
+    return out
+
+
+def pictures(parts, jobs, passes, again=False):
     if run("tools/preview.py", "pairs", *parts).returncode:
         return 1
     parts = [pair_name(p) for p in parts]
@@ -67,6 +90,13 @@ def pictures(parts, jobs, passes):
     shutil.rmtree(chunks, ignore_errors=True)
     run(gate, "todo", manifest, PICTURES / "verdicts", "--size", "40", "--out-dir", chunks, capture_output=True)
     files = sorted(chunks.glob("*.txt"))
+    if again:
+        for f in files:
+            f.unlink()
+        chunks.mkdir(parents=True, exist_ok=True)
+        files = [chunks / f"again_{int(time.time())}.txt"]  # a new name: the newest verdict counts
+        files[0].write_text("".join(f"{p.stem}\t{p.as_posix()}\n" for p in sorted((PICTURES / "pairs").glob("*.png"))),
+                            encoding="utf-8", newline="\n")
     for f in files:
         rows = [row for row in f.read_text(encoding="utf-8").splitlines() if not parts or any(p in row for p in parts)]
         f.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
@@ -74,7 +104,11 @@ def pictures(parts, jobs, passes):
     if not files:
         print("every picture has a current verdict")
         return 0
-    bad = run(SCRIPTS / "vqa.py", AGENT, *files, "--verdicts", PICTURES / "verdicts", "--brief", "docs/pictures-brief.md",
+    brief = PICTURES / "brief.md"
+    late = times({row.split("\t")[0] for f in files for row in f.read_text(encoding="utf-8").splitlines()})
+    brief.write_text((REPO / "docs/pictures-brief.md").read_text(encoding="utf-8") + "\nTimes:\n" + "\n".join(late or ["- none"]) + "\n",
+                     encoding="utf-8", newline="\n")
+    bad = run(SCRIPTS / "vqa.py", AGENT, *files, "--verdicts", PICTURES / "verdicts", "--brief", brief,
               "--batch", "10", "--jobs", jobs, "--passes", passes).returncode
     for f in files:
         verdict = PICTURES / "verdicts" / f"{f.stem}.tsv"
@@ -90,9 +124,12 @@ def main():
     ap.add_argument("chapters", nargs="*")
     ap.add_argument("--jobs", type=int)
     ap.add_argument("--passes", type=int, default=1)
+    ap.add_argument("--again", action="store_true", help="pictures: judge PART again, unchanged or not (after an edit of the brief)")
     a = ap.parse_args()
     if a.what == "pictures":
-        return pictures(a.chapters, a.jobs or 8, a.passes)
+        if a.again and not a.chapters:
+            ap.error("--again needs a PART")
+        return pictures(a.chapters, a.jobs or 8, a.passes, a.again)
     a.jobs = a.jobs or 5
     todo = {c: s for c, s in chapters().items() if not a.chapters or any(n in c.name for n in a.chapters)}
     if not a.chapters:
