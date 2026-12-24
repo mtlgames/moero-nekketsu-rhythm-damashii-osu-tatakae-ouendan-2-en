@@ -37,9 +37,10 @@ id	op	where	style	text
 2d/mv/s13/OP_01_02/bg2_s.screen	poly	51,45,58,43,66,42,70,44,78,51,78,55,69,48,65,46,58,47,52,49	#000000	-
 2d/mv/s13/OP_01_02/bg2_s.screen	poly	48,58,57,60,64,62,72,65,78,66,78,68,68,68,60,65,54,63,47,61	#000000	-
 2d/mv/s13/OP_01_02/bg2_s.screen	poly	47,4,52,6,56,13,58,24,56,30,55,38,53,45,50,49,49,46,52,40,53,30,55,24,53,15,49,9,45,6	#100800	-
-2d/mv/s13/OP_01_02/bg2_s.screen	text	0,61,68,23	narrow:11	Our rigs are\npure power!
-2d/mv/s13/OP_01_02/bg2_s.screen	fill	2,84,76,29	#ffffff/#000000	-
-2d/mv/s13/OP_01_02/bg2_s.screen	text	3,84,74,28	narrow:9	Yamashita Heavy\nIndustries,\nKosuke Yamashita (35)
+2d/mv/s13/OP_01_02/bg2_s.screen	text	0,60,68,22	narrow:11	Our rigs are\npure power!
+2d/mv/s13/OP_01_02/bg2_s.screen	fill	2,82,76,31	#ffffff	-
+2d/mv/s13/OP_01_02/bg2_s.screen	fill	2,82,76,1	#000000	-
+2d/mv/s13/OP_01_02/bg2_s.screen	text	2,83,76,30	narrow:11	Yamashita Heavy\nIndustries,\nKosuke Yamashita (35)
 2d/mv/s13/OP_01_02/bg3_s.screen	fill	12,2,57,36	#ffffff	-
 2d/mv/s13/OP_01_02/bg3_s.screen	fill	36,36,36,6	#ffffff	-
 2d/mv/s13/OP_01_02/bg3_s.screen	fill	20,36,9,5	#ffffff	-
@@ -54,8 +55,8 @@ id	op	where	style	text
 2d/mv/s13/OP_01_02/bg3_s.screen	fill	57,96,20,5	#ffffff	-
 2d/mv/s13/OP_01_02/bg3_s.screen	fill	61,100,16,4	#ffffff	-
 2d/mv/s13/OP_01_02/bg3_s.screen	fill	65,104,12,9	#ffffff	-
-2d/mv/s13/OP_01_02/bg3_s.screen	fill	50,50,27,48	#ffffff/#000000	-
-2d/mv/s13/OP_01_02/bg3_s.screen	text	51,51,25,46	narrow:9	Yamada\nMotors,\nSoji\nYamada\n(36)
+2d/mv/s13/OP_01_02/bg3_s.screen	fill	48,50,30,53	#ffffff/#000000	-
+2d/mv/s13/OP_01_02/bg3_s.screen	text	49,51,28,51	narrow:11	Yamada\nMotors,\nSoji\nYamada\n(36)
 2d/mv/s13/OP_01_02/obj_m.cells	fill	8,3,98,16	#ffffff	-
 2d/mv/s13/OP_01_02/obj_m.cells	text	6,0,104,25	bubble:11-12	Big business,\nhere we come!
 2d/mv/s13/OP_01_02/bg1_m.screen	heal	21,86,39,36	#ff0000~110/#000000+1@smooth	-

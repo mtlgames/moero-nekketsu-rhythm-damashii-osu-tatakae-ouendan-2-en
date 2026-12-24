@@ -78,7 +78,7 @@ id	scene	shot	jp	en
 2d/mv/s00/close/obj_s.cells	s00	s00/close 3-6	こっそり/さぼるとは/何事だ!! | 出直して/来い!!	Sneaking out of practice, are you!? | Come back and do it right!!
 2d/mv/s01/OP_01_02/bg0_s.screen	s01	s01/OP_01_02 0-1230	花田家 | 花田金物店	The Hanadas | Hanada Hardware
 2d/mv/s01/OP_01_02/obj_s.cells	s01	s01/OP_01_02 90-93	うわー！/もうこんな/時間だ！ | ギャハハハハ | 花田 剛(24)/ただいま/就職活動中 | エントリーシート/どこだっ!?	Waaah! Is that the time!? | GYAHAHAHA | Tsuyoshi Hanada (24) Currently job hunting | Where's my form!?
-2d/mv/s01/OP_01_02/bg1_s.screen	s01	s01/OP_01_02 195-1230	履歴書！ | 会社案内！ | ポイ | ポイ | 不採用 | ×	Resume! | Brochure! | TOSS | TOSS | REJECTED | ~
+2d/mv/s01/OP_01_02/bg1_s.screen	s01	s01/OP_01_02 195-1230	履歴書！ | 会社案内！ | ポイ | ポイ | 不採用 | ×	Brochure! | Resume! | TOSS | TOSS | REJECTED | ~
 2d/mv/s01/OP_01_02/bg2_s.screen	s01	s01/OP_01_02 303-1230	不採用 | 不採用 | ダメ/です | 残念ながら/不採用です	REJECTED | REJECTED | NO GOOD | Sorry, you're REJECTED
 2d/mv/s01/OP_01_02/bg3_s.screen	s01	s01/OP_01_02 303-312	ポイ | 不採用	TOSS | REJECTED
 2d/mv/s01/OP_01_02/bg4_s.screen	s01	s01/OP_01_02 312-321	不採用	REJECTED
@@ -1489,7 +1489,7 @@ id	scene	shot	jp	en
 2d/mv/s15/OP_03_04/bg3_s.screen	s15	s15/OP_03_04 357-1698	最近/冷えるわね	It's been so chilly lately
 2d/mv/s15/OP_03_04/obj_s.cells	s15	s15/OP_03_04 477-1698	そうね～ | 今夜は/ナベね	It really has | Hot pot tonight, then
 2d/mv/s15/OP_03_04/bg0_m.screen	s15	s15/OP_03_04 732-1026	うす着/ねぇ…	In that thin dress...
-2d/mv/s15/OP_03_04/obj_m.cells	s15	s15/OP_03_04 741-759	キャン | どうしたの？/ワンちゃん | なんだか空が/騒がしいわね | な | 何なのよ/あれ!! | キャン	YIP | What's wrong, sweetie? | The sky seems so restless | Wha... | What IS that!? | YIP
+2d/mv/s15/OP_03_04/obj_m.cells	s15	s15/OP_03_04 741-759	キャン | どうしたの？/ワンちゃん | なんだか空が/騒がしいわね | な | 何なのよ/あれ!! | キャン	YIP | What's wrong, sweetie? | The sky seems so restless | Wh- | What IS that!? | YIP
 2d/mv/s15/OP_03_04/bg1_m.screen	s15	s15/OP_03_04 1026-1698	うす着/ねぇ… | ギャー | ギャー | ん？	In that thin dress... | CAW | CAW | Hm?
 2d/mv/s15/OP_05_06/bg0_s.screen	s15	s15/OP_05_06 0-1620	夕日町	Sunset Town
 2d/mv/s15/OP_05_06/bg1_s.screen	s15	s15/OP_05_06 144-1620	? | モリヤマ	~ | Moriyama

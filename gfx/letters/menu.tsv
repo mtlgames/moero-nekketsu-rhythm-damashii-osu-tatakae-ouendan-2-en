@@ -16,6 +16,7 @@ id	op	where	style	text
 2d/menu/glry_bg_t10.screen	rows	1,2,81,15	-	-
 2d/menu/glry_bg_t10.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Album
 2d/menu/glry_bg_t10.screen	join	31,43,187,108	ring	-
+2d/menu/glry_bg_t10.screen	heal	218,77,1,4	*@l	-
 2d/menu/glry_bg_t10.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	View the stage clear\npictures.
 2d/menu/glry_bg_t11.screen	rows	1,2,81,15	-	-
 2d/menu/glry_bg_t11.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Cheer Album
@@ -62,6 +63,7 @@ id	op	where	style	text
 2d/menu/option_bg_t0.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t0.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
 2d/menu/option_bg_t0.screen	join	31,43,187,108	ring	-
+2d/menu/option_bg_t0.screen	heal	218,92,1,14	*@l	-
 2d/menu/option_bg_t0.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Choose an option.
 2d/menu/option_bg_t1.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t1.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
@@ -78,6 +80,7 @@ id	op	where	style	text
 2d/menu/option_bg_t4.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t4.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
 2d/menu/option_bg_t4.screen	join	31,43,187,108	ring	-
+2d/menu/option_bg_t4.screen	heal	218,88,1,14	*@l	-
 2d/menu/option_bg_t4.screen	text	30,62,196,76	bubble:15-17:#ff8c8c>#e81c1c:#101010::2	Send the stage demo or\nCheer Practice to\nanother Nintendo DS.
 2d/menu/option_bg_t5.screen	rows	1,2,81,15	-	-
 2d/menu/option_bg_t5.screen	text	2,1,80,17	bubble:12-16:#ffffff:#200000	Options
@@ -1032,15 +1035,19 @@ id	op	where	style	text
 3d/menu/level_btn.tex	text	333,88,73,17	narrow:13-15:#101010::l	your difficulty!
 3d/menu/lvplate_0.tex	heal	6,0,38,19	*@r	-
 3d/menu/lvplate_0.tex	rows	44,0,36,19	-	-
+3d/menu/lvplate_0.tex	fill	48,8,4,6	#101010	-
 3d/menu/lvplate_0.tex	text	4,0,80,19	bubble:12-16:#ffffff:#101010::2	Carefree Cheer
 3d/menu/lvplate_1.tex	heal	6,0,38,19	*@r	-
 3d/menu/lvplate_1.tex	rows	44,0,36,19	-	-
+3d/menu/lvplate_1.tex	fill	44,8,4,7	#101010	-
 3d/menu/lvplate_1.tex	text	4,0,80,19	bubble:12-16:#ffffff:#101010::2	Daring Cheer
 3d/menu/lvplate_2.tex	heal	6,0,36,19	*@r	-
 3d/menu/lvplate_2.tex	rows	42,0,38,19	-	-
+3d/menu/lvplate_2.tex	fill	43,8,4,6	#101010	-
 3d/menu/lvplate_2.tex	text	4,0,80,19	bubble:12-16:#ffffff:#101010::2	Fierce Cheer
 3d/menu/lvplate_3.tex	heal	6,0,38,19	*@r	-
 3d/menu/lvplate_3.tex	rows	44,0,36,19	-	-
+3d/menu/lvplate_3.tex	fill	47,8,4,7	#101010	-
 3d/menu/lvplate_3.tex	text	4,0,80,19	bubble:12-16:#ffffff:#101010::2	Elegant Cheer
 3d/pause.tex	fill	14,0,84,7	-	-
 3d/pause.tex	rows	14,7,84,19	-	-

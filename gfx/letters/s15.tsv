@@ -256,7 +256,7 @@ id	op	where	style	text
 2d/mv/s15/OP_03_04/obj_m.cells	fill	125,11,26,63	#ffffff	-
 2d/mv/s15/OP_03_04/obj_m.cells	text	115,16,47,54	narrow:11-14	The sky\nseems so\nrestless
 2d/mv/s15/OP_03_04/obj_m.cells	fill	181,9,14,13	#ffffff	-
-2d/mv/s15/OP_03_04/obj_m.cells	text	178,7,23,18	narrow:9-10	Wha...
+2d/mv/s15/OP_03_04/obj_m.cells	text	178,7,23,18	narrow:11	Wh-
 2d/mv/s15/OP_03_04/obj_m.cells	fill	222,15,29,48	#ffffff	-
 2d/mv/s15/OP_03_04/obj_m.cells	text	213,18,43,44	bubble:11-14	What\nIS\nthat!?
 2d/mv/s15/OP_03_04/obj_m.cells	fill	276,0,32,32	-	-

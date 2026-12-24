@@ -40,6 +40,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `tests/test_scope.py` checks that the build changes only the files the lettering, `script/strings.tsv` and `gfx/places.tsv`
     name, and leaves code, header and file names alone. `tools/kept.py` caches lettered pictures in `work/cache/`.
     The English build passed the whole debug check (223 scenes, 5 saves, 2,078 shots); a few pictures were touched up after it.
+    After the outside review of the phase: no dialogue or caption is under 11 pixels any more (`script/small_text.tsv` lists the
+    signs that are, a test fails on any other), the dots inside the menus' blue ring are gone, two swapped answers of stage 1
+    are in speaking order, and healed art is cached under a hash of the tools too (an edit of `letter.py` redraws everything).
 - **Not covered by the debug tool:** screen 0x3 never comes up; wireless screens run with made-up players, and some of their
   dialogs and models were only seen by loading them in place of another file (SWAP); thumbnails of the parts on the result
   screen show only after a song that was really played (the `song_*` runs of `boxtour.py`).

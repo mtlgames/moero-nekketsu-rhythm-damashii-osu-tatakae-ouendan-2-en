@@ -21,6 +21,7 @@ from letter import LETTERS
 
 REACH = 4
 SMALLEST = {"bubble": 12, "narrow": 14}
+FLOOR = 11  # decision D13: dialogue and captions are never smaller; signs that are, D14: script/small_text.tsv
 
 
 def parts(mask):
@@ -63,6 +64,18 @@ def drawn_size(op):
         except gfx.DoesNotFit:
             pass
     return None
+
+
+def small():
+    """{(picture, text): size} of every text drawn under FLOOR pixels."""
+    out = {}
+    for op in (op for ops in letter.operations().values() for op in ops if op.op == "text"):
+        name, _, rest = op.style.partition(":")
+        if int((rest.partition(":")[0] or letter.STYLES[name].size).partition("-")[0]) < FLOOR:  # else it can't be
+            size = drawn_size(op) or 0
+            if size < FLOOR:
+                out[op.id, op.text] = min(size, out.get((op.id, op.text), FLOOR))
+    return out
 
 
 def look(job):

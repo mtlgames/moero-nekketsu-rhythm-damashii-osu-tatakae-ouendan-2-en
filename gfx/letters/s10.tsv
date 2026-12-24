@@ -33,7 +33,7 @@ id	op	where	style	text
 2d/mv/s10/OP_01_02/obj_m.cells	text	64,3,40,74	bubble:11-14	Welcome to...
 2d/mv/s10/OP_01_02/obj_m.cells	fill	3,33,14,19	#ffffff	-
 2d/mv/s10/OP_01_02/obj_m.cells	fill	17,44,1,4	#ffffff	-
-2d/mv/s10/OP_01_02/obj_m.cells	text	1,43,20,15	bubble:8:#000000	PHEW
+2d/mv/s10/OP_01_02/obj_m.cells	text	2,47,20,15	narrow:11	PHEW
 2d/mv/s10/OP_01_02/obj_m.cells	fill	116,0,80,128	-	-
 2d/mv/s10/OP_01_02/obj_m.cells	poly	189,62,184,73,186,86,180,92,179,106,172,107,169,119,162,115,156,124,150,115,143,119,140,107,133,106,132,92,126,86,128,73,123,62,128,51,126,38,132,32,133,18,140,17,143,5,150,9,156,0,162,9,169,5,172,17,179,18,180,32,186,38,184,51	#000000	-
 2d/mv/s10/OP_01_02/obj_m.cells	poly	186,62,182,72,184,85,178,91,177,104,171,105,167,117,161,112,156,121,151,112,145,117,141,105,135,104,134,91,128,85,130,72,126,62,130,52,128,39,134,33,135,20,141,19,145,7,151,12,156,3,161,12,167,7,171,19,177,20,178,33,184,39,182,52	#ffffff	-
@@ -111,6 +111,7 @@ id	op	where	style	text
 2d/mv/s10/OP_05_06/bg2_m.screen	heal	30,66,16,12	#ffd000~90/#ff7000~70@128,130	-
 2d/mv/s10/OP_05_06/bg2_m.screen	text	0,4,256,60	sfx:44-52:#ffff60>#ff2000:#000000::2:6	OUENDAAAN!!
 2d/mv/s10/IN_02_x/bg0_m.screen	heal	96,26,19,44	#ff0000~120/#ffffff~60+1@patch	-
+2d/mv/s10/IN_02_x/bg0_m.screen	fill	113,39,4,3	#ffffff	-
 2d/mv/s10/IN_02_x/bg0_m.screen	text	93,28,30,40	narrow:11-12:#d00018:#ffffff::2	Hair\nThey'll\nFall For
 2d/mv/s10/IN_02_x/bg0_m.screen	heal	142,28,24,34	#00e0ff~110@smooth	-
 2d/mv/s10/IN_02_x/bg0_m.screen	text	140,30,38,14	narrow:11-12:#40f0ff:#002060::1	Moisture

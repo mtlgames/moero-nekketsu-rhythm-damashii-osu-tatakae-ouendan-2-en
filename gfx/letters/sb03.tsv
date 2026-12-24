@@ -223,6 +223,7 @@ id	op	where	style	text
 2d/mv/SB03/KNB_02/obj_s.cells	fill	17,168,5,18	#ffffff	-
 2d/mv/SB03/KNB_02/obj_s.cells	text	0,132,45,36	bubble:13-16	HIYAAA!
 2d/mv/SB03/KNB_03/bg1_s.screen	fill	31,57,64,20	#e68339:-20	-
+2d/mv/SB03/KNB_03/bg1_s.screen	fill	90,79,5,4	#e68339	-
 2d/mv/SB03/KNB_03/bg1_s.screen	text	24,54,78,26	bubble:15-18:#000000::::-20	ORANGES
 2d/mv/SB03/KNB_03/obj_s.cells	cell	0,-92,0,96,88,0,96	-	-
 2d/mv/SB03/KNB_03/obj_s.cells	copy	0,96,64,64,300,0	-	-
@@ -419,6 +420,9 @@ id	op	where	style	text
 2d/mv/sb03/PLB_KT/bg0_s.screen	fill	168,98,29,12	#de7b39:-8	-
 2d/mv/sb03/PLB_KT/bg0_s.screen	text	161,95,43,18	bubble:11:#301000::::-8	CHOCO
 2d/mv/sb03/PLB_NL/bg1_s.screen	fill	37,18,62,21	#e67b39:-7	-
+2d/mv/sb03/PLB_NL/bg1_s.screen	fill	85,17,4,4	#e67b39	-
+2d/mv/sb03/PLB_NL/bg1_s.screen	fill	45,13,3,3	#e67b39	-
+2d/mv/sb03/PLB_NL/bg1_s.screen	fill	74,16,3,2	#e67b39	-
 2d/mv/sb03/PLB_NL/bg1_s.screen	text	30,15,76,27	bubble:14-18:#000000::::-7	ORANGES
 2d/mv/sb03/PLB_NL/bg4_s.screen	fill	16,15,26,11	#cd6a29:4	-
 2d/mv/sb03/PLB_NL/bg4_s.screen	text	9,12,40,17	bubble:10-11:#200800::::4	CHOCO

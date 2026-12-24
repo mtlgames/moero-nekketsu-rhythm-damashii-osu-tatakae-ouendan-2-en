@@ -1,0 +1,51 @@
+id	text	reason
+2d/menu/hscr_rank.cells	Score	column label on a 22 pixel wide plate
+2d/menu/hscr_rank.cells	Rank	label beside the rank's number, on a plate 23-27 pixels wide
+3d/menu/replay_mgr2.tex	Elegant	name plate of a squad, 31 pixels wide
+3d/menu/replay_mgr2.tex	Carefree	name plate of a squad, 31 pixels wide
+3d/menu/replay_mgr2.tex	Receive	button label, 27 pixels beside the button's picture
+3d/menu/top_rank.tex	Rank	label beside the rank's number, on a plate 23 pixels wide
+2d/mv/preview/OS01_e.screen	NO	one of the letters in his hand, a strip 14-18 pixels wide
+2d/mv/preview/OS01_e.screen	REJECTED	one of the letters in his hand, a strip 14-18 pixels wide
+2d/mv/preview/OS01_n.screen	NO	one of the letters in his hand, a strip 14-18 pixels wide
+2d/mv/preview/OS01_n.screen	REJECTED	one of the letters in his hand, a strip 14-18 pixels wide
+2d/mv/preview/OS01_h.screen	NO	one of the letters in his hand, a strip 14-18 pixels wide
+2d/mv/preview/OS01_h.screen	REJECTED	one of the letters in his hand, a strip 14-18 pixels wide
+2d/mv/preview/OS01_x.screen	NO	one of the letters in his hand, a strip 14-18 pixels wide
+2d/mv/preview/OS01_x.screen	REJECTED	one of the letters in his hand, a strip 14-18 pixels wide
+2d/mv/s01/OP_01_02/bg2_s.screen	REJECTED	letters lying about in the drawing, 25-30 pixels wide
+2d/mv/s01/OP_01_02/bg2_s.screen	Sorry, you're\nREJECTED	a letter lying about in the drawing, tilted
+2d/mv/s01/OP_01_02/bg3_s.screen	REJECTED	a letter in the drawing, 30 pixels wide, tilted
+2d/mv/s01/OP_01_02/bg4_s.screen	REJECTED	a letter in the drawing, 28 pixels wide, tilted
+2d/mv/s01/OP_03_04/bg1_m.screen	REJECTED	a letter in the drawing, 30 pixels wide, tilted
+2d/mv/s01/OV_03/bg1_s.screen	REJECTED	a letter in the drawing, tilted
+2d/mv/s06/PLA_GK/bg2_s.screen	ULTRA\nGROW	label of a bottle
+2d/mv/s06/PLA_GK/bg1_s.screen	ULTRA\nGROW	label of a bottle
+2d/mv/s06/PLA_GK/bg3_s.screen	ULTRA\nGROW	label of a bottle
+2d/mv/s06/PLA_KT/bg0_s.screen	HAIR\nTONIC	label of a bottle
+2d/mv/s06/PLC_GK/bg0_m.screen	Reception	sign at the reception window
+2d/mv/s07/KNA_03_BD/bg1_s.screen	WATER\nDEPT.	lettering on a cap
+2d/mv/s07/PLB_GK/bg1_s.screen	Bed-Wetting Dam:	board on the dam, two lines on 20 pixels
+2d/mv/s07/PLB_GK/bg1_s.screen	NO LEAKS ALLOWED	board on the dam, two lines on 20 pixels
+2d/mv/s07/PLB_NL/bg1_1s.screen	Bed-Wetting Dam:	board on the dam, two lines on 20 pixels
+2d/mv/s07/PLB_NL/bg1_1s.screen	NO LEAKS ALLOWED	board on the dam, two lines on 20 pixels
+2d/mv/s07/PLB_NL/bg1_2s.screen	Bed-Wetting Dam:	board on the dam, two lines on 20 pixels
+2d/mv/s07/PLB_NL/bg1_2s.screen	NO LEAKS ALLOWED	board on the dam, two lines on 20 pixels
+2d/mv/s07/ED_01/bg0_s.screen	My Sister	title of a child's drawing on the wall
+2d/mv/s09/OP_01_02/bg0_m.screen	I'll be a bit\nlate, but\nI'll be\nthere!	message on the display of a phone, 46 pixels wide
+2d/mv/s09/OP_01_02/bg2_m.screen	I'll be a bit\nlate, but\nI'll be\nthere!	message on the display of a phone, 46 pixels wide
+2d/mv/s09/OP_01_02/bg3_2m.screen	CAKE\nSALE	sign in the drawing, 31 pixels wide
+2d/mv/s09/ED_03_G/bg0_s.screen	From: Taro\nSub: Sorry\nI'll be a bit\nlate, but I'll\nbe there!\nWait for me!\nI love you!!!	message on the display of a phone, seven lines
+2d/mv/s10/PLA_GK/bg0_s.screen	HANDSOME	poster on the wall of the salon, 30 pixels wide
+2d/mv/s10/PLC_KT/bg0_m.screen	HANDSOME	poster on the wall of the salon, 30 pixels wide
+2d/mv/s10/ED_05/bg0_s.screen	Clippers Only\nMoriyama	shop sign, two lines on 21 pixels
+2d/mv/s10/ED_05/bg0_s.screen	Greengrocer	shop sign, 40 pixels wide
+2d/mv/s10/ED_09_S/bg0_m.screen	Moriyama	shop sign, tilted
+2d/mv/s10/ED_09_S/bg0_m.screen	Clippers Only	shop sign, tilted
+2d/mv/s12/OP_05_06/bg2_s.screen	Sunrise\nTown	sign of the ice rink, two lines on 21 pixels
+2d/mv/s12/OP_05_06/bg2_s.screen	Ice\nArena	sign of the ice rink, two lines on 21 pixels
+2d/mv/s13/OP_01_02/bg0_s.screen	Yamada Motors	company sign, 50 pixels wide
+2d/mv/s13/OP_01_02/bg0_s.screen	Yamashita Heavy\nIndustries	company sign, two lines on 23 pixels
+2d/mv/sb02/OP_01_02/bg0_s.screen	ZAIKO SHOES	shop sign, 33 pixels wide
+2d/mv/sb02/PLA_KT/bg0_s.screen	10-pair\nset!\nBuy\nnow,\nget 2\nmore!!	upright banner, 24 pixels wide
+2d/mv/sb02/ED_01/bg0_s.screen	REALTY	shop sign, 37 pixels wide

@@ -34,10 +34,7 @@ Style: name:size:colour:outline colour:place:outline width:angle, any of them em
 """
 import argparse
 import collections
-import hashlib
-import os
 import sys
-import tempfile
 from typing import NamedTuple
 
 import numpy as np
@@ -50,7 +47,6 @@ from gfx import REPO, DoesNotFit
 
 LETTERS = REPO / "gfx/letters"
 OUT = REPO / "work/gfx/en"
-CACHE = REPO / "work/cache/heal"
 
 
 class Style(NamedTuple):
@@ -316,21 +312,15 @@ def _refill(whole, lost, rect, way):
     around = 28 if way == "patch" else 2
     cut = np.s_[max(y - around, 0):y + h + around, max(x - around, 0):x + w + around]
     part, gone = whole[cut], lost[cut]
-    name = hashlib.sha1(b"1" + way.encode() + str(gone.shape).encode() + part.tobytes() + gone.tobytes()).hexdigest()
-    path = CACHE / f"{name}.npy"
-    if path.exists():
-        new = np.load(path)
+    path = kept.path("heal", way, part, gone)
+    have = kept.load(path)
+    if have:
+        new = have["px"]
     else:
         new = {"smooth": _smooth, "patch": _patch}[way](part[..., :3], gone, ~gone & (part[..., 3] > 0))
         if new is None:
             raise DoesNotFit(f"heal {rect}: nothing around it to fill it from")
-        CACHE.mkdir(parents=True, exist_ok=True)
-        with tempfile.NamedTemporaryFile(dir=CACHE, suffix=".tmp", delete=False) as f:
-            np.save(f, new)
-        try:
-            os.replace(f.name, path)  # another process may have written or opened the same one
-        except OSError:
-            os.unlink(f.name)
+        kept.save(path, px=new)
     part[gone, :3] = new[gone]
     part[gone, 3] = 255
 
@@ -409,19 +399,40 @@ def _heal(im, rect, style):
     im.paste(Image.fromarray(whole, "RGBA"))
 
 
+def _around(mask):
+    """How many of the 8 neighbours of each pixel are set (last two axes)."""
+    p = np.pad(mask.astype(int), [(0, 0)] * (mask.ndim - 2) + [(1, 1), (1, 1)])
+    h, w = mask.shape[-2:]
+    return sum(p[..., 1 + a:1 + a + h, 1 + b:1 + b + w] for a in (-1, 0, 1) for b in (-1, 0, 1) if a or b)
+
+
 def _join(op):
-    """The art the pictures op.style share in this rectangle: of each pixel the middle one of those without a letter."""
+    """The art the pictures op.style share in this rectangle (blue brush on light paper): of each pixel the middle one of
+    those with no letter on it or beside it. The soft edge of a letter is neither ink nor art, so where every picture has a
+    letter beside the pixel, only a clear paper or brush colour counts, and what is left is patched."""
     x, y, w, h = op.where
     parts = []
     for pic in (p for p in gfx.pictures() if p.copy == "1" and p.id in op.style.split(",")):
         px, colours = gfx.decode(pic)
-        parts.append(colours[px][y:y + h, x:x + w, :3].astype(int))
+        parts.append(np.pad(colours[px][..., :3], ((1, 1), (1, 1), (0, 0)), "edge")[y:y + h + 2, x:x + w + 2].astype(int))
     parts = np.stack(parts)
-    ink = (parts.sum(-1) < 520) |(parts[..., 0] - parts[..., 1] > 25)
-    order = np.argsort(np.where(ink, 1 << 20, parts.sum(-1)), 0)  # a real pixel of one picture, never a mix of two
-    middle = np.take_along_axis(order, np.maximum((~ink).sum(0)[None] - 1, 0) // 2, 0)
-    out = np.take_along_axis(parts, middle[..., None], 0)[0].astype(np.uint8)
-    never = ink.all(0)
+    red, blue, light = parts[..., 0], parts[..., 2], parts.sum(-1)
+    ink = (light < 520) | (red - parts[..., 1] > 25)
+    unclear = ink | ~((red - blue > 5) & (light > 670) | (blue - red > 40) & (light > 535))
+    beside = ink | (_around(ink) > 0)
+    parts, light, unclear, beside = (a[:, 1:-1, 1:-1] for a in (parts, light, unclear, beside))
+
+    def middle(bad):
+        order = np.argsort(np.where(bad, 1 << 20, light), 0)  # a real pixel of one picture, never a mix of two
+        at = np.take_along_axis(order, np.maximum((~bad).sum(0)[None] - 1, 0) // 2, 0)
+        return np.take_along_axis(parts, at[..., None], 0)[0].astype(np.uint8)
+
+    doubt = beside.all(0)
+    out = np.where(doubt[..., None], middle(unclear), middle(beside))
+    never = doubt & unclear.all(0)
+    brush = out[..., 2].astype(int) - out[..., 0] > 25
+    alone = np.where(brush, _around(brush & ~never), _around(~brush & ~never)) < 2  # a dot: the edge of a letter after all
+    never |= doubt & alone
     if never.mean() > 0.03:
         raise DoesNotFit(f"{op.line}: {never.sum()} pixels have a letter in every picture")
     if never.any():

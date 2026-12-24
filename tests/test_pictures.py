@@ -28,6 +28,20 @@ def test_every_kept_part_has_a_reason():
     assert reasons == kept
 
 
+def test_only_listed_signs_are_under_11_pixels():
+    """Dialogue and captions never are (decision D13). script/small_text.tsv lists the signs and labels, each with a reason."""
+    import tidy
+    lines = (ROOT / "script/small_text.tsv").read_text(encoding="utf-8").splitlines()
+    assert lines[0] == "id\ttext\treason"
+    rows = [line.split("\t") for line in lines[1:]]
+    assert all(len(r) == 3 and r[2].strip() for r in rows)
+    listed = [tuple(r[:2]) for r in rows]
+    assert len(set(listed)) == len(listed)
+    drawn = tidy.small()
+    assert not {k: v for k, v in drawn.items() if k not in listed}, "drawn under 11 pixels, not listed as a sign"
+    assert not set(listed) - set(drawn), "listed, but no longer small"
+
+
 @pytest.mark.skipif(not (ROOT / "work/unpacked/data/mov").is_dir(), reason="needs tools/nitro.py unpack")
 def test_no_text_runs_off_the_screen():
     run("tools/offscreen.py")
