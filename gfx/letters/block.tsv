@@ -1,0 +1,128 @@
+id	op	where	style	text
+2d/mv/block/b_01_e/obj_m.cells	cell	3,0,0,96,32,0,80	-	-
+2d/mv/block/b_01_e/obj_m.cells	cell	4,0,-13,160,64,0,128	-	-
+2d/mv/block/b_01_e/obj_m.cells	text	0,80,96,28	bubble:12-20:#ffffff:#000000::2	New Recruit
+2d/mv/block/b_01_e/obj_m.cells	text	0,142,160,44	bubble:14-30:#ffffff:#000000::2	Hajime Tanaka
+2d/mv/block/b_01_h/obj_m.cells	cell	3,0,0,48,32,0,80	-	-
+2d/mv/block/b_01_h/obj_m.cells	cell	4,-6,-5,224,56,0,128	-	-
+2d/mv/block/b_01_h/obj_m.cells	text	0,80,48,28	bubble:12-20:#ffffff:#000000::2	Captain
+2d/mv/block/b_01_h/obj_m.cells	text	0,134,224,44	bubble:14-30:#ffffff:#000000::2	Kai Domeki
+2d/mv/block/b_01_n/obj_m.cells	cell	3,0,0,96,32,0,80	-	-
+2d/mv/block/b_01_n/obj_m.cells	cell	4,0,-5,248,56,0,128	-	-
+2d/mv/block/b_01_n/obj_m.cells	text	0,80,96,28	bubble:12-20:#ffffff:#000000::2	Leader
+2d/mv/block/b_01_n/obj_m.cells	text	0,134,248,44	bubble:14-30:#ffffff:#000000::2	Ryuta Ippongi
+2d/mv/block/b_01_x/obj_m.cells	cell	3,0,0,144,32,0,80	-	-
+2d/mv/block/b_01_x/obj_m.cells	cell	4,0,0,240,48,0,128	-	-
+2d/mv/block/b_01_x/obj_m.cells	text	0,80,144,28	bubble:12-20:#ffffff:#000000::2	The Cheer Girls
+2d/mv/block/b_01_x/obj_m.cells	text	0,130,240,44	bubble:14-30:#ffffff:#000000::2	Sayaka Amemiya
+2d/mv/block/b_02b_e/obj_m.cells	cell	0,0,0,104,32,0,80	-	-
+2d/mv/block/b_02b_e/obj_m.cells	cell	1,0,0,200,48,0,128	-	-
+2d/mv/block/b_02b_e/obj_m.cells	text	0,80,104,28	bubble:12-20:#ffffff:#000000::2	New Recruit
+2d/mv/block/b_02b_e/obj_m.cells	text	0,130,200,44	bubble:14-30:#ffffff:#000000::2	Arata Kikuchi
+2d/mv/block/b_02b_h/obj_m.cells	cell	0,0,0,64,32,0,80	-	-
+2d/mv/block/b_02b_h/obj_m.cells	cell	1,0,0,208,48,0,128	-	-
+2d/mv/block/b_02b_h/obj_m.cells	text	0,80,64,28	bubble:12-20:#ffffff:#000000::2	Captain
+2d/mv/block/b_02b_h/obj_m.cells	text	0,130,208,44	bubble:14-30:#ffffff:#000000::2	Kaoru Kiryuin
+2d/mv/block/b_02b_n/obj_m.cells	cell	0,0,0,96,32,0,80	-	-
+2d/mv/block/b_02b_n/obj_m.cells	cell	1,0,0,256,48,0,128	-	-
+2d/mv/block/b_02b_n/obj_m.cells	text	0,80,96,28	bubble:12-20:#ffffff:#000000::2	Leader
+2d/mv/block/b_02b_n/obj_m.cells	text	0,130,256,44	bubble:14-30:#ffffff:#000000::2	Hayato Saionji
+2d/mv/block/b_02b_x/obj_m.cells	cell	0,0,0,144,32,0,80	-	-
+2d/mv/block/b_02b_x/obj_m.cells	cell	1,0,0,160,48,0,128	-	-
+2d/mv/block/b_02b_x/obj_m.cells	text	0,80,144,28	bubble:12-20:#ffffff:#000000::2	The Cheer Girls
+2d/mv/block/b_02b_x/obj_m.cells	text	0,130,160,44	bubble:14-30:#ffffff:#000000::2	Rin Shirosaki
+2d/mv/block/b_01_x/obj_s.cells	cell	3,-100,-54,120,56,0,136	-	-
+2d/mv/block/b_01_x/obj_s.cells	text	2,138,116,52	bubble:14-24:#ffffff:#000000::2	Still going\nstrong!!
+2d/mv/block/b_02a_n/obj_m.cells	cell	1,-16,-48,128,40,0,136	-	-
+2d/mv/block/b_02a_n/obj_m.cells	text	2,138,124,36	bubble:20-30:#ffffff:#000000::2	Ouendan!
+2d/mv/block/b_02a_n/obj_s.cells	cell	2,-99,-43,120,40,0,136	-	-
+2d/mv/block/b_02a_n/obj_s.cells	text	2,138,116,36	bubble:20-30:#ffffff:#000000::2	The noble
+2d/mv/block/b_02b_n/obj_s.cells	cell	0,-78,-55,104,64,0,208	-	-
+2d/mv/block/b_02b_n/obj_s.cells	text	2,210,100,60	bubble:20-30:#ffffff:#000000::2	We're\nhere!!
+2d/mv/block/b_03_n/obj_m.cells	cell	0,-106,-79,120,40,0,176	-	-
+2d/mv/block/b_03_n/obj_m.cells	text	2,178,116,36	bubble:14-24:#ffffff:#000000::2	Two beliefs
+2d/mv/block/b_03_n/obj_s.cells	cell	0,-60,-87,120,40,0,200	-	-
+2d/mv/block/b_03_n/obj_s.cells	text	2,202,116,36	bubble:14-24:#ffffff:#000000::2	Two prides
+2d/mv/block/b_04a_n/obj_m.cells	cell	0,-83,-83,168,56,0,200	-	-
+2d/mv/block/b_04a_n/obj_m.cells	text	2,202,164,52	bubble:14-24:#ffffff:#000000::2	To each their\nown cheer
+2d/mv/block/b_04b_n/obj_m.cells	cell	0,-87,-83,168,56,0,200	-	-
+2d/mv/block/b_04b_n/obj_m.cells	text	2,202,164,52	bubble:14-24:#ffffff:#000000::2	To each their\nown path
+2d/mv/block/b_06_e/obj_s.cells	cell	0,-106,-57,120,48,0,128	-	-
+2d/mv/block/b_06_e/obj_s.cells	text	2,130,116,44	bubble:14-24:#ffffff:#000000::2	Iron sharpens\niron
+2d/mv/block/b_06_e/obj_m.cells	cell	0,-15,-56,128,48,0,128	-	-
+2d/mv/block/b_06_e/obj_m.cells	text	2,130,124,44	bubble:14-24:#ffffff:#000000::2	A mind like\nstill water
+2d/mv/block/b_07_n/obj_s.cells	cell	0,-81,-118,112,48,0,152	-	-
+2d/mv/block/b_07_n/obj_s.cells	text	2,154,108,44	bubble:14-24:#ffffff:#000000::2	In Sunset\nTown...
+2d/mv/block/b_07_n/obj_s.cells	cell	1,-80,-117,112,48,0,204	-	-
+2d/mv/block/b_07_n/obj_s.cells	text	2,206,108,44	bubble:14-24:#ffffff:#000000::2	Across the\nworld...
+2d/mv/block/b_07_n/obj_m.cells	cell	0,0,-118,120,48,0,152	-	-
+2d/mv/block/b_07_n/obj_m.cells	text	2,154,116,44	bubble:14-24:#ffffff:#000000::2	In Sunrise\nTown...
+2d/mv/block/b_07_n/obj_m.cells	cell	1,2,-86,120,48,0,204	-	-
+2d/mv/block/b_07_n/obj_m.cells	text	2,206,116,44	bubble:14-24:#ffffff:#000000::2	Something\nstirs...
+2d/mv/block/b_02a_n/obj_s.cells	cell	0,-6,0,208,112,0,184	-	-
+2d/mv/block/b_02a_n/obj_s.cells	text	2,186,204,108	sfx:40-60:#fff060>#f01000:#000000::3:-17	RUMBLE
+2d/mv/block/b_02a_n/obj_m.cells	cell	0,-13,0,208,96,0,192	-	-
+2d/mv/block/b_02a_n/obj_m.cells	text	2,194,204,92	sfx:40-60:#fff060>#f01000:#000000::3:-17	RUMBLE
+2d/mv/block/b_01_x/bg4_s.screen	fill	0,0,40,104	-	-
+2d/mv/block/b_01_x/bg4_s.screen	text	0,16,64,64	bubble:14-24:#ffffff:#000000::2	Sunset\nTown
+2d/mv/block/b_01_x/bg5_s.screen	fill	0,0,40,104	-	-
+2d/mv/block/b_01_x/bg5_s.screen	text	188,8,68,72	bubble:14-20:#ffffff:#000000::2	The proud,\nlone
+2d/mv/block/b_01_x/bg6_m.screen	fill	0,0,40,128	-	-
+2d/mv/block/b_01_x/bg6_m.screen	text	0,40,96,32	bubble:18-26:#ffffff:#000000::2	Ouendan!
+2d/mv/block/b_02a_n/bg1_s.screen	fill	0,0,40,192	-	-
+2d/mv/block/b_02a_n/bg1_s.screen	text	0,48,88,80	bubble:14-24:#ffffff:#000000::2	Across the\nriver:\nSunrise Town
+2d/mv/block/b_01_x/bg0_m.screen	poly	152,21,170,25,190,34,205,46,212,56,212,69,153,40	#2038b0	-
+2d/mv/block/b_01_x/bg0_m.screen	text	150,35,64,20	narrow:11-15:#ffffff:::0:-27	Sunset River
+2d/mv/block/b_02a_n/bg0_s.screen	poly	0,151,14,152,28,155,40,160,48,164,48,176,24,170,0,166	#2850c0	-
+2d/mv/block/b_02a_n/bg0_s.screen	text	0,155,50,18	narrow:10-14:#ffffff:::0:-15	Sunset River
+2d/mv/block/b_05_n/bg0_s.screen	fill	83,42,11,56	#ffffff	-
+2d/mv/block/b_05_n/bg0_s.screen	fill	58,56,60,32	#ffffff/#207038	-
+2d/mv/block/b_05_n/bg0_s.screen	text	59,57,58,30	narrow:11-15:#106828	Hanada\nHardware
+2d/mv/block/b_05_n/bg1_s.screen	fill	83,42,11,56	#ffffff	-
+2d/mv/block/b_05_n/bg1_s.screen	fill	58,56,60,32	#ffffff/#207038	-
+2d/mv/block/b_05_n/bg1_s.screen	text	59,57,58,30	narrow:11-15:#106828	Hanada\nHardware
+2d/mv/block/b_05_e/bg1_s.screen	heal	7,73,18,51	#a0a0a0~55+1@lr	-
+2d/mv/block/b_05_e/bg1_s.screen	fill	8,111,13,12	#ffffff	-
+2d/mv/block/b_05_e/bg1_s.screen	fill	2,72,31,40	#ffffff/#909098	-
+2d/mv/block/b_05_e/bg1_s.screen	text	3,73,29,38	narrow:11-15:#505058	Zaiko\nShoes
+2d/mv/block/b_05_n/bg3_s.screen	heal	7,73,18,51	#a0a0a0~55+1@lr	-
+2d/mv/block/b_05_n/bg3_s.screen	fill	8,111,13,12	#ffffff	-
+2d/mv/block/b_05_n/bg3_s.screen	fill	5,130,9,17	#ffffff	-
+2d/mv/block/b_05_n/bg3_s.screen	fill	2,72,31,40	#ffffff/#909098	-
+2d/mv/block/b_05_n/bg3_s.screen	text	3,73,29,38	narrow:11-15:#505058	Zaiko\nShoes
+2d/mv/block/b_05_h/bg1_s.screen	fill	10,111,14,16	#ffffff	-
+2d/mv/block/b_05_h/bg1_s.screen	fill	1,111,30,15	#ffffff/#909098	-
+2d/mv/block/b_05_h/bg1_s.screen	text	2,112,28,13	narrow:10-14:#505058	Zaiko
+2d/mv/block/b_05_x/bg1_s.screen	heal	12,90,12,36	#a0a0a0~50+1@lr	-
+2d/mv/block/b_05_x/bg1_s.screen	fill	11,99,29,15	#ffffff/#909098	-
+2d/mv/block/b_05_x/bg1_s.screen	text	12,100,27,13	narrow:10-14:#505058	Zaiko
+2d/mv/block/b_05_h/bg2_m.screen	poly	2,156,16,153,30,153,45,156,60,162,75,170,75,183,60,188,2,188	#ffa420	-
+2d/mv/block/b_05_h/bg2_m.screen	heal	129,143,36,30	#201808~80+1@patch	-
+2d/mv/block/b_05_h/bg2_m.screen	text	2,156,76,28	bubble:16-26:#181808:::0:-9	Oranges
+2d/mv/block/b_05_h/bg2_m.screen	poly	129,154,131,148,136,145,146,152,156,160,160,163,165,160,163,167,155,173,144,174,136,170,131,163	#ffb028	-
+2d/mv/block/b_05_h/bg2_m.screen	text	123,149,46,20	narrow:11-13:#181808:::0:-30	Oranges
+2d/mv/block/b_05_e/bg2_m.screen	heal	12,166,48,22	#808080~60+1@patch	-
+2d/mv/block/b_05_e/bg2_m.screen	poly	129,171,136,175,142,181,143,192,123,192,124,184,126,177	#8b6a29	-
+2d/mv/block/b_05_e/bg2_m.screen	text	8,165,62,22	bubble:14-20:#181808:::0:-10	Oranges
+2d/mv/block/b_05_n/bg2_m.screen	heal	12,166,48,22	#808080~60+1@patch	-
+2d/mv/block/b_05_n/bg2_m.screen	poly	129,171,136,175,142,181,143,192,123,192,124,184,126,177	#8b6a29	-
+2d/mv/block/b_05_n/bg2_m.screen	text	8,165,62,22	bubble:14-20:#181808:::0:-10	Oranges
+2d/mv/block/b_05_x/bg2_m.screen	heal	12,166,48,22	#808080~60+1@patch	-
+2d/mv/block/b_05_x/bg2_m.screen	poly	129,171,136,175,142,181,143,192,123,192,124,184,126,177	#8b6a29	-
+2d/mv/block/b_05_x/bg2_m.screen	text	8,165,62,22	bubble:14-20:#181808:::0:-10	Oranges
+2d/mv/block/b_05_e/bg1_m.screen	heal	2,167,22,17	#201808~80+1@patch	-
+2d/mv/block/b_05_e/bg1_m.screen	heal	43,163,13,18	#201808~80+1@patch	-
+2d/mv/block/b_05_e/bg1_m.screen	text	0,167,34,18	narrow:10-13:#181808:#ffd870::1:-10	Oranges
+2d/mv/block/b_05_e/bg1_m.screen	text	34,156,34,18	narrow:10-13:#181808:#ffd870::1:-10	Oranges
+2d/mv/block/b_05_h/bg1_m.screen	heal	2,167,22,17	#201808~80+1@patch	-
+2d/mv/block/b_05_h/bg1_m.screen	heal	43,163,13,18	#201808~80+1@patch	-
+2d/mv/block/b_05_h/bg1_m.screen	text	0,167,34,18	narrow:10-13:#181808:#ffd870::1:-10	Oranges
+2d/mv/block/b_05_h/bg1_m.screen	text	34,156,34,18	narrow:10-13:#181808:#ffd870::1:-10	Oranges
+2d/mv/block/b_05_n/bg1_m.screen	heal	2,167,22,17	#201808~80+1@patch	-
+2d/mv/block/b_05_n/bg1_m.screen	heal	43,163,13,18	#201808~80+1@patch	-
+2d/mv/block/b_05_n/bg1_m.screen	text	0,167,34,18	narrow:10-13:#181808:#ffd870::1:-10	Oranges
+2d/mv/block/b_05_n/bg1_m.screen	text	34,156,34,18	narrow:10-13:#181808:#ffd870::1:-10	Oranges
+2d/mv/block/b_05_x/bg1_m.screen	heal	2,167,22,17	#201808~80+1@patch	-
+2d/mv/block/b_05_x/bg1_m.screen	poly	41,171,42,166,47,161,54,159,55,164,63,164,65,160,71,165,66,171,58,175,49,176,43,174	#f6a418	-
+2d/mv/block/b_05_x/bg1_m.screen	text	0,167,34,18	narrow:10-13:#181808:#ffd870::1:-10	Oranges
+2d/mv/block/b_05_x/bg1_m.screen	text	39,159,36,19	narrow:10-13:#181808:::0:12	Oranges

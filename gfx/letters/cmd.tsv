@@ -1,0 +1,7 @@
+id	op	where	style	text
+2d/mv/cmd/c61/c61.cells	fill	36,0,32,32	-	-
+2d/mv/cmd/c61/c61.cells	fill	108,0,32,32	-	-
+2d/mv/cmd/c61/c61.cells	cell	0,-8,-29,72,32,0,40	-	-
+2d/mv/cmd/c61/c61.cells	text	4,42,64,28	sfx:18-30:#ffd8ff>#6818d8:#000000::2	Cheer
+2d/mv/cmd/c61/c61.cells	cell	2,-1,-29,72,32,80,40	-	-
+2d/mv/cmd/c61/c61.cells	text	84,42,64,28	sfx:18-30:#ffd8ff>#6818d8:#000000::2	Failed

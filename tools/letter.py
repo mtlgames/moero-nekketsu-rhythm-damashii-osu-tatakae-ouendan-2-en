@@ -14,6 +14,9 @@ drawn alike. Places are x,y,w,h in the PNG that `gfx.py extract` writes.
                               be (60), `+1` at the end = one pixel more all round, `*` = everything in the rectangle.
                               `@tb` last = only from the top and bottom (upright stripes), `@lr` sideways, `@l` one side.
                               `@130,70` last = only along the rays through that point (speed lines)
+                              `@smooth` last = an even blend of the colours all round (gradients, soft shading)
+                              `@patch` last = rebuilt from matching pieces of the art around it (drawn or patterned art);
+                              the usual choice for effects over art: `#000000/#ffffff+1@patch`
   copy   x,y,w,h,sx,sy        copy w x h from sx,sy to x,y, for patterned art
   poly   x,y,x,y..  #rrggbb   paint the area between these points (two points: a line), for art the lettering had covered
   text   rect  style  text    centred in the rectangle; `\\n` breaks the line, otherwise it wraps at spaces. Text that does
@@ -29,7 +32,10 @@ Style: name:size:colour:outline colour:place:outline width:angle, any of them em
 """
 import argparse
 import collections
+import hashlib
+import os
 import sys
+import tempfile
 from typing import NamedTuple
 
 import numpy as np
@@ -41,6 +47,7 @@ from gfx import REPO, DoesNotFit
 
 LETTERS = REPO / "gfx/letters"
 OUT = REPO / "work/gfx/en"
+CACHE = REPO / "work/cache/heal"
 
 
 class Style(NamedTuple):
@@ -66,7 +73,7 @@ class Op(NamedTuple):
     line: str  # file:line, for messages
 
 
-ONLY = set()  # names of the files in gfx/letters/ to read; empty = all
+ONLY = set()  # scenes (names of files) to read; empty = all. preview.py: somebody else's half-written file doesn't matter
 
 
 def operations():
@@ -82,6 +89,32 @@ def operations():
                 sys.exit(f"{where}: not `id  op  where  style  text` with an id of script/graphics.tsv")
             out[cols[0]].append(Op(cols[0], cols[1], tuple(int(v) for v in cols[2].split(",")), cols[3], cols[4], where))
     return out
+
+
+def words(text):
+    """The words of a text in any order: the script and the letters may list the parts of a picture differently."""
+    return sorted(text.replace("-\\n", "-").replace("\\n", " ").replace("|", " ").replace(" / ", " ").replace("~", " ").upper().split())
+
+
+def unlettered(scenes=None):
+    """What script/text.tsv asks for and the letters don't show yet: [message]."""
+    import story
+    kept = {line.split(" ")[0] for line in (REPO / "script/keep_jp.txt").read_text(encoding="utf-8").splitlines()}
+    ops, bad = operations(), []
+    for r in story.rows():
+        if scenes and r["scene"] not in scenes:
+            continue
+        texts = [o.text for o in ops.get(r["id"], ()) if o.op == "text"]
+        have = " ".join(texts)
+        once = " ".join({tuple(words(t)): t for t in texts}.values())  # the script names a sign once, the art may repeat it
+        rows = " ".join(o.text.replace("\\n", "") if o.style.startswith("sfx") else o.text  # one shout, stacked: OUEN DA WOO ON!!
+                        for o in ops.get(r["id"], ()) if o.op == "text")
+        if r["id"] in kept:
+            if r["id"] in ops:
+                bad.append(f"{r['id']}: lettered, but script/keep_jp.txt keeps it")
+        elif words(r["en"]) not in (words(have), words(once), words(rows)):
+            bad.append(f"{r['id']}: " + (f"lettered {have!r}, the script has {r['en']!r}" if have else "not lettered"))
+    return bad
 
 
 def _wrap(text, font, width):
@@ -203,6 +236,100 @@ def _draw_text(im, op):
     im.alpha_composite(layer)
 
 
+def _smooth(rgb, gone, known):
+    """The hole filled with an even blend of all the colours on its edge (for gradients)."""
+    out, have = rgb.astype(float), known.copy()
+    while (todo := gone & ~have).any():  # a first guess from the edge inwards
+        total, count = np.zeros_like(out), np.zeros(have.shape)
+        for axis in (0, 1):
+            for step in (1, -1):
+                near = np.roll(have, step, axis)
+                near[{(0, 1): np.s_[0], (0, -1): np.s_[-1], (1, 1): np.s_[:, 0], (1, -1): np.s_[:, -1]}[axis, step]] = False
+                total += np.roll(out, step, axis) * near[..., None]
+                count += near
+        take = todo & (count > 0)
+        if not take.any():
+            return None
+        out[take] = total[take] / count[take][:, None]
+        have |= take
+    pad = np.pad(have, 1)
+    sides = [pad[:-2, 1:-1], pad[2:, 1:-1], pad[1:-1, :-2], pad[1:-1, 2:]]
+    count = np.maximum(sum(s.astype(int) for s in sides), 1)[..., None]
+    for _ in range(400):
+        p = np.pad(out * have[..., None], ((1, 1), (1, 1), (0, 0)))
+        out[gone] = ((p[:-2, 1:-1] + p[2:, 1:-1] + p[1:-1, :-2] + p[1:-1, 2:]) / count)[gone]
+    return out.round().astype(np.uint8)
+
+
+def _patch(rgb, gone, known):
+    """The hole filled from its edge inwards with the best matching pieces of the art around it (for drawn art)."""
+    height, width = gone.shape
+    for r in (3, 2, 1):
+        n = 2 * r + 1
+        if height < n or width < n:
+            continue
+        whole = np.lib.stride_tricks.sliding_window_view(known, (n, n)).all((2, 3))
+        places = np.argwhere(whole)
+        if len(places) >= 40:
+            break
+    else:
+        return None
+    pieces = np.lib.stride_tricks.sliding_window_view(rgb, (n, n), (0, 1))[whole].transpose(0, 2, 3, 1).astype(np.int32)
+    out, have, trust = rgb.astype(np.int32), known.copy(), known.astype(float)
+    todo = gone.copy()
+    while todo.any():
+        pad = np.pad(have, 1)
+        edge = np.argwhere(todo & (pad[:-2, 1:-1] | pad[2:, 1:-1] | pad[1:-1, :-2] | pad[1:-1, 2:]))
+        if not len(edge):
+            return None
+        grey = out.sum(-1)
+        steep = np.zeros(have.shape)
+        steep[1:] += np.abs(np.diff(grey, axis=0)) * (have[1:] & have[:-1])
+        steep[:, 1:] += np.abs(np.diff(grey, axis=1)) * (have[:, 1:] & have[:, :-1])
+        best = None
+        for y, x in edge:  # sure ground and strong lines first
+            y1, x1 = min(max(y - r, 0), height - n), min(max(x - r, 0), width - n)
+            box = np.s_[y1:y1 + n, x1:x1 + n]
+            rank = trust[box].mean() * (0.15 + steep[box].max() / 765)
+            if best is None or rank > best[0]:
+                best = rank, y1, x1, box
+        _, y1, x1, box = best
+        m = have[box]
+        far = np.abs(places - (y1, x1)).sum(1)
+        cost = ((pieces[:, m] - out[box][m]) ** 2).sum((1, 2)) / m.sum() + far * 4
+        new = todo[box]
+        out[box][new] = pieces[cost.argmin()][new]
+        trust[box][new] = trust[box].mean()
+        have[box] |= new
+        todo[box] = False
+    return out.astype(np.uint8)
+
+
+def _refill(whole, lost, rect, way):
+    """`heal ..@smooth` and `@patch`, remembered in work/cache/ (a big hole takes a second)."""
+    x, y, w, h = rect
+    around = 28 if way == "patch" else 2
+    cut = np.s_[max(y - around, 0):y + h + around, max(x - around, 0):x + w + around]
+    part, gone = whole[cut], lost[cut]
+    name = hashlib.sha1(b"1" + way.encode() + str(gone.shape).encode() + part.tobytes() + gone.tobytes()).hexdigest()
+    path = CACHE / f"{name}.npy"
+    if path.exists():
+        new = np.load(path)
+    else:
+        new = {"smooth": _smooth, "patch": _patch}[way](part[..., :3], gone, ~gone & (part[..., 3] > 0))
+        if new is None:
+            raise DoesNotFit(f"heal {rect}: nothing around it to fill it from")
+        CACHE.mkdir(parents=True, exist_ok=True)
+        with tempfile.NamedTemporaryFile(dir=CACHE, suffix=".tmp", delete=False) as f:
+            np.save(f, new)
+        try:
+            os.replace(f.name, path)  # another process may have written or opened the same one
+        except OSError:
+            os.unlink(f.name)
+    part[gone, :3] = new[gone]
+    part[gone, 3] = 255
+
+
 def _heal(im, rect, style):
     """Paint lettering over with the art around it: every pixel of the named colours takes the nearest other pixel."""
     x, y, w, h = rect
@@ -232,6 +359,12 @@ def _heal(im, rect, style):
             grown[:, :-1] |= gone[:, 1:]
             gone = grown
         gone &= inside
+    if sides in ("smooth", "patch"):
+        lost = np.zeros(whole.shape[:2], bool)
+        lost[y1:y + h + 1, x1:x + w + 1] = gone
+        _refill(whole, lost, rect, sides)
+        im.paste(Image.fromarray(whole, "RGBA"))
+        return
     if "," in sides:
         cx, cy = map(int, sides.split(","))
         lost = np.zeros(whole.shape[:2], bool)

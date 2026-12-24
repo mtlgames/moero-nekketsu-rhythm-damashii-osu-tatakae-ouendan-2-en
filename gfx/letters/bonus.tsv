@@ -1,0 +1,10 @@
+id	op	where	style	text
+2d/mv/bonus/bonus_k/bg1_s.screen	fill	13,6,52,10	#ffffff	-
+2d/mv/bonus/bonus_k/bg1_s.screen	fill	64,7,7,10	#ffffff	-
+2d/mv/bonus/bonus_k/bg1_s.screen	fill	13,16,59,87	#ffffff	-
+2d/mv/bonus/bonus_k/bg1_s.screen	fill	13,100,19,45	#ffffff	-
+2d/mv/bonus/bonus_k/bg1_s.screen	fill	17,145,11,15	#ffffff	-
+2d/mv/bonus/bonus_k/bg1_s.screen	text	6,30,62,110	bubble:11-14	Looks like a bonus stage has been added...
+2d/mv/bonus/bonus_d/bg4_s.screen	fill	7,22,76,83	#ffffff	-
+2d/mv/bonus/bonus_d/bg4_s.screen	fill	58,18,18,6	#ffffff	-
+2d/mv/bonus/bonus_d/bg4_s.screen	text	6,24,80,82	bubble:15-22:#000000	BONUS STAGE ADDED!!

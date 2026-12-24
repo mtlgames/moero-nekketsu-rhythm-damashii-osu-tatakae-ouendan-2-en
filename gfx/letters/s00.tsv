@@ -1,0 +1,385 @@
+id	op	where	style	text
+2d/mv/s00/KNA_01/bg13_s.screen	fill	0,0,160,64	-	-
+2d/mv/s00/KNA_01/bg13_s.screen	text	2,0,100,26	sfx:18-24:#ffffff:#000000:l:2	Captain
+2d/mv/s00/KNA_01/bg13_s.screen	text	0,24,144,38	sfx:24-38:#ffee00>#ff7000:#000000::3	Kai Domeki
+2d/mv/s00/KNA_01/bg3_s.screen	fill	30,10,100,28	#ffffff	-
+2d/mv/s00/KNA_01/bg3_s.screen	text	22,6,114,38	bubble:14-20	So it's you!
+2d/mv/s00/KNA_01/bg4_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNA_01/bg4_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNA_01/bg4_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNA_01/bg4_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNA_01/bg4_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNA_01/bg4_s.screen	text	6,6,170,52	bubble:15	The rookie who can't
+2d/mv/s00/KNA_01/bg5_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNA_01/bg5_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNA_01/bg5_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNA_01/bg5_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNA_01/bg5_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNA_01/bg5_s.screen	text	6,6,170,52	bubble:15	even cheer!
+2d/mv/s00/KNA_01/bg9_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNA_01/bg9_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNA_01/bg9_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNA_01/bg9_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNA_01/bg9_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNA_01/bg9_s.screen	text	6,6,170,52	bubble:15	Listen! To cheer
+2d/mv/s00/KNA_01/bg10_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNA_01/bg10_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNA_01/bg10_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNA_01/bg10_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNA_01/bg10_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNA_01/bg10_s.screen	text	6,6,170,52	bubble:15	for someone\nwho needs help,
+2d/mv/s00/KNA_01/bg11_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNA_01/bg11_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNA_01/bg11_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNA_01/bg11_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNA_01/bg11_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNA_01/bg11_s.screen	text	50,15,81,17	bubble:15:#000000	you follow the
+2d/mv/s00/KNA_01/bg11_s.screen	text	33,32,116,17	bubble:15:#0031ff	rhythm of the music
+2d/mv/s00/KNA_01/bg12_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNA_01/bg12_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNA_01/bg12_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNA_01/bg12_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNA_01/bg12_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNA_01/bg12_s.screen	text	79,15,24,17	bubble:15:#000000	and
+2d/mv/s00/KNA_01/bg12_s.screen	text	46,32,25,17	bubble:15:#0031ff	TAP
+2d/mv/s00/KNA_01/bg12_s.screen	text	72,32,64,17	bubble:15:#000000	the screen!
+2d/mv/s00/KNA_01/bg6_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNA_01/bg6_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNA_01/bg6_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNA_01/bg6_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNA_01/bg6_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNA_01/bg6_s.screen	text	6,6,170,52	bubble:15	Now I'm going to
+2d/mv/s00/KNA_01/bg7_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNA_01/bg7_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNA_01/bg7_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNA_01/bg7_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNA_01/bg7_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNA_01/bg7_s.screen	text	6,6,170,52	bubble:15	drill the\n5 Rules of Cheering
+2d/mv/s00/KNA_01/bg8_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNA_01/bg8_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNA_01/bg8_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNA_01/bg8_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNA_01/bg8_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNA_01/bg8_s.screen	text	6,6,170,52	bubble:15	into your skull,
+2d/mv/s00/KNB_01/bg0_s.screen	fill	0,0,164,64	-	-
+2d/mv/s00/KNB_01/bg0_s.screen	text	0,3,164,28	sfx:18-24:#ffff70>#ff0000:#000000::2	Rule of Cheering No. 1:
+2d/mv/s00/KNB_01/bg0_s.screen	text	0,32,164,30	sfx:18-28:#ffff70>#ff0000:#000000::2	About Spirit
+2d/mv/s00/KNB_02/bg0_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNB_02/bg0_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNB_02/bg0_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNB_02/bg0_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNB_02/bg0_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNB_02/bg0_s.screen	text	6,6,170,52	bubble:15	This gauge
+2d/mv/s00/KNB_02/bg1_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNB_02/bg1_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNB_02/bg1_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNB_02/bg1_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNB_02/bg1_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNB_02/bg1_s.screen	text	38,24,67,17	bubble:15:#000000	shows your
+2d/mv/s00/KNB_02/bg1_s.screen	text	105,24,39,17	bubble:15:#0031ff	Spirit!
+2d/mv/s00/KNB_02/bg2_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNB_02/bg2_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNB_02/bg2_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNB_02/bg2_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNB_02/bg2_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNB_02/bg2_s.screen	text	50,15,29,17	bubble:15:#000000	Your
+2d/mv/s00/KNB_02/bg2_s.screen	text	80,15,16,17	bubble:15:#0031ff	KI
+2d/mv/s00/KNB_02/bg2_s.screen	text	96,15,36,17	bubble:15:#000000	drops
+2d/mv/s00/KNB_02/bg2_s.screen	text	46,32,91,17	bubble:15:#000000	as time passes.
+2d/mv/s00/KNB_02/bg3_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNB_02/bg3_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNB_02/bg3_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNB_02/bg3_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNB_02/bg3_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNB_02/bg3_s.screen	text	6,6,170,52	bubble:15	If it hits zero...
+2d/mv/s00/KNB_02/bg4_s.screen	fill	16,12,122,24	#ffffff	-
+2d/mv/s00/KNB_02/bg4_s.screen	text	16,6,124,38	bubble:14-20	Cheer Failed!
+2d/mv/s00/KNC_01/bg0_s.screen	fill	0,0,222,64	-	-
+2d/mv/s00/KNC_01/bg0_s.screen	text	0,3,222,28	sfx:18-24:#ffff70>#ff0000:#000000::2	Rule of Cheering No. 2:
+2d/mv/s00/KNC_01/bg0_s.screen	text	0,32,222,30	sfx:18-28:#ffff70>#ff0000:#000000::2	About Hit Markers
+2d/mv/s00/KNC_02/bg0_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_02/bg0_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_02/bg0_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_02/bg0_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_02/bg0_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_02/bg0_s.screen	text	36,15,109,17	bubble:15:#000000	When the shrinking
+2d/mv/s00/KNC_02/bg0_s.screen	text	54,32,73,17	bubble:15:#0031ff	timing circle
+2d/mv/s00/KNC_02/bg1_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_02/bg1_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_02/bg1_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_02/bg1_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_02/bg1_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_02/bg1_s.screen	text	20,24,95,17	bubble:15:#000000	lines up with the
+2d/mv/s00/KNC_02/bg1_s.screen	text	115,24,47,17	bubble:15:#0031ff	marker,
+2d/mv/s00/KNC_02/bg2_s.screen	fill	27,13,101,24	#ffffff	-
+2d/mv/s00/KNC_02/bg2_s.screen	text	20,6,116,38	bubble:14-20	TAP IT!
+2d/mv/s00/KNC_02/bg3_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_02/bg3_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_02/bg3_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_02/bg3_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_02/bg3_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_02/bg3_s.screen	text	6,6,170,52	bubble:15	As for the timing,
+2d/mv/s00/KNC_02/bg4_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_02/bg4_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_02/bg4_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_02/bg4_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_02/bg4_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_02/bg4_s.screen	text	6,6,170,52	bubble:15	listen closely\nto the song
+2d/mv/s00/KNC_02/bg5_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_02/bg5_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_02/bg5_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_02/bg5_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_02/bg5_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_02/bg5_s.screen	text	6,6,170,52	bubble:15	and match it!
+2d/mv/s00/KNC_02/bg6_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_02/bg6_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_02/bg6_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_02/bg6_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_02/bg6_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_02/bg6_s.screen	text	6,6,170,52	bubble:15	One more thing:
+2d/mv/s00/KNC_02/bg7_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_02/bg7_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_02/bg7_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_02/bg7_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_02/bg7_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_02/bg7_s.screen	text	6,6,170,52	bubble:15	markers can overlap,
+2d/mv/s00/KNC_02/bg8_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_02/bg8_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_02/bg8_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_02/bg8_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_02/bg8_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_02/bg8_s.screen	text	6,6,170,52	bubble:15	so watch out!
+2d/mv/s00/KNC_03/bg0_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_03/bg0_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_03/bg0_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_03/bg0_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_03/bg0_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_03/bg0_s.screen	text	6,6,170,52	bubble:15	Tap it right
+2d/mv/s00/KNC_03/bg1_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_03/bg1_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_03/bg1_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_03/bg1_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_03/bg1_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_03/bg1_s.screen	text	64,15,53,17	bubble:15:#000000	and your
+2d/mv/s00/KNC_03/bg1_s.screen	text	48,32,35,17	bubble:15:#0031ff	Spirit
+2d/mv/s00/KNC_03/bg1_s.screen	text	82,32,52,17	bubble:15:#000000	goes up!
+2d/mv/s00/KNC_03/bg2_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_03/bg2_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_03/bg2_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_03/bg2_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_03/bg2_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_03/bg2_s.screen	text	6,6,170,52	bubble:15	Miss it
+2d/mv/s00/KNC_03/bg3_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_03/bg3_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_03/bg3_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_03/bg3_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_03/bg3_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_03/bg3_s.screen	text	64,15,53,17	bubble:15:#000000	and your
+2d/mv/s00/KNC_03/bg3_s.screen	text	40,32,35,17	bubble:15:#0031ff	Spirit
+2d/mv/s00/KNC_03/bg3_s.screen	text	76,32,66,17	bubble:15:#000000	goes down!
+2d/mv/s00/KNC_03/bg4_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_03/bg4_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_03/bg4_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_03/bg4_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_03/bg4_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_03/bg4_s.screen	text	6,6,170,52	bubble:15	So if you\nkeep on missing...
+2d/mv/s00/KNC_03/bg5_s.screen	fill	16,12,122,24	#ffffff	-
+2d/mv/s00/KNC_03/bg5_s.screen	text	16,6,124,38	bubble:14-20	Cheer Failed!
+2d/mv/s00/KNC_04/obj_s.cells	cell	1,-18,-107,64,96,0,176	-	-
+2d/mv/s00/KNC_04/obj_s.cells	text	0,176,64,96	bubble:13-16	All right,\ngive it\na try!
+2d/mv/s00/KNC_04/obj_s.cells	cell	2,-9,-103,64,96,72,176	-	-
+2d/mv/s00/KNC_04/obj_s.cells	text	72,176,64,96	bubble:13-16	Quit\ndawdling\nand give\nit a try!
+2d/mv/s00/KNC_05/bg0_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNC_05/bg0_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNC_05/bg0_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNC_05/bg0_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNC_05/bg0_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNC_05/bg0_s.screen	text	6,6,170,52	bubble:15	Not bad!
+2d/mv/s00/KND_01/bg0_s.screen	fill	0,0,224,64	-	-
+2d/mv/s00/KND_01/bg0_s.screen	text	0,3,224,28	sfx:18-24:#ffff70>#ff0000:#000000::2	Rule of Cheering No. 3:
+2d/mv/s00/KND_01/bg0_s.screen	text	0,32,224,30	sfx:18-28:#ffff70>#ff0000:#000000::2	About Phrase Markers
+2d/mv/s00/KND_02/bg0_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KND_02/bg0_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KND_02/bg0_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KND_02/bg0_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KND_02/bg0_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KND_02/bg0_s.screen	text	6,6,170,52	bubble:15	See this long one?
+2d/mv/s00/KND_02/bg1_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KND_02/bg1_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KND_02/bg1_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KND_02/bg1_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KND_02/bg1_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KND_02/bg1_s.screen	text	73,15,12,17	bubble:15:#000000	A
+2d/mv/s00/KND_02/bg1_s.screen	text	85,15,24,17	bubble:15:#0031ff	ball
+2d/mv/s00/KND_02/bg1_s.screen	text	60,32,61,17	bubble:15:#000000	comes out
+2d/mv/s00/KND_02/bg2_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KND_02/bg2_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KND_02/bg2_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KND_02/bg2_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KND_02/bg2_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KND_02/bg2_s.screen	text	6,6,170,52	bubble:15	and rolls on its own,
+2d/mv/s00/KND_02/bg3_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KND_02/bg3_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KND_02/bg3_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KND_02/bg3_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KND_02/bg3_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KND_02/bg3_s.screen	text	58,15,65,17	bubble:15:#000000	so follow it
+2d/mv/s00/KND_02/bg3_s.screen	text	43,32,56,17	bubble:15:#000000	with your
+2d/mv/s00/KND_02/bg3_s.screen	text	99,32,40,17	bubble:15:#0031ff	stylus!
+2d/mv/s00/KND_02/bg4_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KND_02/bg4_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KND_02/bg4_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KND_02/bg4_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KND_02/bg4_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KND_02/bg4_s.screen	text	6,6,170,52	bubble:15	Stick to it like glue!
+2d/mv/s00/KND_02/bg6_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KND_02/bg6_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KND_02/bg6_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KND_02/bg6_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KND_02/bg6_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KND_02/bg6_s.screen	text	6,6,170,52	bubble:15	Sometimes\nit comes back,
+2d/mv/s00/KND_02/bg7_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KND_02/bg7_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KND_02/bg7_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KND_02/bg7_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KND_02/bg7_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KND_02/bg7_s.screen	text	6,6,170,52	bubble:15	so stay sharp!
+2d/mv/s00/KNE_01/bg0_s.screen	fill	0,0,207,64	-	-
+2d/mv/s00/KNE_01/bg0_s.screen	text	0,3,207,28	sfx:18-24:#ffff70>#ff0000:#000000::2	Rule of Cheering No. 4:
+2d/mv/s00/KNE_01/bg0_s.screen	text	0,32,207,30	sfx:18-28:#ffff70>#ff0000:#000000::2	About Spin Markers
+2d/mv/s00/KNE_02/bg0_s.screen	heal	33,5,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg0_s.screen	heal	63,49,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg0_s.screen	heal	14,56,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg0_s.screen	poly	104,52,104,57,103,61,102,66,101,70,99,74,97,78,95,82,92,86,89,89,86,92,82,95,78,97,74,99,70,101,66,102,61,103,57,104,52,104,47,104,43,103,38,102,34,101,30,99,26,97,22,95,18,92,15,89,12,86,9,82,7,78,5,74,3,70,2,66,1,61,0,57,0,52,0,47,1,43,2,38,3,34,5,30,7,26,9,22,12,18,15,15,18,12,22,9,26,7,30,5,34,3,38,2,43,1,47,0,52,0,57,0,61,1,66,2,70,3,74,5,78,7,82,9,86,12,89,15,92,18,95,22,97,26,99,30,101,34,102,38,103,43,104,47,104,52,101,52,101,48,101,43,100,39,98,35,97,31,95,27,92,24,90,20,87,17,84,14,80,12,77,9,73,7,69,6,65,4,61,3,56,3,52,3,48,3,43,3,39,4,35,6,31,7,27,9,24,12,20,14,17,17,14,20,12,24,9,27,7,31,6,35,4,39,3,43,3,48,3,52,3,56,3,61,4,65,6,69,7,73,9,77,12,80,14,84,17,87,20,90,24,92,27,95,31,97,35,98,39,100,43,101,48,101,52,101,56,101,61,101,65,100,69,98,73,97,77,95,80,92,84,90,87,87,90,84,92,80,95,77,97,73,98,69,100,65,101,61,101,56,101,52	#000000	-
+2d/mv/s00/KNE_02/bg0_s.screen	text	32,9,36,26	sfx:19-22:#000000:#ffffff::2:6	OU
+2d/mv/s00/KNE_02/bg0_s.screen	text	62,53,36,26	sfx:19-22:#000000:#ffffff::2:-117	EN
+2d/mv/s00/KNE_02/bg0_s.screen	text	13,60,36,26	sfx:19-22:#000000:#ffffff::2:134	DAN
+2d/mv/s00/KNE_02/bg1_s.screen	heal	15,14,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg1_s.screen	heal	66,32,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg1_s.screen	heal	22,63,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg1_s.screen	poly	104,52,104,57,103,61,102,66,101,70,99,74,97,78,95,82,92,86,89,89,86,92,82,95,78,97,74,99,70,101,66,102,61,103,57,104,52,104,47,104,43,103,38,102,34,101,30,99,26,97,22,95,18,92,15,89,12,86,9,82,7,78,5,74,3,70,2,66,1,61,0,57,0,52,0,47,1,43,2,38,3,34,5,30,7,26,9,22,12,18,15,15,18,12,22,9,26,7,30,5,34,3,38,2,43,1,47,0,52,0,57,0,61,1,66,2,70,3,74,5,78,7,82,9,86,12,89,15,92,18,95,22,97,26,99,30,101,34,102,38,103,43,104,47,104,52,101,52,101,48,101,43,100,39,98,35,97,31,95,27,92,24,90,20,87,17,84,14,80,12,77,9,73,7,69,6,65,4,61,3,56,3,52,3,48,3,43,3,39,4,35,6,31,7,27,9,24,12,20,14,17,17,14,20,12,24,9,27,7,31,6,35,4,39,3,43,3,48,3,52,3,56,3,61,4,65,6,69,7,73,9,77,12,80,14,84,17,87,20,90,24,92,27,95,31,97,35,98,39,100,43,101,48,101,52,101,56,101,61,101,65,100,69,98,73,97,77,95,80,92,84,90,87,87,90,84,92,80,95,77,97,73,98,69,100,65,101,61,101,56,101,52	#000000	-
+2d/mv/s00/KNE_02/bg1_s.screen	text	14,18,36,26	sfx:19-22:#000000:#ffffff::2:45	DAN
+2d/mv/s00/KNE_02/bg1_s.screen	text	65,36,36,26	sfx:19-22:#000000:#ffffff::2:-84	OU
+2d/mv/s00/KNE_02/bg1_s.screen	text	21,67,36,26	sfx:19-22:#000000:#ffffff::2:153	EN
+2d/mv/s00/KNE_02/bg2_s.screen	heal	8,22,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg2_s.screen	heal	57,14,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg2_s.screen	heal	38,65,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg2_s.screen	poly	104,52,104,57,103,61,102,66,101,70,99,74,97,78,95,82,92,86,89,89,86,92,82,95,78,97,74,99,70,101,66,102,61,103,57,104,52,104,47,104,43,103,38,102,34,101,30,99,26,97,22,95,18,92,15,89,12,86,9,82,7,78,5,74,3,70,2,66,1,61,0,57,0,52,0,47,1,43,2,38,3,34,5,30,7,26,9,22,12,18,15,15,18,12,22,9,26,7,30,5,34,3,38,2,43,1,47,0,52,0,57,0,61,1,66,2,70,3,74,5,78,7,82,9,86,12,89,15,92,18,95,22,97,26,99,30,101,34,102,38,103,43,104,47,104,52,101,52,101,48,101,43,100,39,98,35,97,31,95,27,92,24,90,20,87,17,84,14,80,12,77,9,73,7,69,6,65,4,61,3,56,3,52,3,48,3,43,3,39,4,35,6,31,7,27,9,24,12,20,14,17,17,14,20,12,24,9,27,7,31,6,35,4,39,3,43,3,48,3,52,3,56,3,61,4,65,6,69,7,73,9,77,12,80,14,84,17,87,20,90,24,92,27,95,31,97,35,98,39,100,43,101,48,101,52,101,56,101,61,101,65,100,69,98,73,97,77,95,80,92,84,90,87,87,90,84,92,80,95,77,97,73,98,69,100,65,101,61,101,56,101,52	#000000	-
+2d/mv/s00/KNE_02/bg2_s.screen	text	7,26,36,26	sfx:19-22:#000000:#ffffff::2:65	EN
+2d/mv/s00/KNE_02/bg2_s.screen	text	56,18,36,26	sfx:19-22:#000000:#ffffff::2:-45	DAN
+2d/mv/s00/KNE_02/bg2_s.screen	text	37,69,36,26	sfx:19-22:#000000:#ffffff::2:-176	OU
+2d/mv/s00/KNE_02/bg3_s.screen	heal	49,7,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg3_s.screen	heal	5,38,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg3_s.screen	heal	56,57,34,34	#000000~170/#ffffff~150/#b4bcbc~90/#e8aca0~60/#ffb468~60/#fff070~40+1	-
+2d/mv/s00/KNE_02/bg3_s.screen	poly	104,52,104,57,103,61,102,66,101,70,99,74,97,78,95,82,92,86,89,89,86,92,82,95,78,97,74,99,70,101,66,102,61,103,57,104,52,104,47,104,43,103,38,102,34,101,30,99,26,97,22,95,18,92,15,89,12,86,9,82,7,78,5,74,3,70,2,66,1,61,0,57,0,52,0,47,1,43,2,38,3,34,5,30,7,26,9,22,12,18,15,15,18,12,22,9,26,7,30,5,34,3,38,2,43,1,47,0,52,0,57,0,61,1,66,2,70,3,74,5,78,7,82,9,86,12,89,15,92,18,95,22,97,26,99,30,101,34,102,38,103,43,104,47,104,52,101,52,101,48,101,43,100,39,98,35,97,31,95,27,92,24,90,20,87,17,84,14,80,12,77,9,73,7,69,6,65,4,61,3,56,3,52,3,48,3,43,3,39,4,35,6,31,7,27,9,24,12,20,14,17,17,14,20,12,24,9,27,7,31,6,35,4,39,3,43,3,48,3,52,3,56,3,61,4,65,6,69,7,73,9,77,12,80,14,84,17,87,20,90,24,92,27,95,31,97,35,98,39,100,43,101,48,101,52,101,56,101,61,101,65,100,69,98,73,97,77,95,80,92,84,90,87,87,90,84,92,80,95,77,97,73,98,69,100,65,101,61,101,56,101,52	#000000	-
+2d/mv/s00/KNE_02/bg3_s.screen	text	48,11,36,26	sfx:19-22:#000000:#ffffff::2:-25	EN
+2d/mv/s00/KNE_02/bg3_s.screen	text	4,42,36,26	sfx:19-22:#000000:#ffffff::2:96	OU
+2d/mv/s00/KNE_02/bg3_s.screen	text	55,61,36,26	sfx:19-22:#000000:#ffffff::2:-138	DAN
+2d/mv/s00/KNE_02/bg4_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNE_02/bg4_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNE_02/bg4_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNE_02/bg4_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNE_02/bg4_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNE_02/bg4_s.screen	text	6,6,170,52	bubble:15	With this one,
+2d/mv/s00/KNE_02/bg5_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNE_02/bg5_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNE_02/bg5_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNE_02/bg5_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNE_02/bg5_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNE_02/bg5_s.screen	text	6,6,170,52	bubble:15	all you do is
+2d/mv/s00/KNE_02/bg6_s.screen	fill	46,12,66,28	#ffffff	-
+2d/mv/s00/KNE_02/bg6_s.screen	text	30,6,100,40	bubble:18-22	SPIN IT!
+2d/mv/s00/KNE_02/bg7_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNE_02/bg7_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNE_02/bg7_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNE_02/bg7_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNE_02/bg7_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNE_02/bg7_s.screen	text	6,6,170,52	bubble:15	If it's hard to spin,
+2d/mv/s00/KNE_02/bg8_s.screen	fill	29,7,105,42	#ffffff	-
+2d/mv/s00/KNE_02/bg8_s.screen	text	26,6,110,42	bubble:14-20	try the other way!
+2d/mv/s00/KNF_01/bg0_s.screen	fill	0,0,172,64	-	-
+2d/mv/s00/KNF_01/bg0_s.screen	text	0,3,172,28	sfx:18-24:#ffff70>#ff0000:#000000::2	Rule of Cheering No. 5:
+2d/mv/s00/KNF_01/bg0_s.screen	text	0,32,172,30	sfx:18-28:#ffff70>#ff0000:#000000::2	Summary
+2d/mv/s00/KNF_02/bg0_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNF_02/bg0_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNF_02/bg0_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNF_02/bg0_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNF_02/bg0_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNF_02/bg0_s.screen	text	6,6,170,52	bubble:15	And last of all...
+2d/mv/s00/KNF_02/bg1_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNF_02/bg1_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNF_02/bg1_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNF_02/bg1_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNF_02/bg1_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNF_02/bg1_s.screen	text	6,6,170,52	bubble:15	Hm...?
+2d/mv/s00/KNF_02/bg2_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNF_02/bg2_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNF_02/bg2_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNF_02/bg2_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNF_02/bg2_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNF_02/bg2_s.screen	text	6,6,170,52	bubble:15	See that cat?
+2d/mv/s00/KNF_02/bg3_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNF_02/bg3_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNF_02/bg3_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNF_02/bg3_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNF_02/bg3_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNF_02/bg3_s.screen	text	6,6,170,52	bubble:15	Try cheering for it!
+2d/mv/s00/KNG_01/bg0_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNG_01/bg0_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNG_01/bg0_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNG_01/bg0_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNG_01/bg0_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNG_01/bg0_s.screen	text	6,6,170,52	bubble:15	For a first try,
+2d/mv/s00/KNG_01/bg1_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNG_01/bg1_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNG_01/bg1_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNG_01/bg1_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNG_01/bg1_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNG_01/bg1_s.screen	text	6,6,170,52	bubble:15	well done!
+2d/mv/s00/KNG_01/bg2_s.screen	fill	0,2,180,26	#ffffff	-
+2d/mv/s00/KNG_01/bg2_s.screen	fill	0,28,175,13	#ffffff	-
+2d/mv/s00/KNG_01/bg2_s.screen	fill	0,41,169,5	#ffffff	-
+2d/mv/s00/KNG_01/bg2_s.screen	fill	0,46,162,4	#ffffff	-
+2d/mv/s00/KNG_01/bg2_s.screen	fill	0,50,152,6	#ffffff	-
+2d/mv/s00/KNG_01/bg2_s.screen	text	6,6,170,52	bubble:15	Now, the last rule:
+2d/mv/s00/KNA_02/obj_s.cells	fill	58,22,27,116	#ffffff	-
+2d/mv/s00/KNA_02/obj_s.cells	fill	35,22,23,100	#ffffff	-
+2d/mv/s00/KNA_02/obj_s.cells	text	27,30,66,90	bubble:14-18	so be grateful!!
+2d/mv/s00/KNF_03/obj_s.cells	fill	34,29,54,104	#ffffff	-
+2d/mv/s00/KNF_03/obj_s.cells	text	32,35,56,90	bubble:14-20	ARE YOU READY!?
+2d/mv/s00/close/obj_s.cells	fill	28,28,64,98	#ffffff	-
+2d/mv/s00/close/obj_s.cells	text	24,30,70,90	bubble:13-16	Sneaking out of practice, are you!?
+2d/mv/s00/close/obj_s.cells	fill	130,28,56,94	#ffffff	-
+2d/mv/s00/close/obj_s.cells	text	124,30,70,90	bubble:13-18	Come back and do it right!!
+2d/mv/s00/PLA_GK/obj_s.cells	fill	32,9,66,60	#ffffff	-
+2d/mv/s00/PLA_GK/obj_s.cells	text	31,11,66,62	bubble:14-20	THAT'S THE WAY!!
+2d/mv/s00/KNG_02/obj_s.cells	cell	1,-22,-89,64,80,0,176	-	-
+2d/mv/s00/KNG_02/obj_s.cells	text	0,176,64,80	bubble:18-26	LOVE!!
+2d/mv/s00/KNG_02/obj_s.cells	cell	2,-15,-104,64,80,72,176	-	-
+2d/mv/s00/KNG_02/obj_s.cells	text	72,176,64,80	bubble:15-20	Don't forget it!
+2d/mv/s00/KNF_05/bg1_s.screen	fill	25,22,23,80	#ffffff	-
+2d/mv/s00/KNF_05/bg1_s.screen	text	9,44,47,28	narrow:13	MROOOW!!
+2d/mv/s00/PLA_GK/bg4_s.screen	fill	0,0,256,104	-	-
+2d/mv/s00/PLA_GK/bg4_s.screen	text	24,22,208,56	sfx:40-60:#ffff40>#ff1000:#000000::3:14	FWOOOSH
+2d/mv/s00/PLA_NL/bg3_s.screen	fill	0,0,104,144	-	-
+2d/mv/s00/PLA_NL/bg3_s.screen	text	-23,47,150,44	sfx:30-40:#000000:#ffffff::3:-54	NNNGH
+2d/mv/s00/KNF_04/obj_s.cells	cell	0,0,-118,80,120,0,120	-	-
+2d/mv/s00/KNF_04/obj_s.cells	text	-25,162,130,36	sfx:22-30:#000000:#ffffff::2:-57	GRRRRRR
+2d/mv/s00/KNF_06/obj_s.cells	cell	0,-8,-80,64,80,0,80	-	-
+2d/mv/s00/KNF_06/obj_s.cells	cell	1,-28,-70,64,80,72,80	-	-
+2d/mv/s00/KNF_06/obj_s.cells	text	0,100,64,40	sfx:20-28:#000000:#ffffff::3:-38	TUMP
+2d/mv/s00/KNF_06/obj_s.cells	text	72,102,64,36	sfx:20-28:#000000:#ffffff::3:-55	YELP!
+2d/mv/s00/KNB_02/obj_s.cells	cell	12,0,-30,88,32,0,344	-	-
+2d/mv/s00/KNB_02/obj_s.cells	text	0,344,88,32	sfx:24-30:#ffffc0>#ff0000:#000000::2	TAP!
+2d/mv/s00/KNB_02/obj_s.cells	fill	268,236,32,32	-	-
+2d/mv/s00/KNB_02/obj_s.cells	fill	304,236,32,32	-	-
+2d/mv/s00/KNB_02/obj_s.cells	fill	340,236,32,32	-	-
+2d/mv/s00/KNB_02/obj_s.cells	fill	376,236,32,32	-	-
+2d/mv/s00/KNB_02/obj_s.cells	text	270,236,27,32	sfx:14-19:#ffb0ff>#5010d0:#000000::2	CHE
+2d/mv/s00/KNB_02/obj_s.cells	text	306,236,27,32	sfx:14-19:#ffb0ff>#5010d0:#000000::2	ER
+2d/mv/s00/KNB_02/obj_s.cells	text	342,236,27,32	sfx:14-19:#ffb0ff>#5010d0:#000000::2	FAI
+2d/mv/s00/KNB_02/obj_s.cells	text	378,236,27,32	sfx:14-19:#ffb0ff>#5010d0:#000000::2	LED
+2d/mv/s00/KNB_02/obj_s.cells	fill	196,272,32,32	-	-
+2d/mv/s00/KNB_02/obj_s.cells	text	196,278,22,24	sfx:18-22:#ffe000:#000000::2	KI
+2d/mv/s00/KNB_02/obj_s.cells	poly	442,280,468,278,475,295,470,313,442,314,436,297	#e81800	-
+2d/mv/s00/KNB_02/obj_s.cells	text	434,280,44,36	bubble:13-16:#ffff60:#000000::2	SUPER\n300

@@ -1,13 +1,13 @@
 id	place	offset	size	jp	en	notes
-banner_1	banner	240	256	もえろ！\nねっけつリズムだましい\nNintendo		Japanese title slot; at most 3 lines on the DS menu
-banner_2	banner	340	256	もえろ！\nねっけつリズムだましい\nNintendo		English title slot; at most 3 lines on the DS menu
-banner_3	banner	440	256	もえろ！\nねっけつリズムだましい\nNintendo		French title slot; at most 3 lines on the DS menu
-banner_4	banner	540	256	もえろ！\nねっけつリズムだましい\nNintendo		German title slot; at most 3 lines on the DS menu
-banner_5	banner	640	256	もえろ！\nねっけつリズムだましい\nNintendo		Italian title slot; at most 3 lines on the DS menu
-banner_6	banner	740	256	もえろ！\nねっけつリズムだましい\nNintendo		Spanish title slot; at most 3 lines on the DS menu
-tut_title	data/rom/mb_tut_ttl.txt	0	98	もえろねっけつリズムだましい/こころえ		title of the tutorial in another DS's Download Play list; 48 characters
-tut_text	data/rom/mb_tut_dsc.txt	0	194	かわらでおうえんれんしゅう\r\nおうえんのこころえをまなぶべし!		description under it, two lines; 96 characters
-tri_title	data/rom/mb_tri_ttl.txt	0	98	もえろねっけつリズムだましい/おためし		title of the trial stage in another DS's Download Play list; 48 characters
-tri_text	data/rom/mb_tri_dsc.txt	0	194	たすけをもとめるひとびとを\r\nためしにおうえんしてみるべし!		description under it, two lines; 96 characters
-btl_title	data/rom/mb_btl_ttl.txt	0	98	もえろねっけつリズムだましい/たいせん		title of the versus for one cartridge in another DS's Download Play list; 48 characters
-btl_text	data/rom/mb_btl_dsc.txt	0	194	チームにわかれておうえんがっせん\r\nおうえんのうでをきそうべし!		description under it, two lines; 96 characters
+banner_1	banner	240	256	もえろ！\nねっけつリズムだましい\nNintendo	Moero! Nekketsu Rhythm Damashii\nOsu! Tatakae! Ouendan 2\nNintendo	Japanese title slot; at most 3 lines on the DS menu
+banner_2	banner	340	256	もえろ！\nねっけつリズムだましい\nNintendo	Moero! Nekketsu Rhythm Damashii\nOsu! Tatakae! Ouendan 2\nNintendo	English title slot; at most 3 lines on the DS menu
+banner_3	banner	440	256	もえろ！\nねっけつリズムだましい\nNintendo	Moero! Nekketsu Rhythm Damashii\nOsu! Tatakae! Ouendan 2\nNintendo	French title slot; at most 3 lines on the DS menu
+banner_4	banner	540	256	もえろ！\nねっけつリズムだましい\nNintendo	Moero! Nekketsu Rhythm Damashii\nOsu! Tatakae! Ouendan 2\nNintendo	German title slot; at most 3 lines on the DS menu
+banner_5	banner	640	256	もえろ！\nねっけつリズムだましい\nNintendo	Moero! Nekketsu Rhythm Damashii\nOsu! Tatakae! Ouendan 2\nNintendo	Italian title slot; at most 3 lines on the DS menu
+banner_6	banner	740	256	もえろ！\nねっけつリズムだましい\nNintendo	Moero! Nekketsu Rhythm Damashii\nOsu! Tatakae! Ouendan 2\nNintendo	Spanish title slot; at most 3 lines on the DS menu
+tut_title	data/rom/mb_tut_ttl.txt	0	98	もえろねっけつリズムだましい/こころえ	Osu! Tatakae! Ouendan 2 (Cheer Practice)	title of the tutorial in another DS's Download Play list; 48 characters
+tut_text	data/rom/mb_tut_dsc.txt	0	194	かわらでおうえんれんしゅう\r\nおうえんのこころえをまなぶべし!	Cheer practice by the river!\r\nLearn the rules of cheering!	description under it, two lines; 96 characters
+tri_title	data/rom/mb_tri_ttl.txt	0	98	もえろねっけつリズムだましい/おためし	Osu! Tatakae! Ouendan 2 (Demo)	title of the trial stage in another DS's Download Play list; 48 characters
+tri_text	data/rom/mb_tri_dsc.txt	0	194	たすけをもとめるひとびとを\r\nためしにおうえんしてみるべし!	People are calling for help!\r\nCome and give cheering a try!	description under it, two lines; 96 characters
+btl_title	data/rom/mb_btl_ttl.txt	0	98	もえろねっけつリズムだましい/たいせん	Osu! Tatakae! Ouendan 2 (Versus)	title of the versus for one cartridge in another DS's Download Play list; 48 characters
+btl_text	data/rom/mb_btl_dsc.txt	0	194	チームにわかれておうえんがっせん\r\nおうえんのうでをきそうべし!	Two teams in a cheering battle!\r\nSee who cheers the best!	description under it, two lines; 96 characters

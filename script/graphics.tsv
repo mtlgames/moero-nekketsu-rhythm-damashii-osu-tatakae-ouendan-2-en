@@ -1623,7 +1623,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s08/OP_05_06/bg0_m.screen	bubble	2d/mv/s08/OP_05_06/bg0_m.NCGR_	yes	和夫と別れ / 荷物まとめて | 出てく / ざーす!! | そんな！ / ダーリンと / 離ればなれ / なんて	vertical; three bubbles drawn into the picture
 2d/mv/s08/OP_05_06/bg0_s.screen	bubble	2d/mv/s08/OP_05_06/bg0_s.NCGR_	yes	言ったざーすね！ / じゃあ先生は | ムス | 誰あれ	vertical; ムス and 誰あれ are tilted tiny handwriting; over a detailed background
 2d/mv/s08/OP_05_06/bg1_m.screen	bubble	2d/mv/s08/OP_05_06/bg1_m.NCGR_	yes	お	bubble drawn into the picture
-2d/mv/s08/OP_05_06/bg1_s.screen	bubble	2d/mv/s08/OP_05_06/bg1_s.NCGR_	yes	もし / 出来な / ければ・・・ | ?しっ	vertical; second text is a tiny tilted sfx, first character unclear (ひ or び)
+2d/mv/s08/OP_05_06/bg1_s.screen	bubble	2d/mv/s08/OP_05_06/bg1_s.NCGR_	yes	もし / 出来な / ければ・・・ | びしっ	vertical; second text is a tiny tilted sfx, first character unclear (ひ or び)
 2d/mv/s08/OP_05_06/bg2_m.screen	sfx	2d/mv/s08/OP_05_06/bg2_m.NCGR_	yes	おうえんだーん	tilted, large shout over a detailed background, fire colours
 2d/mv/s08/OP_05_06/obj_m.cells	bubble	2d/mv/s08/OP_05_06/obj_m.NCGR_	yes	お	single character
 2d/mv/s08/OP_05_06/obj_s.cells	bubble	2d/mv/s08/OP_05_06/obj_s.NCGR_	yes	楓さんが/もてなす/ざーす | うお/人間国宝/静山先生!!	vertical, separate sprites
@@ -1654,7 +1654,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s08/PLC_NL/bg3_s.screen	sfx	2d/mv/s08/PLC_NL/bg3_s.NCGR_	yes	ぎゃおー	vertical, tilted, purple gradient
 2d/mv/s09/ED_01/bg0_s.screen	sfx	2d/mv/s09/ED_01/bg0_s.NCGR_	yes	遅いなぁ…	vertical, tilted, red with white edge, over a detailed background
 2d/mv/s09/ED_01/bg3_s.screen	bubble	2d/mv/s09/ED_01/bg3_s.NCGR_	yes	ヘイ!/おまちどぅ!	vertical
-2d/mv/s09/ED_01/bg4_s.screen	sfx	2d/mv/s09/ED_01/bg4_s.NCGR_	yes	ピ?	vertical, squashed and tilted, yellow-red gradient; second character unreadable (ピシ or ピッ)
+2d/mv/s09/ED_01/bg4_s.screen	sfx	2d/mv/s09/ED_01/bg4_s.NCGR_	yes	ビシ	vertical, squashed and tilted, yellow-red gradient; second character unreadable (ピシ or ピッ)
 2d/mv/s09/ED_02/obj_s.cells	bubble	2d/mv/s09/ED_02/obj_s.NCGR_	yes	あ、/太郎さんからだ | Pi	vertical bubble; Pi is a loose sfx
 2d/mv/s09/ED_03_B/bg1_s.screen	sign	2d/mv/s09/ED_03_B/bg1_s.NCGR_	yes	From:太郎/Sub:ゴメン/@EDO前&/Ωてぃんでい!/LLA~Δ$/べらんめい%	horizontal, tilted phone screen (garbled mail)
 2d/mv/s09/ED_03_B/obj_s.cells	bubble	2d/mv/s09/ED_03_B/obj_s.NCGR_	yes	げっ!	vertical
@@ -1692,7 +1692,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s09/KNA_04_GD/bg0_s.screen	label	2d/mv/s09/KNA_04_GD/bg0_s.NCGR_	yes	すこし/おくれる	horizontal, large glowing letters over a field of 0/1 digits
 2d/mv/s09/KNA_05_BD/bg0_s.screen	sign	2d/mv/s09/KNA_05_BD/bg0_s.NCGR_	yes	おすし/くわせろ	horizontal, tilted glowing projection on the pavement
 2d/mv/s09/KNA_05_BD/bg2_s.screen	sfx	2d/mv/s09/KNA_05_BD/bg2_s.NCGR_	yes	チュー	vertical, tilted
-2d/mv/s09/KNA_05_BD/bg3_s.screen	sfx	2d/mv/s09/KNA_05_BD/bg3_s.NCGR_	yes	チュー | チュー	vertical, tilted
+2d/mv/s09/KNA_05_BD/bg3_s.screen	sfx	2d/mv/s09/KNA_05_BD/bg3_s.NCGR_	yes	チュー	vertical, tilted
 2d/mv/s09/KNA_05_BD/obj_s.cells	bubble	2d/mv/s09/KNA_05_BD/obj_s.NCGR_	yes	なんか少し/違うような・・・	vertical
 2d/mv/s09/KNA_05_GD/bg0_s.screen	sign	2d/mv/s09/KNA_05_GD/bg0_s.NCGR_	yes	すこし/おくれる	horizontal, tilted glowing projection on the pavement
 2d/mv/s09/KNA_05_GD/bg2_s.screen	sfx	2d/mv/s09/KNA_05_GD/bg2_s.NCGR_	yes	チュー	vertical, tilted
@@ -1971,7 +1971,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s12/ED_07/obj_s.cells	bubble	2d/mv/s12/ED_07/obj_s.NCGR_	yes	だから…	vertical lettering without a bubble, white outline
 2d/mv/s12/ED_08_S/bg4_s.screen	bubble	2d/mv/s12/ED_08_S/bg4_s.NCGR_	no	いつまでも/一緒だよ	never shown: its layer stays off in both shots that name it (s12/ED_08_B, s12/ED_08_G)
 2d/mv/s12/IN_01/bg3_s.screen	label	2d/mv/s12/IN_01/bg3_s.NCGR_	yes	跳べ!/ふたりの想い、/今ひとつに!!	stage title caption, white
-2d/mv/s12/IN_01/obj_s.cells	bubble	2d/mv/s12/IN_01/obj_s.NCGR_	yes	マナ!	vertical
+2d/mv/s12/IN_01/obj_s.cells	bubble	2d/mv/s12/IN_01/obj_s.NCGR_	yes	マナ! | コーチ…	vertical
 2d/mv/s12/IN_02/obj_s.cells	bubble	2d/mv/s12/IN_02/obj_s.NCGR_	yes	これ	vertical
 2d/mv/s12/IN_03/bg1_s.screen	bubble	2d/mv/s12/IN_03/bg1_s.NCGR_	yes	あなたに/預けるわ	vertical
 2d/mv/s12/IN_03/bg2_s.screen	bubble	2d/mv/s12/IN_03/bg2_s.NCGR_	yes	リナのシューズよ	vertical
@@ -2012,7 +2012,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s12/KNC_02/bg3_s.screen	bubble	2d/mv/s12/KNC_02/bg3_s.NCGR_	yes	マナ、/スケートは	vertical
 2d/mv/s12/KNC_03/obj_s.cells	bubble	2d/mv/s12/KNC_03/obj_s.NCGR_	yes	わかったよ/リナ姉	vertical; spiky bubble running off the picture
 2d/mv/s12/KNC_04_BD/bg0_s.screen	label	2d/mv/s12/KNC_04_BD/bg0_s.NCGR_	yes	白鳥マナ/日本代表滑り込み!?	vertical caption without a bubble, white outline
-2d/mv/s12/KNC_04_BD/obj_s.cells	bubble	2d/mv/s12/KNC_04_BD/obj_s.NCGR_	yes	ドーン | イデー/足つった!	vertical; ドーン is a small tilted purple sfx sprite
+2d/mv/s12/KNC_04_BD/obj_s.cells	bubble	2d/mv/s12/KNC_04_BD/obj_s.NCGR_	yes	ビーン | イデー/足つった!	vertical; ビーン is a small tilted purple sfx sprite
 2d/mv/s12/KNC_04_GD/bg2_s.screen	label	2d/mv/s12/KNC_04_GD/bg2_s.NCGR_	yes	白鳥マナ/日本代表決定!!	vertical caption without a bubble, white outline
 2d/mv/s12/KNC_05/bg1_s.screen	label	2d/mv/s12/KNC_05/bg1_s.NCGR_	yes	2ヵ月後	small time caption with white outline
 2d/mv/s12/KNC_06/bg1_s.screen	bubble	2d/mv/s12/KNC_06/bg1_s.NCGR_	yes	リナ姉…	vertical; spiky bubble running off the picture
@@ -2234,7 +2234,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s14/OV_03/bg0_s.screen	sign	2d/mv/s14/OV_03/bg0_s.NCGR_	yes	小説家/失格 | ヒラリッ	calendar page, tilted, 失格 red and large; ヒラリッ is a vertical sfx on the plain background
 2d/mv/s14/OV_03/bg1_s.screen	sign	2d/mv/s14/OV_03/bg1_s.NCGR_	yes	〆切まで/あと/1日	torn-off calendar page, tilted, red and black
 2d/mv/s14/OV_04/obj_s.cells	label	2d/mv/s14/OV_04/obj_s.NCGR_	yes	恋すれど原稿用紙はまっ白け	one character per sprite, 5-7-5 verse; order on screen may differ
-2d/mv/s14/PLA_GK/obj_s.cells	sfx	2d/mv/s14/PLA_GK/obj_s.NCGR_	yes	ジャララーン	coloured, falling to the right
+2d/mv/s14/PLA_GK/obj_s.cells	sfx	2d/mv/s14/PLA_GK/obj_s.NCGR_	yes	シャララーン	coloured, falling to the right
 2d/mv/s14/PLA_NL/obj_s.cells	sfx	2d/mv/s14/PLA_NL/obj_s.NCGR_	yes	男 | 男 | きぃぃー	男 twice as small separate sprites; きぃぃー vertical, purple, tilted
 2d/mv/s14/PLB_GK/bg0_m.screen	sign	2d/mv/s14/PLB_GK/bg0_m.NCGR_	yes	仕事中	heart-shaped sign on the door
 2d/mv/s14/PLB_GK/obj_s.cells	sfx	2d/mv/s14/PLB_GK/obj_s.NCGR_	yes	シャラララーン	coloured
@@ -2461,7 +2461,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/sb01/KNC_03/bg0_s.screen	sfx	2d/mv/sb01/KNC_03/bg0_s.NCGR_	yes	シュー | シュー	vertical, white with black outline, over the detailed background
 2d/mv/sb01/KNC_03/obj_s.cells	bubble	2d/mv/sb01/KNC_03/obj_s.NCGR_	yes	僕の/気持ち/です	vertical; sprites
 2d/mv/sb01/KNC_04_BD/bg3_s.screen	bubble	2d/mv/sb01/KNC_04_BD/bg3_s.NCGR_	yes	あぢー!!	vertical, tilted; drawn in wrong colours
-2d/mv/sb01/KNC_04_BD/obj_s.cells	sfx	2d/mv/sb01/KNC_04_BD/obj_s.NCGR_	yes	ジーン | あれ… | ドーン	bubble あれ… is vertical; ドーン purple and tilted; sprites
+2d/mv/sb01/KNC_04_BD/obj_s.cells	sfx	2d/mv/sb01/KNC_04_BD/obj_s.NCGR_	yes	シーン | あれ… | ドーン	bubble あれ… is vertical; ドーン purple and tilted; sprites
 2d/mv/sb01/KNC_04_GD/bg2_s.screen	sfx	2d/mv/sb01/KNC_04_GD/bg2_s.NCGR_	yes	ドーーン	yellow-red gradient, long curved bar
 2d/mv/sb01/KNC_05_BD/obj_s.cells	bubble	2d/mv/sb01/KNC_05_BD/obj_s.NCGR_	yes	あぢー | シーン‥	vertical tilted bubble; シーン‥ is a blue tilted sfx; sprites
 2d/mv/sb01/KNC_05_GD/obj_s.cells	bubble	2d/mv/sb01/KNC_05_GD/obj_s.NCGR_	yes	うわー…!!	vertical; sprites
@@ -2544,9 +2544,9 @@ id	kind	tiles	used	jp	notes
 2d/mv/sb02/KNB_04/obj_s.cells	bubble	2d/mv/sb02/KNB_04/obj_s.NCGR_	yes	デカッ!/靴伸ばして/大きくせな! | クツ/ホシイ | ホシイ	vertical bubble; クツ ホシイ and ホシイ are small handwritten; sprites
 2d/mv/sb02/KNC_01/obj_s.cells	sfx	2d/mv/sb02/KNC_01/obj_s.NCGR_	yes	ビョ〜ン | ささ、/履いてみてやー!! | オー!/ノビル! | クツダ!	vertical; first is a sfx on a curve, then two bubbles, クツダ! is small handwritten; sprites
 2d/mv/sb02/KNC_02_BD/obj_s.cells	bubble	2d/mv/sb02/KNC_02_BD/obj_s.NCGR_	yes	ひいいい | ぎゅううう | イデーー!!	vertical; ひいいい is tiny, ぎゅううう a purple sfx; sprites
-2d/mv/sb02/KNC_02_GD/obj_s.cells	bubble	2d/mv/sb02/KNC_02_GD/obj_s.NCGR_	yes	ピッタリ! | ホー | イイ?	vertical; ホー and イイ? are tiny handwritten asides, the last letter looks like メ, maybe イイナ; sprites
+2d/mv/sb02/KNC_02_GD/obj_s.cells	bubble	2d/mv/sb02/KNC_02_GD/obj_s.NCGR_	yes	ピッタリ! | ホー | イイナ	vertical; ホー and イイナ are tiny handwritten asides; sprites
 2d/mv/sb02/KNC_03_BD/bg4_s.screen	sfx	2d/mv/sb02/KNC_03_BD/bg4_s.NCGR_	yes	かんにんやでー!!	vertical, tiny, handwritten, tilted
-2d/mv/sb02/KNC_03_BD/obj_s.cells	bubble	2d/mv/sb02/KNC_03_BD/obj_s.NCGR_	yes	ドゴッ | 不良品/売ルナ!	vertical bubble; ドゴッ is an orange tilted sfx; sprites
+2d/mv/sb02/KNC_03_BD/obj_s.cells	bubble	2d/mv/sb02/KNC_03_BD/obj_s.NCGR_	yes	ズゴッ | 不良品/売ルナ!	vertical bubble; ズゴッ is an orange tilted sfx; sprites
 2d/mv/sb02/KNC_03_GD/bg0_s.screen	sfx	2d/mv/sb02/KNC_03_GD/bg0_s.NCGR_	yes	オレモ | クレ!	small, white outline, over the background
 2d/mv/sb02/KNC_03_GD/obj_s.cells	bubble	2d/mv/sb02/KNC_03_GD/obj_s.NCGR_	yes	クツクレ! | うほ!/銭まで/デカイがな	vertical; sprites
 2d/mv/sb02/KNC_04/bg2_s.screen	bubble	2d/mv/sb02/KNC_04/bg2_s.NCGR_	yes	在庫がまだまだ/あるでぇ!	vertical
@@ -2672,14 +2672,14 @@ id	kind	tiles	used	jp	notes
 2d/mv/sb03/PLB_KT/bg0_s.screen	sign	2d/mv/sb03/PLB_KT/bg0_s.NCGR_	yes	みかん | チョコ	black lettering on two cardboard boxes, tilted
 2d/mv/sb03/PLB_KT/bg1_s.screen	sign	2d/mv/sb03/PLB_KT/bg1_s.NCGR_	yes	みかん | チョコ	black lettering on two cardboard boxes, tilted
 2d/mv/sb03/PLB_NL/bg1_ma.screen	bubble	2d/mv/sb03/OP_03_04/bg1_m.NCGR_ 2d/mv/sb03/PLB_NL/bg1_m.NCGR_	yes	ふ… | すてられ/たで/アリマス…	vertical; panel in washed-out wrong colours, same as the second panel of 6322
-2d/mv/sb03/PLB_NL/bg1_mb.screen	bubble	2d/mv/sb03/OP_03_04/bg1_m.NCGR_ 2d/mv/sb03/PLB_NL/bg1_m.NCGR_	yes	風花は/まだ | オレを/必要と/しているー | オ?ー | カバッ | ふ… | すてられ/たで/アリマス…	vertical; two comic panels in washed-out wrong colours; オ?ー is a small shout, its middle letter (maybe ォ) is half hidden; カバッ outlined sfx at the bottom
+2d/mv/sb03/PLB_NL/bg1_mb.screen	bubble	2d/mv/sb03/OP_03_04/bg1_m.NCGR_ 2d/mv/sb03/PLB_NL/bg1_m.NCGR_	yes	風花は/まだ | オレを/必要と/している！ | わー | カバッ | ふ… | すてられ/たで/アリマス…	vertical; two comic panels in washed-out wrong colours; オ?ー is a small shout, its middle letter (maybe ォ) is half hidden; カバッ outlined sfx at the bottom
 2d/mv/sb03/PLB_NL/bg1_s.screen	sign	2d/mv/sb03/PLB_NL/bg1_s.NCGR_	yes	みかん	black lettering on a cardboard box, tilted
 2d/mv/sb03/PLB_NL/bg2_s.screen	sign	2d/mv/sb03/PLB_NL/bg2_s.NCGR_	yes	みかん	black lettering on a cardboard box, tilted
 2d/mv/sb03/PLB_NL/bg3_s.screen	sign	2d/mv/sb03/PLB_NL/bg3_s.NCGR_	yes	チョコ	black lettering on a small cardboard box, tilted
 2d/mv/sb03/PLB_NL/bg4_s.screen	sign	2d/mv/sb03/PLB_NL/bg4_s.NCGR_	yes	チョコ	black lettering on a small cardboard box
 2d/mv/sb03/PLB_NL/obj_s.cells	sfx	2d/mv/sb03/PLB_NL/obj_s.NCGR_	yes	バシ | ニャー | ヒイー!	バシ and ニャー small and handwritten; ヒイー! purple and tilted; sprites
 2d/mv/sb03/PLC_GK/obj_s.cells	sfx	2d/mv/sb03/PLC_GK/obj_s.NCGR_	yes	ゴヒュー	yellow-red gradient, tilted; sprites
-2d/mv/sb03/PLC_KT/obj_s.cells	sfx	2d/mv/sb03/PLC_KT/obj_s.NCGR_	yes	キョロ | キョロ | ラ〜	vertical, white outline; sprites
+2d/mv/sb03/PLC_KT/obj_s.cells	sfx	2d/mv/sb03/PLC_KT/obj_s.NCGR_	yes	キョロ | キョロ | う〜	vertical, white outline; sprites
 2d/mv/sb03/PLC_NL/obj_s.cells	sfx	2d/mv/sb03/PLC_NL/obj_s.NCGR_	yes	ウォォ | ギャャャ	vertical, blue gradient; sprites
 2d/mv/sb03/PLD_GK/bg4_s.screen	sfx	2d/mv/sb03/PLD_GK/bg4_s.NCGR_	yes	ウオォォォォ	orange-red gradient, letters shrink to the right
 2d/mv/sb03/PLD_NL/bg0_s.screen	sfx	2d/mv/sb03/PLD_NL/bg0_s.NCGR_	yes	だら〜ん	purple gradient

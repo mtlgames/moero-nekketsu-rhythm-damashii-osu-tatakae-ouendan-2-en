@@ -1,0 +1,161 @@
+2d/mv/s00/KNA_02/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/KNA_02/bg1_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/PLA_GK/bg2_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/PLA_KT/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s00/PLA_NL/bg2_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s01/OP_03_04/bg0_m.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s01/IN_01_n/bg1_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s01/IN_02_x/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s01/PLA_GK/bg0_m.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s02/KNB_06_GD/bg0_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/OP_03_04/bg0_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/OP_05_06/bg0_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/OP_05_06/bg1_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/KNA_05_GD/bg1_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/KNB_06/bg0_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/KNC_05_GD/bg0_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/PLB_GK/bg3_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/PLB_GK/bg2_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/ED_07_G/bg0_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s03/ED_07_S/bg2_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s04/IN_02_e/bg0_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s04/IN_02_h/bg0_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s04/PLD_GK/bg0_m.screen a sign too small to read at the game's size (D10)
+2d/mv/s04/ED_08_S/bg0_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s04/OV_03/bg2_s.screen a sign too small to read at the game's size (D10)
+2d/mv/s05/KNB_02/bg1_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s05/PLB_GK/bg0_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s06/IN_02_h/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s07/OP_03_04/bg0_m.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s07/IN_02_x/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s07/KNA_03_BD/bg2_s.screen too small to read at the game's size (D10)
+2d/mv/s07/ED_02/bg0_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s08/KNB_04_BD/bg2_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s08/ED_04_G/bg0_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s09/OP_03_04/bg2_s.screen too small to read at the game's size (D10)
+2d/mv/s10/OP_01_02/bg1_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s13/OP_03_04/bg0_m.screen too small to read at the game's size (D10)
+2d/mv/s13/OP_05_06/bg2_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNA_01/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNA_02/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNA_03_BD/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNA_03_GD/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNA_04_GD/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNB_01/bg2_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNB_02/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNB_04_GD/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNC_01/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNC_02/bg2_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNC_03/bg2_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNC_03/bg4_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNC_03/bg3_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNC_04_BD/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNC_05_BD/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/KNC_05_GD/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/PLC_GK/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/ED_01/bg2_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/ED_02/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/ED_03/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/ED_04/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/ED_04/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s13/OV_03/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s14/OP_01_02/bg1_m.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/s14/ED_01/bg1_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s14/ED_01/bg2_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s14/ED_01/bg3_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s15/OP_03_04/bg1_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s15/OP_03_04/bg2_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s15/OP_17_18/bg0_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s15/IN_10/bg0_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s15/IN_11/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/KNA_07_e/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/KNA_07_n/bg1_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/KNA_07_h/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/s15/PLA_GK/bg5_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/PLA_GK/bg6_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/PLA_KT/bg2_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/PLA_NL/bg3_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/KNX_26/bg2_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/KNX_26/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/KNX_38_n/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/KNX_47/bg1_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/ED_05/bg2_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/ED_05/bg3_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/ED_16/bg0_s.screen the mark on the robot's chest (D10)
+2d/mv/s15/ED_31/bg1_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/s15/ED_31/bg2_s.screen the mark on the robot's chest (D10)
+2d/mv/sb03/OP_03_04/bg4_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/sb03/IN_01/bg2_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/sb03/IN_03_e/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/sb03/IN_03_h/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b_01_e/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b_01_h/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b_01_n/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b_02a_n/bg0_m.screen too small to read at the game's size (D10)
+2d/mv/block/b_03_n/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b_06_n/bg3_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b_07_e/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b_07_h/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b_01_x/bg1_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/block/b_01_x/bg3_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/bonus/bonus_d/bg5_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/bonus/bonus_d/bg3_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/cmc/CM_01A_n/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/cmc/CM_01AB_n/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/m02/IN_03_B/bg1_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/KNA_02/bg1a_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/KNA_02/bg1b_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/KNA_04_AGD/bg1_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/KNB_01/bg1a_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/KNB_01/bg1b_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/KNB_03/bg1_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/KNC_03/bg1_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/KNC_04_ABD/bg1_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/PL_B/bg2_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/PL_E/bg2_2s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/PL_E/bg2_1s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/ED_03/bg0_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/ED_04_A/bg1_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/ED_04_E/bg1_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/ED_06_E/bg3_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/ED_06_BGD/bg1_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m02/ED_06_BBD/bg0_s.screen the crest and numbers on the samurai jerseys (D10)
+2d/mv/m04/IN_01/bg0_s.screen marks that need no translation, or a scrap nobody can read
+2d/mv/m04/PL_A/bg0_m.screen marks that need no translation, or a scrap nobody can read
+2d/mv/m04/ED_08_E/bg1_s.screen marks that need no translation, or a scrap nobody can read
+2d/hk/M02_1d.screen the crest and numbers on the samurai jerseys (D10)
+2d/hk/M02_1l.screen the crest and numbers on the samurai jerseys (D10)
+2d/hk/M02_1w.screen the crest and numbers on the samurai jerseys (D10)
+2d/menu/demo_bg_b.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/menu/glry_bg_b.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/menu/glry_bg_b8.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/menu/mvs_chr08.screen marks that need no translation, or a scrap nobody can read
+3d/cbf18.tex the squad's crest on a costume, badge or flag: a logo (D10)
+3d/cbf28.tex the squad's crest on a costume, badge or flag: a logo (D10)
+3d/cbf2d.tex the squad's crest on a costume, badge or flag: a logo (D10)
+3d/chf_b00.tex the squad's crest on a costume, badge or flag: a logo (D10)
+3d/hk/thumb/OS01.tex marks that need no translation, or a scrap nobody can read
+3d/hk/thumb/OS02.tex marks that need no translation, or a scrap nobody can read
+3d/hk/thumb/OS04.tex marks that need no translation, or a scrap nobody can read
+3d/hk/thumb/OS13.tex marks that need no translation, or a scrap nobody can read
+3d/hk/thumb/OSB01.tex marks that need no translation, or a scrap nobody can read
+3d/hk/thumb/OSB03.tex marks that need no translation, or a scrap nobody can read
+3d/mdl/CHRCNTR000/TH2 the squad's crest on a costume, badge or flag: a logo (D10)
+3d/mdl/CHRCNTR020/DK2 the squad's crest on a costume, badge or flag: a logo (D10)
+3d/mdl/CHRCNTR030/AS2 the squad's crest on a costume, badge or flag: a logo (D10)
+3d/mdl/CHRMBTL030/AS2 the squad's crest on a costume, badge or flag: a logo (D10)
+3d/mdl/CHRMBTL032/AL2 the squad's crest on a costume, badge or flag: a logo (D10)
+3d/mdl/CHRMBTL033/KA2 the squad's crest on a costume, badge or flag: a logo (D10)
+3d/mdl/CHRMBTL037/M_CU_J marks that need no translation, or a scrap nobody can read
+3d/mdl/CHRSIDE030/AL2 the squad's crest on a costume, badge or flag: a logo (D10)
+3d/mdl/CHRSIDE030/KA2 the squad's crest on a costume, badge or flag: a logo (D10)
+3d/mdl/map/3Dmap/OS01 too small to read at the game's size (D10)
+3d/mdl/map/3Dmap/OS10 too small to read at the game's size (D10)
+3d/mdl/map/sos_model/sos_flag the squad's crest on a costume, badge or flag: a logo (D10)
+3d/menu/lvsel_chr00_1.tex the squad's crest on a costume, badge or flag: a logo (D10)
+3d/menu/lvsel_chr01_1.tex the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/misc/endroll/bg28_s.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/misc/title/bg0_m.screen an emblem on clothes, signs or props, not text to read (D10)
+2d/mv/preview/m02/bg0_s.screen Latin letters or numbers in the original too
+2d/mv/rnk/LV_00/bg7_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
+2d/mv/rnk/LV_00/bg9-1_s.screen marks that need no translation, or a scrap nobody can read

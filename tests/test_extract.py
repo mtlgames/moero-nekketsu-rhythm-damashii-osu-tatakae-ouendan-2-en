@@ -90,6 +90,12 @@ def test_pictures_match_the_survey_renderer(pics):
     assert done == {"screen", "cells"}
 
 
+def test_movie_screens_have_a_palette_of_their_movie(pics):
+    palettes = gfx.movie_palettes()
+    assert len(palettes) > 1000
+    assert [p.id for p in pics if gfx.with_movie_palette(p, palettes) != p] == []
+
+
 def test_an_edit_lands_in_the_file(pics):
     for kind in ("screen", "cells", "sheet", "tex", "model"):
         for p in (p for p in pics if p.kind == kind):

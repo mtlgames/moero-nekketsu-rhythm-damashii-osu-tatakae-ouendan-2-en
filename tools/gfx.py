@@ -25,10 +25,12 @@ PNG pixels are the game's own colour numbers, so nothing is lost:
 import argparse
 import collections
 import concurrent.futures
+import functools
 import io
 import os
 import struct
 import sys
+import time
 from pathlib import Path
 from typing import NamedTuple
 
@@ -36,6 +38,7 @@ import numpy as np
 from PIL import Image
 
 import nitro
+import omv
 
 REPO = Path(__file__).resolve().parent.parent
 SRC = REPO / "work/unpacked/data"
@@ -476,9 +479,21 @@ def round_trip(pic):
     return None
 
 
+def _patient(work, pic, tries=24):
+    """work(pic); while other programs hold the machine's memory, wait and try again, two minutes at most."""
+    for left in reversed(range(tries)):
+        try:
+            return work(pic)
+        except MemoryError:
+            if not left:
+                raise
+            time.sleep(5)
+
+
 def for_all(work, pics):
-    with concurrent.futures.ProcessPoolExecutor(max((os.cpu_count() or 2) // 2, 1)) as pool:
-        return list(pool.map(work, pics, chunksize=16))
+    # each process holds 650 MB: 10 of them, with other jobs running, used up the machine's memory
+    with concurrent.futures.ProcessPoolExecutor(min(max((os.cpu_count() or 2) // 2, 1), 3)) as pool:
+        return list(pool.map(functools.partial(_patient, work), pics, chunksize=16))
 
 
 def check():
@@ -545,6 +560,36 @@ def copies(row, index, by_sha, group):
     return out
 
 
+# menu screens whose palette file has another name: the stamp on the record screen has the red of the stage's results (the
+# same in every OSxx), the photos behind the album and the records have the colours of those behind the options
+MENU_PALETTES = {"hscr_stamp": "hk/OS01"} | {
+    f"{name}_t{n}": "menu/option_bg0_t" for name in ("glry_bg", "glry_bg2", "hiscr_bg", "hiscr_bg2") for n in range(4)}
+
+
+def movie_palettes():
+    """{(map, tiles) in lower case: palettes the movies show that picture with, longest first}, and MENU_PALETTES"""
+    real = {p.relative_to(SRC).as_posix().lower(): p.relative_to(SRC).as_posix() for p in (SRC / "2d").rglob("*.NCLR_")}
+    frames = collections.defaultdict(collections.Counter)
+    for s in omv.shots().values():
+        for y in s.layers:
+            tracks = (y.maps, y.tiles, y.numbers[0], s.palettes[y.screen])
+            times = sorted({k[0] for tr in tracks for k in tr if k[0] < s.length} | {0})
+            for a, b in zip(times, times[1:] + [s.length]):
+                m, t, on, pal = (omv.at(k, a)[1] if k else "" for k in tracks)
+                if m and t and pal and on & 1:
+                    frames[f"2d/{m}.nscr_".lower(), f"2d/{t}.ncgr_".lower()][f"2d/{pal}.nclr_".lower()] += b - a
+    known = {key: [real[n] for n, _ in c.most_common() if n in real] for key, c in frames.items()}
+    return known | {(f"2d/menu/{m}.nscr_", f"2d/menu/{m}.ncgr_"): [f"2d/{pal}.NCLR_"] for m, pal in MENU_PALETTES.items()}
+
+
+def with_movie_palette(pic, palettes):
+    """The Picture with the palette of its movie, if the one found by its name is never up together with it."""
+    known = palettes.get((pic.map.lower(), pic.tiles.lower()))
+    if pic.kind != "screen" or pic.palette == "-" or not known or pic.palette in known:
+        return pic
+    return pic._replace(palette=known[0], more=" ".join(known[1:]) or "-")
+
+
 def unshown(pics):
     """{tile file: numbers of the tiles with ink that none of these pictures shows}"""
     seen = collections.defaultdict(set)
@@ -574,6 +619,8 @@ def write_lists():
     for r in table(ROWS):
         if not r[0].startswith("nested/"):
             pics += copies(r[0], index, by_sha, group)
+    palettes = movie_palettes()
+    pics = [with_movie_palette(p, palettes) for p in pics]
     with open(PICTURES, "w", encoding="utf-8", newline="\n") as f:
         f.write("\t".join(Picture._fields) + "\n")
         f.writelines("\t".join(p) + "\n" for p in pics)

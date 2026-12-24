@@ -142,7 +142,7 @@ def stored_arm9(orig):
 
 
 def _pool():
-    return concurrent.futures.ProcessPoolExecutor(max(1, (os.cpu_count() or 2) // 2))
+    return concurrent.futures.ProcessPoolExecutor(min(max(1, (os.cpu_count() or 2) // 2), 3))  # memory: see gfx.for_all
 
 
 def rebuild(orig, files=None, arm9=None, overlays=None, align=512):
