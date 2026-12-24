@@ -6,6 +6,8 @@
 --   TEAM=0..1 (ours, the rivals) overrides the stage's team, COMBO=29: cheerleaders at once, FAIL=1 on easy: the captain
 --   SEND=1..3 (demo_send): connected consoles
 --   DIALOG=0.. every dialog shows this state (its question, its buttons, its answer..)
+--   KEEP=1: the scene leaves the save as it was loaded (emu.py --sav)   LIFE=12: life bar pinned to 12 %
+--   NAMECHAR=0x57: the made-up players of wireless play are called WWWWWWWWWW
 --   STAGE=0..18 (the game's stage order) overrides the stage, e.g. of result_a
 --   REVIEW=4000 (over_review): the time of the failure (game state +0xB0); the review starts 600 before it
 --   DIFF=0..3 (easy, normal, hard, extra) overrides a scene's difficulty, SCORE=1500000 its total score (rank title)
@@ -216,7 +218,7 @@ local function set_state(s)
     wb(r + 0x1E, 1)     -- every part of the song went well: its picture is in the album
     wb(r + 0x1F, rank)
   end
-  if s.clears then
+  if s.clears and not KEEP then
     local area = AREA_OF[s.clears + 1] or 7
     for i = 0, 15 do
       if i < s.clears then record(i, diff, CLEARED, i % 5, 100000 + 11111 * i)
@@ -225,7 +227,7 @@ local function set_state(s)
     wb(save + 0xBF0 + diff, area) -- the area's opening scene was seen
   end
   if SCORE or s.score then record(0, 0, CLEARED, 0, SCORE or s.score) end
-  if s.all then
+  if s.all and not KEEP then
     for i = 0, STAGES - 1 do for d = 0, DIFFS - 1 do record(i, d, CLEARED, (i + d) % 5, 1234567 + 11111 * i) end end
     for d = 0, DIFFS - 1 do wb(save + 0xBF0 + d, 7) end
     wb(save + 0xF, 1)   -- "against replay data" can be chosen
@@ -262,10 +264,10 @@ local function fake_link()
     local p = g + 0x202 + i * 0x1A
     wb(p, 1)
     wb(p + 4, i)
-    for k = 0, 9 do ww(p + 6 + 2 * k, 0x41 + i) end
+    for k = 0, 9 do ww(p + 6 + 2 * k, NAMECHAR or 0x41 + i) end
     if i > 0 and list ~= 0 and rd(w + 0x5C) == 4 then
       wd(list + i * 0x24, 1)
-      for k = 0, 9 do ww(list + i * 0x24 + 4 + 2 * k, 0x41 + i) end
+      for k = 0, 9 do ww(list + i * 0x24 + 4 + 2 * k, NAMECHAR or 0x41 + i) end
     end
   end
 end
@@ -471,7 +473,7 @@ L.on_frame(function(n)
   if scene and scene.link and (phase == "walk" and step > 3 or phase == "load" or phase == "there") then fake_link() end
   if scene and phase == "there" then
     if id == PLAY and (scene.life or GOD or FAIL) then
-      set_life(FAIL and 0 or scene.life or 100)
+      set_life(FAIL and 0 or LIFE or scene.life or 100)
     end
     if scene.pick and arrived and n == arrived + 60 then -- +0x54 = the 3D map: +0x30 its 19 people, +0x7C the chosen one
       local map = rd(cur + 0x54)

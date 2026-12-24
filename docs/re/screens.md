@@ -93,6 +93,11 @@ Verified: whole songs from intro to results. Options of `warp.lua` in capitals (
   `M0x_<team><d|l|w>` versus results (draw, lose, win); `chf_*0<team>` captains.
 - A dialog (`data/menu/*.gui`) shows the controls named `<state>--`: state at 0x0207F518 (r2), DIALOG sets it. SWAP loads one
   file in place of another: that shows the dialogs and backdrops of wireless play. SEND = connected consoles in `demo_send`.
+- A layout is a list of `GUI_CTRL` records. x and y of the middle: int32 << 12 at +16 and +20 of a record (y counts through both
+  screens, 0 to 383). The last 33 bytes start with the part of the texture shown: x, y, width, height, each int32 << 20. Messages
+  (`dlg_msg*`, `abort_msg`, `msg_*`, `dlg_delete`) are strips of 14 rows of one texture 256 wide, so a texture column is a screen
+  column; ink past a strip's edge shows up in the next message. The blinking dots (`dlg_dots*`) are a record of their own at a
+  fixed place: `tools/dots.py` moves it behind the English words.
 - Cheats on code that runs once need `emu.py --debugger`; the fast emulation skips such hooks without a word.
 
 ## Movie player

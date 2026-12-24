@@ -1,0 +1,15 @@
+# Buttons and boxes whose words must stand in the middle: run of tools/tour.py, x,y,w,h inside the border on the 256x384 double
+# screen, colour of the letters, what. Measured by `tools/tour.py boxes`.
+menus/pause	82,232,92,22	255,255,255	Resume
+menus/pause	82,278,92,22	255,255,255	Retry
+menus/pause	82,322,92,24	255,255,255	Quit
+more/replay_pause	82,232,92,22	255,255,255	Resume
+more/replay_pause	82,278,92,22	255,255,255	Restart
+more/replay_pause	82,322,92,24	255,255,255	Quit
+wireless/link_role_vs	55,218,77,36	255,255,255	Create Game
+wireless/link_role_vs	121,292,77,36	255,255,255	Join Game
+menus/config	66,234,46,20	255,255,255	Left
+menus/config	144,234,46,20	255,255,255	Right
+menus/demo	35,240,71,46	255,255,255	Stage Demo
+menus/demo	146,300,70,32	255,255,255	Cheer Practice
+wireless/link_lost	24,250,210,25	41,32,32	The connection was lost.

@@ -46,6 +46,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     After the second outside review: every shot was gone through for its reading order, 17 pictures changed (`docs/polish.md`), and
     `tools/order.py` tests it (`list SHOT` prints what stands together, in reading order; sentences cut without dots or a comma
     are only in that list). The picture reviewers, who see stills, now get the frame at which each text comes up. `order.py` and `tools/offscreen.py` now know where the sprites of the bottom screen stand.
+  - Phase 8: `tools/tour.py` takes the build and the original through the same 393 runs (menus, wireless, stage flow, edited saves,
+    whole songs) and puts them, with every movie shot, side by side on contact sheets for the review agent
+    (`docs/visual-qa-brief.md`). `tools/shotcheck.py` compares each lettered picture with the screen: a text nobody can read whole
+    fails, unless `script/hidden_ok.tsv` gives the reason. `tools/palaudit.py` compares the palettes with what the game loads.
+    `tools/fresh.py` knows which runs and shots a new build changed, so only those are taken again. Fixed on the way: badges in
+    wrong colours, texts hidden behind other art, off-centre buttons, name plates under the Back button, message strips that
+    leaked into each other, the blinking dots on top of the words (`tools/dots.py`, D21).
 - **Not covered by the debug tool:** screen 0x3 never comes up; wireless screens run with made-up players, and some of their
   dialogs and models were only seen by loading them in place of another file (SWAP); thumbnails of the parts on the result
   screen show only after a song that was really played (the `song_*` runs of `boxtour.py`).

@@ -129,8 +129,8 @@ id	op	where	style	text
 2d/mv/s05/OP_05_06/obj_s.cells	fill	15,245,13,24	#ffffff	-
 2d/mv/s05/OP_05_06/obj_s.cells	text	6,246,30,22	narrow:11-16:::o	MMPH!
 2d/mv/s05/OP_05_06/obj_s.cells	cell	1,0,20,112,64,48,232	-	-
-2d/mv/s05/OP_05_06/obj_s.cells	poly	159,264,147,270,153,278,137,280,135,289,120,286,111,294,99,288,84,292,79,284,63,284,65,275,51,271,60,264,51,257,65,253,63,244,79,244,84,236,99,240,111,234,120,242,135,239,137,248,153,250,147,258	#000000	-
-2d/mv/s05/OP_05_06/obj_s.cells	poly	156,264,145,269,150,277,136,279,134,286,119,285,110,291,99,286,86,289,80,282,65,282,66,274,54,270,61,264,54,258,66,254,65,246,80,246,86,239,99,242,110,237,119,243,134,242,136,249,150,251,145,259	#ffffff	-
+2d/mv/s05/OP_05_06/obj_s.cells	poly	159,264,147,270,153,278,137,280,135,289,120,286,111,294,99,288,84,292,79,284,63,284,65,275,50,264,65,253,63,244,79,244,84,236,99,240,111,234,120,242,135,239,137,248,153,250,147,258	#000000	-
+2d/mv/s05/OP_05_06/obj_s.cells	poly	156,264,145,269,150,277,136,279,134,286,119,285,110,291,99,286,86,289,80,282,65,282,66,274,53,264,66,254,65,246,80,246,86,239,99,242,110,237,119,243,134,242,136,249,150,251,145,259	#ffffff	-
 2d/mv/s05/OP_05_06/obj_s.cells	text	64,252,80,24	narrow:11-14	UNFORGIVABLE!!
 2d/mv/s05/OP_05_06/obj_s.cells	cell	2,0,0,72,112,160,232	-	-
 2d/mv/s05/OP_05_06/obj_s.cells	copy	160,232,64,64,152,116	-	-
@@ -522,11 +522,11 @@ id	op	where	style	text
 2d/mv/s05/OP_03_04/bg0_mb.screen	text	11,92,36,18	sfx:11-14:#000000:#ffffff::2:-10	KOFF?
 2d/mv/s05/OP_03_04/bg1_m.screen	heal	0,0,27,42	#000000/#ffffff+1@patch	-
 2d/mv/s05/OP_03_04/bg1_m.screen	text	2,4,32,40	sfx:11-14:#000000:#ffffff	MOO\nHOO\nHOO
-2d/mv/s05/OP_05_06/bg1_m.screen	heal	8,2,18,30	#000000~50/#ffffff~140+1@patch	-
+2d/mv/s05/OP_05_06/bg1_m.screen	heal	0,2,26,30	#000000~50/#ffffff~140+1@patch	-
 2d/mv/s05/OP_05_06/bg1_m.screen	heal	104,2,22,34	#000000~50/#ffffff~140+1@patch	-
 2d/mv/s05/OP_05_06/bg1_m.screen	heal	128,70,26,34	#000000~50/#ffffff~140+1@patch	-
-2d/mv/s05/OP_05_06/bg1_m.screen	text	0,6,48,20	sfx:11-15:#000000:#ffffff::2:-20	GYAAAH!
-2d/mv/s05/OP_05_06/bg1_m.screen	text	88,6,52,20	sfx:11-15:#000000:#ffffff::2:-20	GYAAAH!
+2d/mv/s05/OP_05_06/bg1_m.screen	text	-6,14,50,20	sfx:11-14:#000000:#ffffff::2:50	GYAAAH!
+2d/mv/s05/OP_05_06/bg1_m.screen	text	83,14,50,20	sfx:11-14:#000000:#ffffff::2:-72	GYAAAH!
 2d/mv/s05/OP_05_06/bg1_m.screen	text	122,74,40,40	sfx:11-14:#000000:#ffffff::2:-20	MOO\nHOO\nHOO
 2d/mv/s05/OP_05_06/bg1_m2.screen	heal	6,2,238,41	#ffffff~90/#ffff60~110/#ffb000~70/#ff6000~55/#000000~50+1@patch	-
 2d/mv/s05/OP_05_06/bg1_m2.screen	heal	8,42,76,24	#ffffff~90/#ffff60~110/#ffb000~70/#ff6000~55/#000000~50+1@patch	-
@@ -587,7 +587,7 @@ id	op	where	style	text
 2d/mv/s05/KNC_01/bg2b_s.screen	text	0,8,34,18	sfx:13-15:#000000:#ffffff::2:-20	NOD
 2d/mv/s05/KNC_01/bg2b_s.screen	text	94,16,34,18	sfx:13-15:#000000:#ffffff::2:-20	NOD
 2d/mv/s05/KNC_02_BD/bg1_s.screen	fill	17,38,15,33	-	-
-2d/mv/s05/KNC_02_BD/bg1_s.screen	text	13,45,46,18	bubble:13:#181010:#ffffff::2	BLEGH!
+2d/mv/s05/KNC_02_BD/bg1_s.screen	text	6,45,46,20	bubble:12-13:#181010:#ffffff::2:-75	BLEGH!
 2d/mv/s05/KNC_03_BD/bg1_s.screen	fill	2,66,24,36	-	-
 2d/mv/s05/KNC_03_BD/bg1_s.screen	fill	222,72,22,35	-	-
 2d/mv/s05/KNC_03_BD/bg1_s.screen	text	0,76,40,20	sfx:13-16:#000000:#ffffff::2:-15	FLOP

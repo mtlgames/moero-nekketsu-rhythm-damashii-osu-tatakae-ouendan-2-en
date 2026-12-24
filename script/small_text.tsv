@@ -3,7 +3,6 @@ id	text	reason
 2d/menu/hscr_rank.cells	Rank	label beside the rank's number, on a plate 23-27 pixels wide
 3d/menu/replay_mgr2.tex	Elegant	name plate of a squad, 31 pixels wide
 3d/menu/replay_mgr2.tex	Carefree	name plate of a squad, 31 pixels wide
-3d/menu/replay_mgr2.tex	Receive	button label, 27 pixels beside the button's picture
 3d/menu/top_rank.tex	Rank	label beside the rank's number, on a plate 23 pixels wide
 2d/mv/preview/OS01_e.screen	NO	one of the letters in his hand, a strip 14-18 pixels wide
 2d/mv/preview/OS01_e.screen	REJECTED	one of the letters in his hand, a strip 14-18 pixels wide
@@ -19,10 +18,9 @@ id	text	reason
 2d/mv/s01/OP_01_02/bg4_s.screen	REJECTED	a letter in the drawing, 28 pixels wide, tilted
 2d/mv/s01/OP_03_04/bg1_m.screen	REJECTED	a letter in the drawing, 30 pixels wide, tilted
 2d/mv/s01/OV_03/bg1_s.screen	REJECTED	a letter in the drawing, tilted
-2d/mv/s06/PLA_GK/bg2_s.screen	ULTRA\nGROW	label of a bottle
-2d/mv/s06/PLA_GK/bg1_s.screen	ULTRA\nGROW	label of a bottle
-2d/mv/s06/PLA_GK/bg3_s.screen	ULTRA\nGROW	label of a bottle
-2d/mv/s06/PLA_KT/bg0_s.screen	HAIR\nTONIC	label of a bottle
+2d/mv/s06/PLA_KT/bg2_s.screen	HAIR TONIC	label of a bottle
+2d/mv/s06/PLA_NL/bg3_s.screen	HAIR TONIC	label of a bottle
+2d/mv/s06/PLA_GK/bg4_s.screen	HAIR TONIC	label of a bottle
 2d/mv/s06/PLC_GK/bg0_m.screen	Reception	sign at the reception window
 2d/mv/s07/KNA_03_BD/bg1_s.screen	WATER\nDEPT.	lettering on a cap
 2d/mv/s07/PLB_GK/bg1_s.screen	Bed-Wetting Dam:	board on the dam, two lines on 20 pixels

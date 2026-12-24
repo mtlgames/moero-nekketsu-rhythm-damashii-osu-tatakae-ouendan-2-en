@@ -359,27 +359,24 @@ id	op	where	style	text
 2d/mv/s06/KNC_06/bg3_s.screen	text	1,28,44,30	narrow:11	Understood.
 2d/mv/s06/KNC_06/bg3_s.screen	fill	230,2,17,93	#ffffff	-
 2d/mv/s06/KNC_06/bg3_s.screen	text	217,10,38,70	narrow:11-13	Let's\nget it\ncured!!
-2d/mv/s06/PLA_GK/bg2_s.screen	fill	7,63,40,21	#ffffff/#401008:-18	-
-2d/mv/s06/PLA_GK/bg2_s.screen	text	7,63,40,21	narrow:9-10:#000000::::-18	ULTRA\nGROW
-2d/mv/s06/PLA_GK/bg2_s.screen	fill	208,63,40,21	#ffffff/#401008:18	-
-2d/mv/s06/PLA_GK/bg2_s.screen	text	208,63,40,21	narrow:9-10:#000000::::18	ULTRA\nGROW
-2d/mv/s06/PLA_GK/bg1_s.screen	fill	11,76,40,21	#ffffff/#401008:-12	-
-2d/mv/s06/PLA_GK/bg1_s.screen	text	11,76,40,21	narrow:9-10:#000000::::-12	ULTRA\nGROW
-2d/mv/s06/PLA_GK/bg3_s.screen	fill	153,78,40,21	#ffffff/#401008:12	-
-2d/mv/s06/PLA_GK/bg3_s.screen	text	153,78,40,21	narrow:9-10:#000000::::12	ULTRA\nGROW
+2d/mv/s06/PLA_GK/bg2_s.screen	heal	7,60,37,25	#ffffff~90+1@patch	-
+2d/mv/s06/PLA_GK/bg2_s.screen	text	2,66,48,15	narrow:10-12:#ffffff:#401008::2:-20	ULTRA GROW
+2d/mv/s06/PLA_GK/bg2_s.screen	heal	209,65,36,20	#ffffff~90+1@patch	-
+2d/mv/s06/PLA_GK/bg2_s.screen	text	203,70,48,15	narrow:10-12:#ffffff:#401008::2:18	ULTRA GROW
+2d/mv/s06/PLA_GK/bg1_s.screen	heal	12,80,40,15	#ffffff~90+1@patch	-
+2d/mv/s06/PLA_GK/bg1_s.screen	text	7,79,48,15	narrow:10-12:#ffffff:#401008::2:-12	ULTRA GROW
+2d/mv/s06/PLA_GK/bg3_s.screen	heal	155,80,38,15	#ffffff~90+1@patch	-
+2d/mv/s06/PLA_GK/bg3_s.screen	text	150,80,48,15	narrow:10-12:#ffffff:#401008::2:12	ULTRA GROW
 2d/mv/s06/PLA_GK/bg4_s.screen	poly	248,19,255,19,255,47,248,47	#105838	-
-2d/mv/s06/PLA_GK/bg4_s.screen	fill	208,18,34,26	#ffffff/#206040	-
-2d/mv/s06/PLA_GK/bg4_s.screen	text	209,18,32,24	bubble:11:#104828	HAIR\nTONIC
+2d/mv/s06/PLA_GK/bg4_s.screen	text	232,28,36,10	narrow:9-10:#ffffff::::-90	HAIR TONIC
 2d/mv/s06/PLA_KT/bg2_s.screen	poly	248,19,255,19,255,47,248,47	#105838	-
-2d/mv/s06/PLA_KT/bg2_s.screen	fill	208,18,34,26	#ffffff/#206040	-
-2d/mv/s06/PLA_KT/bg2_s.screen	text	209,18,32,24	bubble:11:#104828	HAIR\nTONIC
+2d/mv/s06/PLA_KT/bg2_s.screen	text	232,28,36,10	narrow:9-10:#ffffff::::-90	HAIR TONIC
 2d/mv/s06/PLA_NL/bg3_s.screen	poly	248,19,255,19,255,47,248,47	#105838	-
-2d/mv/s06/PLA_NL/bg3_s.screen	fill	208,18,34,26	#ffffff/#206040	-
-2d/mv/s06/PLA_NL/bg3_s.screen	text	209,18,32,24	bubble:11:#104828	HAIR\nTONIC
-2d/mv/s06/PLA_KT/bg0_s.screen	fill	13,28,38,21	#ffffff/#401008:16	-
-2d/mv/s06/PLA_KT/bg0_s.screen	text	13,28,38,21	narrow:9-10:#000000::::16	HAIR\nTONIC
-2d/mv/s06/PLA_KT/bg0_s.screen	fill	194,32,38,21	#ffffff/#401008:-10	-
-2d/mv/s06/PLA_KT/bg0_s.screen	text	194,32,38,21	narrow:9-10:#000000::::-10	HAIR\nTONIC
+2d/mv/s06/PLA_NL/bg3_s.screen	text	232,28,36,10	narrow:9-10:#ffffff::::-90	HAIR TONIC
+2d/mv/s06/PLA_KT/bg0_s.screen	heal	14,29,34,21	#ffffff~90+1@patch	-
+2d/mv/s06/PLA_KT/bg0_s.screen	text	8,33,46,15	narrow:10-13:#ffffff:#102860::2:16	HAIR TONIC
+2d/mv/s06/PLA_KT/bg0_s.screen	heal	194,32,32,21	#ffffff~90+1@patch	-
+2d/mv/s06/PLA_KT/bg0_s.screen	text	190,37,46,15	narrow:10-13:#ffffff:#102860::2:-10	HAIR TONIC
 2d/mv/s06/PLA_KT/bg1_s.screen	heal	11,63,36,27	#ffffff~90+1@patch	-
 2d/mv/s06/PLA_KT/bg1_s.screen	text	9,63,38,26	bubble:11-12:#ffffff:#102860::2:-18	HAIR\nTONIC
 2d/mv/s06/PLA_KT/bg1_s.screen	heal	210,66,36,24	#ffffff~90+1@patch	-

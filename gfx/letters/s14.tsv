@@ -19,7 +19,7 @@ id	op	where	style	text
 2d/mv/s14/OP_01_02/obj_m.cells	fill	136,2,19,68	#ffffff	-
 2d/mv/s14/OP_01_02/obj_m.cells	text	131,11,30,50	narrow:11-14	I can't\nwrite!
 2d/mv/s14/OP_01_02/bg0_m.screen	heal	0,140,118,38	#ff6000~100/#c02000~70/#ffb000~80/#000000+1@patch	-
-2d/mv/s14/OP_01_02/bg0_m.screen	text	0,138,118,40	sfx:30-44:#ffd000>#ff3000:#000000::3:10	SMASH
+2d/mv/s14/OP_01_02/bg0_m.screen	text	0,138,100,40	sfx:26-44:#ffd000>#ff3000:#000000::3:10	SMASH
 2d/mv/s14/OP_03_04/obj_s.cells	fill	15,0,27,44	#ffffff	-
 2d/mv/s14/OP_03_04/obj_s.cells	text	12,6,31,36	narrow:11-14	I\nmean...
 2d/mv/s14/OP_03_04/obj_s.cells	fill	70,2,40,46	#ffffff	-

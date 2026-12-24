@@ -66,8 +66,8 @@ id	op	where	style	text
 2d/mv/m02/KNA_05_A/bg2_s.screen	text	13,3,36,20	bubble:11-13:#000000:#ffffff::2:6	Grrr...
 2d/mv/m02/KNA_05_B/bg1_s.screen	fill	69,6,20,22	-	-
 2d/mv/m02/KNA_05_B/bg1_s.screen	fill	74,28,19,18	-	-
-2d/mv/m02/KNA_05_B/bg1_s.screen	fill	81,46,12,22	-	-
-2d/mv/m02/KNA_05_B/bg1_s.screen	text	67,9,44,22	bubble:12-15:#000000:#ffffff::2:-10	Urgh...
+2d/mv/m02/KNA_05_B/bg1_s.screen	fill	80,46,13,22	-	-
+2d/mv/m02/KNA_05_B/bg1_s.screen	text	54,7,46,22	bubble:12-15:#000000:#ffffff::2:-10	Urgh...
 2d/mv/m02/KNA_05_B/bg2_s.screen	fill	76,8,18,31	-	-
 2d/mv/m02/KNA_05_B/bg2_s.screen	text	56,12,36,20	bubble:12-15:#000000:#ffffff::2:10	Hah!
 2d/mv/m02/KNB_04_E/bg2_s.screen	fill	0,0,128,48	-	-

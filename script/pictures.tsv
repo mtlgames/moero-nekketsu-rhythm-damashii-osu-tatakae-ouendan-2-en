@@ -7,7 +7,7 @@ id	copy	kind	map	tiles	palette	more
 2d/hk/M02_1l.screen	1	screen	2d/hk/M02_1l.NSCR_	2d/hk/M02_1l.NCGR_	2d/hk/M02_1l.NCLR_	-
 2d/hk/M02_1w.screen	1	screen	2d/hk/M02_1w.NSCR_	2d/hk/M02_1w.NCGR_	2d/hk/M02_1w.NCLR_	-
 2d/hk/hscr_stamp.screen	1	screen	2d/hk/hscr_stamp.NSCR_	2d/hk/hscr_stamp.NCGR_	2d/hk/OS01.NCLR_	-
-2d/hk/num.cells	1	cells	2d/hk/num.NCER_	2d/hk/num.NCGR_	2d/hk/OS01.NCLR_	-
+2d/hk/num.cells	1	cells	2d/hk/num.NCER_	2d/hk/num.NCGR_	2d/hk/result.NCLR_	-
 2d/hk/rank.cells	1	cells	2d/hk/rank.NCER_	2d/hk/rank.NCGR_	2d/hk/result.NCLR_	-
 2d/if/score_num.cells	1	cells	2d/if/score_num.NCER_	2d/if/score_num.NCGR_	2d/if/score_num.NCLR_	-
 2d/if/skipbtn.cells	1	cells	2d/if/skipbtn.NCER_	2d/if/skipbtn.NCGR_	2d/if/skipbtn.NCLR_	-
@@ -90,7 +90,7 @@ id	copy	kind	map	tiles	palette	more
 2d/menu/mvs_chr15.screen	1	screen	2d/menu/mvs_chr15.NSCR_	2d/menu/mvs_chr15.NCGR_	2d/menu/mvs_chr15.NCLR_	-
 2d/menu/mvs_chr16.screen	1	screen	2d/menu/mvs_chr16.NSCR_	2d/menu/mvs_chr16.NCGR_	2d/menu/mvs_chr16.NCLR_	-
 2d/menu/new_found.screen	1	screen	2d/menu/new_found.NSCR_	2d/menu/new_found.NCGR_	2d/menu/new_found.NCLR_	-
-2d/menu/ok_back.cells	1	cells	2d/menu/ok_back.NCER_	2d/menu/ok_back.NCGR_	2d/menu/option_bg_b.NCLR_	-
+2d/menu/ok_back.cells	1	cells	2d/menu/ok_back.NCER_	2d/menu/ok_back.NCGR_	2d/menu/lvsel_btn.NCLR_	-
 2d/menu/option_bg_b.screen	1	screen	2d/menu/option_bg_b.NSCR_	2d/menu/option_bg_b.NCGR_	2d/menu/option_bg_b.NCLR_	-
 2d/menu/option_bg_t0.screen	1	screen	2d/menu/option_bg_t0.NSCR_	2d/menu/option_bg_t0.NCGR_	2d/menu/option_bg_t0.NCLR_	-
 2d/menu/option_bg_t1.screen	1	screen	2d/menu/option_bg_t1.NSCR_	2d/menu/option_bg_t1.NCGR_	2d/menu/option_bg_t1.NCLR_	-
@@ -142,7 +142,7 @@ id	copy	kind	map	tiles	palette	more
 2d/menu/stgsel_chr02_2.screen	1	screen	2d/menu/stgsel_chr02_2.NSCR_	2d/menu/stgsel_chr02_2.NCGR_	2d/menu/stgsel_chr02_1.NCLR_	-
 2d/menu/stgsel_chr03_1.screen	1	screen	2d/menu/stgsel_chr03_1.NSCR_	2d/menu/stgsel_chr03_1.NCGR_	2d/menu/stgsel_chr03_1.NCLR_	-
 2d/menu/stgsel_chr03_2.screen	1	screen	2d/menu/stgsel_chr03_2.NSCR_	2d/menu/stgsel_chr03_2.NCGR_	2d/menu/stgsel_chr03_1.NCLR_	-
-2d/menu/stgsel_clrnum.cells	1	cells	2d/menu/stgsel_clrnum.NCER_	2d/menu/stgsel_clrnum.NCGR_	2d/menu/stgsel_chr00_1.NCLR_	-
+2d/menu/stgsel_clrnum.cells	1	cells	2d/menu/stgsel_clrnum.NCER_	2d/menu/stgsel_clrnum.NCGR_	2d/menu/stgsel_stginfo.NCLR_	-
 2d/menu/stgsel_stginfo.cells	1	cells	2d/menu/stgsel_stginfo.NCER_	2d/menu/stgsel_stginfo.NCGR_	2d/menu/stgsel_stginfo.NCLR_	-
 2d/menu/stgsel_txt_t.screen	1	screen	2d/menu/stgsel_txt_t.NSCR_	2d/menu/stgsel_txt_t.NCGR_	2d/menu/stgsel_bg_t.NCLR_	-
 2d/menu/top_bg_b.screen	1	screen	2d/menu/top_bg_b.NSCR_	2d/menu/top_bg_b.NCGR_	2d/menu/top_bg_b.NCLR_	-

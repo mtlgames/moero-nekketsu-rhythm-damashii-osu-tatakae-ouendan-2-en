@@ -27,6 +27,7 @@ from typing import NamedTuple
 
 import numpy as np
 
+import dots
 import gfx
 import kept
 import nitro
@@ -369,7 +370,8 @@ def hand_drawn():
 
 
 def changed_files():
-    """{path in the ROM: bytes} of all English pictures, and of the movie shots with moved sprites (gfx/places.tsv).
+    """{path in the ROM: bytes} of all English pictures, of the movie shots with moved sprites (gfx/places.tsv)
+    and of the menu layouts with moved dots (script/dots.tsv).
     Exits with the list of the pictures that don't fit."""
     import letter  # it uses this module
     drawn, bad = hand_drawn()
@@ -383,7 +385,7 @@ def changed_files():
     bad += [f"{s}: {n} bytes bigger, {STAGE_ROOM} are free during play" for s, n in stages.items() if n > STAGE_ROOM]
     if bad:
         sys.exit("pictures that don't fit:\n" + "\n".join(bad))
-    return {"data/" + n: d for n, d in (files | omv.moved()).items()}
+    return {"data/" + n: d for n, d in (files | omv.moved() | dots.moved(drawn | lettered)).items()}
 
 
 def insert(edits):

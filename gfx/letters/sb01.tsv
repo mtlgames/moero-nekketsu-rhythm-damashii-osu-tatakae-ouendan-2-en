@@ -118,11 +118,19 @@ id	op	where	style	text
 2d/mv/sb01/KNA_02/bg3_s.screen	text	6,21,46,27	narrow:11-12:#ff1020::::-10	Memories\nfor
 2d/mv/sb01/KNA_02/bg4_s.screen	clear	26,13,14,70	-	-
 2d/mv/sb01/KNA_02/bg4_s.screen	text	6,14,54,64	bubble:13-14:::o	What's this?
-2d/mv/sb01/KNA_03_BD/bg0_s.screen	fill	140,8,79,16	#ffffff:12	-
-2d/mv/sb01/KNA_03_BD/bg0_s.screen	fill	176,2,38,9	#ffffff	-
-2d/mv/sb01/KNA_03_BD/bg0_s.screen	fill	70,70,58,19	#ffffff:14	-
-2d/mv/sb01/KNA_03_BD/bg0_s.screen	fill	134,134,32,10	#ffffff	-
-2d/mv/sb01/KNA_03_BD/bg0_s.screen	text	146,4,72,18	bubble:11-13:#000000:#ffffff::1:12	Sakura-chan
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	142,11,17,19	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	159,0,11,20	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	170,0,11,20	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	181,0,8,17	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	189,0,9,13	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	198,0,22,9	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	194,9,5,4	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	73,77,11,16	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	84,78,15,14	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	99,76,8,13	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	107,67,21,13	#000000~480+1@smooth	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	heal	134,134,32,10	#000000~160+1@patch	-
+2d/mv/sb01/KNA_03_BD/bg0_s.screen	text	142,6,56,22	bubble:11-13:#000000:#ffffff::1:20	Sakura-chan
 2d/mv/sb01/KNA_03_BD/bg0_s.screen	text	68,70,62,18	bubble:12-13:#000000:#ffffff::1:14	So cute
 2d/mv/sb01/KNA_03_BD/bg0_s.screen	text	108,130,80,14	bubble:11:#000000:#ffffff::2	LOVE LOVE
 2d/mv/sb01/KNA_03_BD/bg2_s.screen	clear	29,11,21,41	-	-

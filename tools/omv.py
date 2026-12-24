@@ -141,7 +141,8 @@ def moved():
 def shots(english=False):
     """{name: Shot} of every movie shot. english: with the sprites where PLACES puts them."""
     if english:
-        return shots() | {f[4:].removesuffix(".omv_"): parse(d, f) for f, d in moved().items()}
+        names = {f: f.removeprefix("mov/").removesuffix(".omv_") for f in moved()}
+        return shots() | {names[f]: parse(d, names[f]) for f, d in moved().items()}
     out = {}
     for p in sorted(MOV.rglob("*.omv_")):
         name = p.relative_to(MOV).as_posix().removesuffix(".omv_")

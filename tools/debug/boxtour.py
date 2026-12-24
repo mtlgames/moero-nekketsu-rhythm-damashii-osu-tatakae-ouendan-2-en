@@ -197,10 +197,15 @@ def boot(rom, out, scene, frames, options):
     return text if r.returncode == 0 and f"WARP {scene} " in text else None
 
 
+def swap_pairs(files):
+    """warp.lua's SWAP for {file: file loaded instead}."""
+    return " ".join(f"{a}={b}" for a, b in files.items() if ".N" not in b or (gfx.SRC / f"{b}_").exists())  # some share a palette
+
+
 def swaps():
     def swap(name):
         scene, files, options = SWAPS[name]
-        pairs = " ".join(f"{a}={b}" for a, b in files.items() if ".N" not in b or (gfx.SRC / f"{b}_").exists())  # some share a palette
+        pairs = swap_pairs(files)
         log = boot(ROM, OUT / "swap" / name, scene, 560, {"SNAP": 40, "SWAP": pairs, **options})
         return (log or "").count("SWAP ") >= pairs.count("=")
     return pooled(swap, list(SWAPS))

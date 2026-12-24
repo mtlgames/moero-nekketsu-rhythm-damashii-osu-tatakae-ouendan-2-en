@@ -566,6 +566,9 @@ def copies(row, index, by_sha, group):
 # same in every OSxx), the photos behind the album and the records have the colours of those behind the options
 MENU_PALETTES = {"hscr_stamp": "hk/OS01"} | {
     f"{name}_t{n}": "menu/option_bg0_t" for name in ("glry_bg", "glry_bg2", "hiscr_bg", "hiscr_bg2") for n in range(4)}
+# sprites, from the files the game opens on that screen (logs of tools/tour.py): the badges of the results, the labels of the map,
+# the buttons under the difficulties
+CELL_PALETTES = {"hk/num": "hk/result", "menu/stgsel_clrnum": "menu/stgsel_stginfo", "menu/ok_back": "menu/lvsel_btn"}
 
 
 def movie_palettes():
@@ -581,13 +584,16 @@ def movie_palettes():
                 if m and t and pal and on & 1:
                     frames[f"2d/{m}.nscr_".lower(), f"2d/{t}.ncgr_".lower()][f"2d/{pal}.nclr_".lower()] += b - a
     known = {key: [real[n] for n, _ in c.most_common() if n in real] for key, c in frames.items()}
-    return known | {(f"2d/menu/{m}.nscr_", f"2d/menu/{m}.ncgr_"): [f"2d/{pal}.NCLR_"] for m, pal in MENU_PALETTES.items()}
+    return (known | {(f"2d/menu/{m}.nscr_", f"2d/menu/{m}.ncgr_"): [f"2d/{pal}.NCLR_"] for m, pal in MENU_PALETTES.items()}
+            | {(f"2d/{c}.ncer_", f"2d/{c}.ncgr_"): [f"2d/{pal}.NCLR_"] for c, pal in CELL_PALETTES.items()})
 
 
 def with_movie_palette(pic, palettes):
     """The Picture with the palette of its movie, if the one found by its name is never up together with it."""
     known = palettes.get((pic.map.lower(), pic.tiles.lower()))
-    if pic.kind != "screen" or pic.palette == "-" or not known or pic.palette in known:
+    if pic.kind == "cells" and not any(pic.map == f"2d/{c}.NCER_" for c in CELL_PALETTES):
+        return pic
+    if pic.kind not in ("screen", "cells") or pic.palette == "-" or not known or pic.palette in known:
         return pic
     return pic._replace(palette=known[0], more=" ".join(known[1:]) or "-")
 

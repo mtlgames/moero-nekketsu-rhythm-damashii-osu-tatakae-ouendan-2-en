@@ -53,8 +53,12 @@ id	op	where	style	text
 2d/mv/sb02/OP_01_02/obj_m.cells	fill	179,6,1,1	#ffffff	-
 2d/mv/sb02/OP_01_02/obj_m.cells	fill	156,11,1,1	#ffffff	-
 2d/mv/sb02/OP_01_02/obj_m.cells	text	154,8,32,45	narrow:12	We're drownin' in the red!!
-2d/mv/sb02/OP_01_02/bg1_m.screen	rows	71,109,18,61	-	-
-2d/mv/sb02/OP_01_02/bg1_m.screen	text	56,116,52,36	bubble:15-17:#000000:#ffffff::2	Calm\ndown!
+2d/mv/sb02/OP_01_02/bg1_m.screen	heal	72,109,16,15	#ffffff~70/#000000~160+1@smooth	-
+2d/mv/sb02/OP_01_02/bg1_m.screen	heal	72,124,16,24	#ffffff~70/#000000~110+1@patch	-
+2d/mv/sb02/OP_01_02/bg1_m.screen	copy	74,147,7,11,67,147	-	-
+2d/mv/sb02/OP_01_02/bg1_m.screen	copy	81,147,6,11,67,147	-	-
+2d/mv/sb02/OP_01_02/bg1_m.screen	heal	75,158,13,11	#ffffff~70/#000000~160+1@smooth	-
+2d/mv/sb02/OP_01_02/bg1_m.screen	text	61,116,36,34	bubble:11-14:#000000:#ffffff::2	Calm\ndown!
 2d/mv/sb02/OP_03_04/obj_s.cells	cell	0,-48,0,48,96,0,200	-	-
 2d/mv/sb02/OP_03_04/obj_s.cells	copy	16,200,32,64,120,0	-	-
 2d/mv/sb02/OP_03_04/obj_s.cells	copy	16,264,32,30,16,64	-	-
@@ -134,7 +138,7 @@ id	op	where	style	text
 2d/mv/sb02/OP_03_04/obj_s.cells	cell	4,0,0,80,80,256,200	-	-
 2d/mv/sb02/OP_03_04/obj_s.cells	copy	256,200,70,65,120,100	-	-
 2d/mv/sb02/OP_03_04/obj_s.cells	fill	256,200,24,11	-	-
-2d/mv/sb02/OP_03_04/obj_s.cells	text	258,203,40,16	bubble:13-14:#000000:#ffffff::2:8	GASP
+2d/mv/sb02/OP_03_04/obj_s.cells	text	256,203,32,16	bubble:12-14:#000000:#ffffff::2:8	GASP
 2d/mv/sb02/OP_03_04/obj_s.cells	cell	5,-10,0,64,24,344,200	-	-
 2d/mv/sb02/OP_03_04/obj_s.cells	text	177,63,400,300	bubble:14:#000000:#ffffff::2:6	WHAAAT!?
 2d/mv/sb02/OP_03_04/bg0_m.screen	rows	12,4,22,45	-	-

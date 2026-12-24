@@ -12,6 +12,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Shots:    `python -X utf8 tools/debug/view.py "s05/IN_*"` shows any movie shot in the game's player (names: `tools/movies.py --list`)
 - Pictures: `python -X utf8 tools/gfx.py extract [ID..]` -> indexed PNGs in `work/gfx/jp/` (ids: `script/graphics.tsv`)
 - Debug check: `python -X utf8 tools/debug/check.py`  (4 minutes: all scenes, edited saves, all shots)
+- QA tour:  `python -X utf8 tools/tour.py run` (JP and EN, only runs whose pictures changed), then `sheets`, `review`, `check`; movie shots: `tools/debug/view.py --stale --hold 0 --every 20 --jobs 3 --out work/qa/view_en`
+- Picture checks: `tools/shotcheck.py` (text hidden on screen), `tools/palaudit.py` (palettes), `tools/leftover.py` (Japanese left), `tools/order.py`, `tools/offscreen.py`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

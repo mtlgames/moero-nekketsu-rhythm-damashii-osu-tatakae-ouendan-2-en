@@ -441,7 +441,7 @@ id	op	where	style	text
 2d/mv/sb03/PLC_KT/obj_s.cells	fill	200,0,64,96	-	-
 2d/mv/sb03/PLC_KT/obj_s.cells	text	203,24,56,34	sfx:18-22:#000000:#ffffff::2:-10	GLANCE
 2d/mv/sb03/PLC_KT/obj_s.cells	fill	268,0,64,96	-	-
-2d/mv/sb03/PLC_KT/obj_s.cells	text	271,24,56,34	sfx:18-22:#000000:#ffffff::2:-10	GLANCE
+2d/mv/sb03/PLC_KT/obj_s.cells	text	270,24,44,34	sfx:12-18:#000000:#ffffff::2:-10	GLANCE
 2d/mv/sb03/PLC_KT/obj_s.cells	fill	336,0,32,64	-	-
 2d/mv/sb03/PLC_KT/obj_s.cells	text	336,14,32,24	narrow:12-14:#000000:#ffffff::2	UGH...
 2d/mv/sb03/PLC_NL/obj_s.cells	cell	0,-16,-100,96,128,0,136	-	-

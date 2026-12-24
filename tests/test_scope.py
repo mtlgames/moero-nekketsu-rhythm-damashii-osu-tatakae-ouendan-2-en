@@ -2,7 +2,9 @@
 
 Allowed: the files of the pictures lettered in gfx/letters/ or drawn in gfx/en/, the maps that share their tiles (their
 pictures must look the same), the strings of script/strings.tsv, the shots of gfx/places.tsv. The code, the file names and
-every other file stay as they are. The lists are read here from the tables, not asked of the tools that insert."""
+every other file stay as they are, but for the x of the menus' animated dots (script/dots.tsv). The lists are read here from
+the tables, not asked of the tools that insert."""
+import collections
 import struct
 import sys
 from pathlib import Path
@@ -14,9 +16,11 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import build
+import dots
 import gfx
 import insert
 import ndsimage
+import nitro
 import romtext
 
 pytestmark = pytest.mark.skipif(not build.ROM.is_file() or not (gfx.SRC / "2d").is_dir(), reason="needs the dump, unpacked")
@@ -80,9 +84,37 @@ def test_only_named_files_change(changed):
     tiles = {p.file for p in pics}
     allowed = {p.map for p in pics if p.map != "-"} | tiles | {r[1] for r in lines("script/users.tsv") if r[0] in tiles}
     allowed |= {f"mov/{r[0]}.omv_" for r in lines("gfx/places.tsv")}
+    allowed |= {r[0] for r in dots.rows()}
     strings = {r["place"] for r in romtext.rows() if r["en"]}
     assert not sorted(n for n in changed if n.removeprefix("data/") not in allowed and n not in strings)
     assert {p.file for p in pics} <= {n.removeprefix("data/") for n in changed}  # and every lettered picture went in
+
+
+def test_the_dots_follow_the_words(changed):
+    """In every layout only the x of the dots changes, and they stand right behind their message."""
+    for name in {r[0] for r in dots.rows()}:
+        old, new = (bytearray(b) for b in changed["data/" + name])
+        for _, at, texture, row in (r for r in dots.rows() if r[0] == name):
+            px = nitro.unpack_bits(changed[f"data/{texture}.ntft_"][1], 2).reshape(-1, 256)  # 4 colours, 256 wide
+            ink = np.flatnonzero(px[row:row + 14].any(0))
+            x, = struct.unpack_from("<i", new, at + 16)
+            assert 9 <= x / 4096 - ink.max() <= 12 and x >> 12 < 248, (name, hex(at))
+            new[at + 16:at + 20] = old[at + 16:at + 20]
+        assert old == new, name
+
+
+def test_messages_stay_in_their_strips():
+    """The menus cut messages out of one texture: no letter may lie on the edge of two strips, or its foot shows up elsewhere."""
+    cuts = collections.defaultdict(set)
+    for p in (gfx.SRC / "menu").glob("*.gui"):
+        for texture, row, _ in dots.strips(p.read_bytes()):
+            cuts[texture + ".tex"].add(row)
+    assert len(cuts) >= 11
+    ops = [r for r in lines("gfx/letters/menu.tsv") if r[0] in cuts and r[1] == "text"]
+    assert len(ops) > 60
+    for r in ops:
+        top = int(r[2].split(",")[1]) + 2  # the rim's first row; with its rim a line is 14 rows high
+        assert not [c for c in cuts[r[0]] if top < c < top + 14], r
 
 
 def test_pictures_that_share_tiles_look_the_same(changed, monkeypatch):

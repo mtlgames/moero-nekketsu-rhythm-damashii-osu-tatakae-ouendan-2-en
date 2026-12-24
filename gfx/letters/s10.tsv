@@ -266,7 +266,7 @@ id	op	where	style	text
 2d/mv/s10/KNB_02_GD/obj_s.cells	text	86,122,54,54	bubble:12-14	...is heroic!
 2d/mv/s10/KNB_02_BD/bg0_s.screen	fill	50,0,18,30	-	-
 2d/mv/s10/KNB_02_BD/bg0_s.screen	fill	52,30,12,9	-	-
-2d/mv/s10/KNB_02_BD/bg0_s.screen	text	28,6,42,18	bubble:13-14:#000000:#ffffff::2:-10	Niiice
+2d/mv/s10/KNB_02_BD/bg0_s.screen	text	38,8,31,20	bubble:11-13:#000000:#ffffff::2:-15	Niiice
 2d/mv/s10/KNB_02_BD/obj_s.cells	cell	0,0,0,72,120,0,192	-	-
 2d/mv/s10/KNB_02_BD/obj_s.cells	copy	0,192,64,64,152,0	-	-
 2d/mv/s10/KNB_02_BD/obj_s.cells	copy	64,200,8,16,64,8	-	-
@@ -319,7 +319,7 @@ id	op	where	style	text
 2d/mv/s10/KNC_02_GD/bg1_s.screen	fill	23,7,17,96	#ffffff	-
 2d/mv/s10/KNC_02_GD/bg1_s.screen	text	3,8,44,84	narrow:13-16	EEEEE!\nIt's\nlovely!
 2d/mv/s10/KNC_02_BD/bg0_s.screen	fill	45,0,17,50	-	-
-2d/mv/s10/KNC_02_BD/bg0_s.screen	text	22,4,42,22	bubble:13-14:#000000:#ffffff::2:-15	Lovely!
+2d/mv/s10/KNC_02_BD/bg0_s.screen	text	29,15,46,20	bubble:12-14:#000000:#ffffff::2:-75	Lovely!
 2d/mv/s10/KNC_02_BD/obj_s.cells	cell	0,0,0,72,112,0,256	-	-
 2d/mv/s10/KNC_02_BD/obj_s.cells	copy	0,256,64,64,152,0	-	-
 2d/mv/s10/KNC_02_BD/obj_s.cells	copy	64,264,8,16,64,8	-	-
