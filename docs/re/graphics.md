@@ -39,13 +39,32 @@ What it does not guarantee:
 - **Sprites** (verified the same way): `NCER` cells + `NCGR` + `NCLR`. Take the tile mapping from the **NCGR** (0 = 2D,
   0x10 / 0x100010 / 0x200010 = 1D 32K / 64K / 128K). The mapping field in many NCERs is junk (0x12FDE4).
 - An `NCLR` with a `PMCP` chunk holds only some palette slots; the chunk lists which.
-- **Textures** (`data/3d`): raw pixels with no header. Format and width are **guessed** by `render_texture()` from the colour
-  count and from how alike neighbouring rows are. `script/textures.tsv` has the real ones for the 119 textures some debug
-  scene loads, logged from the game's loader (`tools/debug/texlog.lua`, `textures.py`); three rows say `fits` = no (the
-  file is not the size the format asks for). Of the 116 others, 12 had been guessed with the wrong size. The remaining 136 textures are still guesses. Use the table before redrawing a texture.
+- One kind of map has one byte per entry, the tile alone: affine maps (five files `2d/menu/multi_loading_*`, one of them in
+  the inventory).
+- **Textures** (`data/3d`): raw pixels with no header. Format, width and palette file of all 255 are in
+  `script/textures.tsv`, written by `tools/debug/textures.py`. Its `source` column: `loader` (119) = logged from the game's
+  loader (verified; for `menu/dlg_msg04`, `dlg_msg05` and `tut_norm` the loader is told twice the height the file has),
+  `look` (135) = no scene loaded it: format from the colour count, width by eye (text and pictures are unscrambled),
+  `guess` = `red_a_s`, a pattern of black lines. Seen again at their real size, the nine textures the survey had drawn with
+  a wrong width show no Japanese it had missed.
 - **Model textures** (`.nsbmd`, TEX0 block): these do carry format, size and name; the palette is matched by name
-  (verified by eye: faces, clothes and signs look right).
+  (verified by eye: faces, clothes and signs look right). The 11 inventory rows on characters are in format 5: 4x4 blocks
+  of 2-bit pixels, each block with four colours of its own. The three signs and the flag on the map have 16 colours.
 - Files that go together are named by the `.omv` scripts for movies, and by name elsewhere.
+
+## Out of the ROM and back: `tools/gfx.py`
+Verified by `tests/test_extract.py`: all 2,819 pictures of the 2,787 rows go through a PNG and back to the same bytes, with
+all they show wiped first; maps, sprite attributes and palettes too. The other 15 rows are the Download Play children's (D9).
+- `script/pictures.tsv` gives the files of every copy of a row's picture (rows can have up to 5 copies) and the other
+  palettes the game draws it with (176 pictures): a redraw must look right in all of them. The PNG holds the game's colour
+  numbers; the format is described at the top of `gfx.py`. Copies agree in every colour number, so one redraw fits all.
+- `gfx.encode()` is the strict way back: same map, same tile count. Phase 5 needs a way to add tiles (the first game's
+  `insert.py` does that).
+- 14 tile files serve several maps of the inventory: their pictures have to go in together. Maps outside the inventory that
+  use the same tiles are not listed yet (phase 5; first game: `script/users.tsv`).
+- Every known palette hides 12 of the pictures (black or a fade): their PNG has a grey ramp.
+- 46 of the files have a few tiles with ink that no picture shows: filler and scraps of scenery, no text
+  (`script/unshown.tsv`, looked at 2026-12-23). The big one, `s09/KNC_04/dummy`, is a scrambled leftover that nothing names.
 
 ## Movie scripts (`.omv`)
 Verified for the file names: rendering by these pairs draws the scenes unscrambled. The rest of the format is not decoded;

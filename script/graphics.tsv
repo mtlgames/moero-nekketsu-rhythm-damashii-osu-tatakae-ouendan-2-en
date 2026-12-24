@@ -132,20 +132,20 @@ id	kind	tiles	used	jp	notes
 2d/menu/stgsel_txt_t.screen	label	2d/menu/stgsel_txt_t.NCGR_	no	地図をスライドして/応援する人を/タッチするべし!	message on a red brush circle, transparent background
 2d/menu/top_bg_b.screen	label	2d/menu/top_bg_b.NCGR_	yes	応援スタイルを選ぶべし	選ぶ in red
 2d/menu/top_btn.cells	label	2d/menu/top_btn.NCGR_	yes	ひとりで/応援 | みんなで/応援 | 応援練習 | オプション	main menu buttons, each drawn twice (two states)
-2d/mv/SB03/ED_04/bg2_s.screen	bubble	2d/mv/SB03/ED_04/bg2_s.NCGR_	yes	アナタに会いたくて/帰ってきたんじゃ/ないの?	vertical
-2d/mv/SB03/ED_04/bg3_s.screen	sfx	2d/mv/SB03/ED_04/bg3_s.NCGR_	yes	なーんてね	vertical, small handwritten letters with white outline, tilted
-2d/mv/SB03/ED_06_G/obj_s.cells	bubble	2d/mv/SB03/ED_06_G/obj_s.NCGR_	yes	これからは/気をつける/からね | 捨てたりして/ゴメンね	vertical; two bubbles
-2d/mv/SB03/ED_08_S/bg0_m.screen	sign	2d/mv/SB03/ED_08_S/bg0_m.NCGR_	yes	たからもの	on the red box, slanted with the box side
-2d/mv/SB03/IN_05/obj_s.cells	sfx	2d/mv/SB03/IN_05/obj_s.NCGR_	yes	えぐっ	vertical, light blue, tilted
-2d/mv/SB03/KNA_04_BD/obj_s.cells	sfx	2d/mv/SB03/KNA_04_BD/obj_s.NCGR_	yes	ドーン | ぬおー	ドーン is a black brush sfx with white outline, tilted; ぬおー is a vertical bubble in its own sprite
-2d/mv/SB03/KNB_02/bg1_s.screen	sign	2d/mv/SB03/KNB_02/bg1_s.NCGR_	yes	みかん	on the cardboard box, tilted, partly covered by the monkey's arm
-2d/mv/SB03/KNB_02/obj_s.cells	bubble	2d/mv/SB03/KNB_02/obj_s.NCGR_	yes	うりゃー	vertical
-2d/mv/SB03/KNB_03/bg1_s.screen	sign	2d/mv/SB03/KNB_03/bg1_s.NCGR_	yes	みかん	on the cardboard box, tilted
-2d/mv/SB03/KNB_03/obj_s.cells	bubble	2d/mv/SB03/KNB_03/obj_s.NCGR_	yes	これで/渡るぜ/〜!	vertical
-2d/mv/SB03/KNB_05_BD/bg0_s.screen	sign	2d/mv/SB03/KNB_05_BD/bg0_s.NCGR_	yes	みかん | 水性!?	みかん tilted on the cardboard box; 水性!? is a small vertical handwritten caption (kind bubble) with white outline over the box
-2d/mv/SB03/KNB_05_BD/obj_s.cells	bubble	2d/mv/SB03/KNB_05_BD/obj_s.NCGR_	yes	目が〜	vertical
-2d/mv/SB03/KNC_05_GD/obj_s.cells	bubble	2d/mv/SB03/KNC_05_GD/obj_s.NCGR_	yes	スチャッ | 成功っ!	スチャッ is a tilted yellow to red sfx in its own sprite; 成功っ! is a vertical bubble
-2d/mv/SB03/KNC_06/obj_s.cells	bubble	2d/mv/SB03/KNC_06/obj_s.NCGR_	yes	この森を/越えれば | 家で/アリマス!	vertical; two bubbles
+2d/mv/SB03/ED_04/bg2_s.screen	bubble	2d/mv/sb03/ED_04/bg2_s.NCGR_	yes	アナタに会いたくて/帰ってきたんじゃ/ないの?	vertical
+2d/mv/SB03/ED_04/bg3_s.screen	sfx	2d/mv/sb03/ED_04/bg3_s.NCGR_	yes	なーんてね	vertical, small handwritten letters with white outline, tilted
+2d/mv/SB03/ED_06_G/obj_s.cells	bubble	2d/mv/sb03/ED_06_G/obj_s.NCGR_	yes	これからは/気をつける/からね | 捨てたりして/ゴメンね	vertical; two bubbles
+2d/mv/SB03/ED_08_S/bg0_m.screen	sign	2d/mv/sb03/ED_08_S/bg0_m.NCGR_	yes	たからもの	on the red box, slanted with the box side
+2d/mv/SB03/IN_05/obj_s.cells	sfx	2d/mv/sb03/IN_05/obj_s.NCGR_	yes	えぐっ	vertical, light blue, tilted
+2d/mv/SB03/KNA_04_BD/obj_s.cells	sfx	2d/mv/sb03/KNA_04_BD/obj_s.NCGR_	yes	ドーン | ぬおー	ドーン is a black brush sfx with white outline, tilted; ぬおー is a vertical bubble in its own sprite
+2d/mv/SB03/KNB_02/bg1_s.screen	sign	2d/mv/sb03/KNB_02/bg1_s.NCGR_	yes	みかん	on the cardboard box, tilted, partly covered by the monkey's arm
+2d/mv/SB03/KNB_02/obj_s.cells	bubble	2d/mv/sb03/KNB_02/obj_s.NCGR_	yes	うりゃー	vertical
+2d/mv/SB03/KNB_03/bg1_s.screen	sign	2d/mv/sb03/KNB_03/bg1_s.NCGR_	yes	みかん	on the cardboard box, tilted
+2d/mv/SB03/KNB_03/obj_s.cells	bubble	2d/mv/sb03/KNB_03/obj_s.NCGR_	yes	これで/渡るぜ/〜!	vertical
+2d/mv/SB03/KNB_05_BD/bg0_s.screen	sign	2d/mv/sb03/KNB_05_BD/bg0_s.NCGR_	yes	みかん | 水性!?	みかん tilted on the cardboard box; 水性!? is a small vertical handwritten caption (kind bubble) with white outline over the box
+2d/mv/SB03/KNB_05_BD/obj_s.cells	bubble	2d/mv/sb03/KNB_05_BD/obj_s.NCGR_	yes	目が〜	vertical
+2d/mv/SB03/KNC_05_GD/obj_s.cells	bubble	2d/mv/sb03/KNC_05_GD/obj_s.NCGR_	yes	スチャッ | 成功っ!	スチャッ is a tilted yellow to red sfx in its own sprite; 成功っ! is a vertical bubble
+2d/mv/SB03/KNC_06/obj_s.cells	bubble	2d/mv/sb03/KNC_06/obj_s.NCGR_	yes	この森を/越えれば | 家で/アリマス!	vertical; two bubbles
 2d/mv/block/b_01_e/bg0_m.screen	sign	2d/mv/block/b_01_e/bg0_m.NCGR_	yes	応/援	crest; big star on the red armband, tilted
 2d/mv/block/b_01_e/obj_m.cells	label	2d/mv/block/b_01_e/obj_m.NCGR_	yes	新入団員 | 田中 一	title and name, white brush caption with black outline; petals in other sprites
 2d/mv/block/b_01_h/bg0_m.screen	sign	2d/mv/block/b_01_h/bg0_m.NCGR_	yes	応/援	crest; big gold star badge on the cap, tilted
@@ -1591,7 +1591,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s08/KNB_05_GD/bg1_s.screen	bubble	2d/mv/s08/KNB_05_GD/bg1_s.NCGR_	yes	旅館のウリに/するざーす!	vertical
 2d/mv/s08/KNB_06/bg1_s.screen	bubble	2d/mv/s08/KNB_06/bg1_s.NCGR_	yes	マキでお風呂/沸かすざーす!	vertical
 2d/mv/s08/KNB_06/bg2_s.screen	bubble	2d/mv/s08/KNB_06/bg2_s.NCGR_	yes	ボイラーが/壊れてるから	vertical
-2d/mv/s08/KNC_01/bg0_S.screen	sign	2d/mv/s08/KNC_01/bg0_S.NCGR_	yes	男 | 湯	bath curtain, one large character per half, folds drawn over the letters
+2d/mv/s08/KNC_01/bg0_S.screen	sign	2d/mv/s08/KNC_01/bg0_s.NCGR_	yes	男 | 湯	bath curtain, one large character per half, folds drawn over the letters
 2d/mv/s08/KNC_01/obj_s.cells	bubble	2d/mv/s08/KNC_01/obj_s.NCGR_	yes	ひとっ風呂っと	horizontal
 2d/mv/s08/KNC_02/bg1_s.screen	bubble	2d/mv/s08/KNC_02/bg1_s.NCGR_	yes	先生がお風呂に/入るから	vertical
 2d/mv/s08/KNC_02/bg2_s.screen	bubble	2d/mv/s08/KNC_02/bg2_s.NCGR_	yes	ガンガン焚く/ざーすよ!	vertical
@@ -2698,7 +2698,7 @@ id	kind	tiles	used	jp	notes
 3d/dm_touch.tex	label	3d/dm_touch.ntft_	yes	タッチでタイトルへ	yellow, slanted
 3d/glow3d.tex	label	3d/glow3d.ntft_	yes	喝/100 | 喝/300 | 激/300	hit marks on spiky stars, letter above the number
 3d/govr/govr_btn.tex	label	3d/govr/govr_btn.ntft_	yes	再応援? | はい | いいえ | 復習	game over screen; slanted title, two round red buttons, red ribbon 復習
-3d/hk/graph_t_221_105.tex	label	3d/hk/graph_t_221_105.ntft_	yes	気合 | 時間	axis labels of the result graph, grey on a striped background, squashed to half height
+3d/hk/graph_t_221_105.tex	label	3d/hk/graph_t_221_105.ntft_	yes	気合 | 時間	axis labels of the result graph (top left, bottom right), grey on a striped background; 256x128
 3d/hk/stamp.tex	label	3d/hk/stamp.ntft_	yes	たいへん/よく/できました | よく/できました | もうすこし/がんばり/ましょう	vertical, tilted; three pink school stamps
 3d/hk/thumb/OS01.tex	unclear	3d/hk/thumb/OS01.ntft_	yes	?	stage thumbnails 48x32: an orange sfx in the third one, too small to read
 3d/hk/thumb/OS02.tex	unclear	3d/hk/thumb/OS02.ntft_	yes	?	stage thumbnails 48x32: a shout (maybe ワーワー) in the third, a banner in the fourth, too small to read

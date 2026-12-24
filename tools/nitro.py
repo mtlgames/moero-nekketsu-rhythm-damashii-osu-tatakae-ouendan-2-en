@@ -21,6 +21,7 @@ import re
 import struct
 import sys
 from pathlib import Path
+from typing import NamedTuple
 
 import numpy as np
 from PIL import Image
@@ -260,15 +261,21 @@ def to_image(cv, mask, pal):
     return Image.fromarray(rgba, "RGBA")
 
 
-def grid(images, width=512, gap=4):
+def grid_spots(sizes, width=512, gap=4):
+    """Places for boxes of these (w, h) in rows, and the size of the whole grid: [(x, y)], w, h."""
     x = y = row = 0
     spots = []
-    for im in images:
-        if x and x + im.width > width:
+    for w, h in sizes:
+        if x and x + w > width:
             x, y, row = 0, y + row + gap, 0
         spots.append((x, y))
-        x, row = x + im.width + gap, max(row, im.height)
-    out = Image.new("RGBA", (max(s[0] + i.width for s, i in zip(spots, images)), y + row), (0, 0, 0, 0))
+        x, row = x + w + gap, max(row, h)
+    return spots, max(s[0] + w for s, (w, _) in zip(spots, sizes)), y + row
+
+
+def grid(images):
+    spots, w, h = grid_spots([im.size for im in images])
+    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     for s, im in zip(spots, images):
         out.paste(im, s)
     return out
@@ -296,19 +303,10 @@ def pal_for(stem, pals):
     return best(pals, stem)
 
 
-def tex_dims(n):
-    """Likely (w, h) of an n-pixel texture: powers of two, w >= h, w <= 4h; several fit, so take the squarest."""
-    for h in (1024, 512, 256, 128, 64, 32, 16, 8):
-        if n % h == 0 and n // h >= h and (n // h) & (n // h - 1) == 0:
-            return n // h, h
-    return None
-
-
-def render_4x4(raw, info, pal, dims=None):
+def render_4x4(raw, info, pal, w, h):
     """Format 5 (4x4 blocks, 2 bits a pixel); info = one u16 per block: palette offset / 2, mode in bits 14-15."""
     blocks = np.frombuffer(raw, "<u4")
     info = np.frombuffer(info, "<u2")
-    w, h = dims or tex_dims(len(blocks) * 16)
     out = np.zeros((h, w, 4), np.uint8)
     pal = np.vstack([pal, np.zeros((8, 3), np.uint8)]).astype(np.uint16)
     for i, (b, e) in enumerate(zip(blocks.tolist(), info.tolist())):
@@ -328,37 +326,60 @@ def render_4x4(raw, info, pal, dims=None):
     return Image.fromarray(out, "RGBA")
 
 
-def render_texture(path, pal_path):
-    """The files carry no format or size: guess the format from the colour count (18 colours: A3I5, 6: A5I3)."""
-    raw = np.frombuffer(path.read_bytes(), np.uint8)
-    pal = bgr555(pal_path.read_bytes()) if pal_path else GREY[:256]
-    n = len(pal)
-    info = path.with_name(path.name.replace(".ntft", ".ntfi"))
-    if info.exists():
-        return render_4x4(raw.tobytes(), info.read_bytes(), pal)
-    alpha = None
-    if n <= 4:
-        px = np.stack([(raw >> s) & 3 for s in (0, 2, 4, 6)], 1).reshape(-1)
-    elif n <= 8:
-        px, alpha = raw & 7, (raw >> 3) * 8
-    elif n <= 16:
-        px = np.stack([raw & 15, raw >> 4], 1).reshape(-1)
-    elif n <= 32:
-        px, alpha = raw & 31, (raw >> 5) * 36
+# Bits per pixel by DS texture format: 1 A3I5, 2 4 colours, 3 16 colours, 4 256 colours, 5 4x4 blocks, 6 A5I3.
+TEX_BITS = {1: 8, 2: 2, 3: 4, 4: 8, 5: 2, 6: 8}
+
+
+def unpack_bits(raw, bits):
+    """Pixel values, lowest bits first, as the DS stores 2- and 4-bit pixels."""
+    raw = np.frombuffer(raw, np.uint8)
+    return np.stack([(raw >> s) & ((1 << bits) - 1) for s in range(0, 8, bits)], 1).reshape(-1)
+
+
+def pack_bits(px, bits):
+    px = np.asarray(px, np.uint8).reshape(-1, 8 // bits)
+    return np.bitwise_or.reduce(px << np.arange(0, 8, bits, dtype=np.uint8), axis=1).astype(np.uint8).tobytes()
+
+
+def texel_colours(fmt, pal):
+    """RGBA of each of the 256 values a pixel of a format 1, 2, 3, 4 or 6 texture can have."""
+    v = np.arange(256)
+    if fmt == 1:
+        index, alpha = v & 31, (v >> 5) * 36
+    elif fmt == 6:
+        index, alpha = v & 7, (v >> 3) * 8
     else:
-        px = raw
-    if not tex_dims(len(px)):
-        return None
-    flat = pal[np.minimum(px, n - 1)].astype(np.int32)
-    # The width isn't stored either: the right one makes neighbouring rows most alike (ties: the squarest).
+        index, alpha = v, np.where(v == 0, 0, 255)
+    return np.column_stack([pal[np.minimum(index, len(pal) - 1)], alpha]).astype(np.uint8)
+
+
+def textures():
+    """{name under data/3d: (DS texture format, width, palette file)}: script/textures.tsv. The files carry neither, so
+    the table holds what the game passes to its loader (tools/debug/texlog.lua), or a guess; see its `source` column."""
+    lines = (REPO / "script/textures.tsv").read_text(encoding="utf-8").splitlines()[1:]
+    return {n: (int(f), int(w), pal) for n, f, w, pal, _ in (line.split("\t") for line in lines)}
+
+
+def guess_texture(path, pal_path):
+    """(format, width) of a texture file: the format from the colour count, the width from the look."""
+    n = pal_path.stat().st_size // 2
+    fmt = 2 if n <= 4 else 6 if n <= 8 else 3 if n <= 16 else 1 if n <= 32 else 4
+    px = unpack_bits(path.read_bytes(), TEX_BITS[fmt])
+    flat = texel_colours(fmt, bgr555(pal_path.read_bytes()))[px, :3].astype(np.int32)
+    # The right width makes neighbouring rows most alike (ties: the squarest).
     widths = [w for w in (8, 16, 32, 64, 128, 256, 512) if len(px) % w == 0 and 1 / 8 <= w * w / len(px) <= 16]
-    w = min(widths, key=lambda w: (round(float(np.abs(np.diff(flat.reshape(-1, w, 3), axis=0)).mean()), 2),
-                                   abs(np.log2(w * w / len(px)))))
-    dims = (w, len(px) // w)
-    cv = np.minimum(px, n - 1).reshape(dims[1], dims[0])
-    a = np.where(px == 0, 0, 255) if alpha is None else alpha
-    rgba = np.dstack([pal[cv], a.reshape(cv.shape)])
-    return Image.fromarray(rgba.astype(np.uint8), "RGBA")
+    return fmt, min(widths, key=lambda w: (round(float(np.abs(np.diff(flat.reshape(-1, w, 3), axis=0)).mean()), 2),
+                                           abs(np.log2(w * w / len(px)))))
+
+
+def render_texture(path, pal_path):
+    """The picture of a raw texture; files the table doesn't have (Download Play children) are guessed."""
+    name = path.as_posix().rsplit("/3d/", 1)[-1].split(".")[0]
+    fmt, width = textures().get(name, (0, 0))[:2]
+    if not fmt:
+        fmt, width = guess_texture(path, pal_path)
+    px = unpack_bits(path.read_bytes(), TEX_BITS[fmt])
+    return Image.fromarray(texel_colours(fmt, bgr555(pal_path.read_bytes()))[px].reshape(-1, width, 4), "RGBA")
 
 
 NAME = re.compile(rb"mv/[A-Za-z0-9_/]+")
@@ -605,8 +626,24 @@ def dict_entries(b, at):
              b[ent + 4 + unit * i:ent + 4 + unit * (i + 1)]) for i in range(num)]
 
 
-def model_textures(data):
-    """[(name, format, image)] of the TEX0 block inside an .nsbmd model."""
+class Slot(NamedTuple):
+    """A texture inside a model: offsets into the file."""
+    name: str
+    fmt: int
+    w: int
+    h: int
+    texels: int
+    info: int  # format 5: its block words
+    palette: int
+    clear: int  # colour 0 is transparent
+
+    @property
+    def size(self):
+        return self.w * self.h * {**TEX_BITS, 7: 16}[self.fmt] // 8
+
+
+def model_slots(data):
+    """The textures of the TEX0 block inside an .nsbmd model."""
     out = []
     for o in struct.unpack_from(f"<{struct.unpack_from('<H', data, 14)[0]}I", data, 16):
         if data[o:o + 4] != b"TEX0":
@@ -621,24 +658,37 @@ def model_textures(data):
             # A model with only direct-colour textures (format 7) has no palette at all.
             pal_at = max(((n.startswith(name), len(os.path.commonprefix([n, name])), -len(n), at)
                           for n, at in pals.items()), default=(cols,))[-1]
-            pal = np.zeros((16384, 3), np.uint8)
-            part = bgr555(data[pal_at:pal_at + 32768])
-            pal[:len(part)] = part
-            if fmt == 7:
-                raw = data[texels + at:texels + at + w * h * 2]
-                rgba = np.dstack([bgr555(raw).reshape(h, w, 3), np.full((h, w), 255, np.uint8)])
-            elif fmt == 5:
-                im = render_4x4(data[blocks + at:blocks + at + w * h // 4], data[info + at // 2:info + at // 2 + w * h // 8],
-                                pal, (w, h))
-                out.append((name, fmt, im))
-                continue
-            else:
-                bits = {1: 8, 2: 2, 3: 4, 4: 8, 6: 8}[fmt]
-                raw = np.frombuffer(data[texels + at:texels + at + w * h * bits // 8], np.uint8)
-                px = np.stack([raw >> s & (1 << bits) - 1 for s in range(0, 8, bits)], 1).reshape(h, w)
-                a = {1: (px >> 5) * 36, 6: (px >> 3) * 8}.get(fmt, np.where((px == 0) & bool(p >> 29 & 1), 0, 255))
-                rgba = np.dstack([pal[px & {1: 31, 6: 7}.get(fmt, 255)], a])
-            out.append((name, fmt, Image.fromarray(rgba.astype(np.uint8), "RGBA")))
+            out.append(Slot(name, fmt, w, h, (blocks if fmt == 5 else texels) + at, info + at // 2, pal_at, p >> 29 & 1))
+    return out
+
+
+def slot_palette(data, slot):
+    pal = np.zeros((16384, 3), np.uint8)
+    part = bgr555(data[slot.palette:slot.palette + 32768])
+    pal[:len(part)] = part
+    return pal
+
+
+def slot_colours(data, slot):
+    """RGBA of the 256 values a pixel of a slot (not of format 5 or 7) can have."""
+    rgba = texel_colours(slot.fmt, slot_palette(data, slot))
+    if slot.fmt in (2, 3, 4) and not slot.clear:
+        rgba[0, 3] = 255
+    return rgba
+
+
+def model_textures(data):
+    """[(name, format, image)] of the TEX0 block inside an .nsbmd model."""
+    out = []
+    for s in model_slots(data):
+        raw = data[s.texels:s.texels + s.size]
+        if s.fmt == 7:
+            im = Image.fromarray(np.dstack([bgr555(raw).reshape(s.h, s.w, 3), np.full((s.h, s.w), 255, np.uint8)]), "RGBA")
+        elif s.fmt == 5:
+            im = render_4x4(raw, data[s.info:s.info + s.size // 2], slot_palette(data, s), s.w, s.h)
+        else:
+            im = Image.fromarray(slot_colours(data, s)[unpack_bits(raw, TEX_BITS[s.fmt])].reshape(s.h, s.w, 4), "RGBA")
+        out.append((s.name, s.fmt, im))
     return out
 
 

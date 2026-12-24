@@ -1,15 +1,36 @@
 """check.py: the repo's one-command check (tests + lint). The pre-commit hook runs it; exit non-zero fails the commit.
 
-Runs pytest on tests/ (tests that need the ROM skip when rom/ is absent). Keep it under a minute."""
+Runs every file of tests/ in a pytest of its own, three at a time (tests that need the ROM skip when rom/ is absent).
+Keep it under a minute."""
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+
+def run(test):
+    return subprocess.run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", "-p", "no:cacheprovider", str(test)], cwd=ROOT,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding="utf-8", errors="replace")
 
 
 def main():
-    return subprocess.run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", str(ROOT / "tests")], cwd=ROOT).returncode
+    data = ROOT / "work/unpacked"
+    if any((ROOT / "rom").glob("*.nds")) and not (data / "data/2d").is_dir():
+        import nitro
+        nitro.unpack(data)  # once, before several test files want it
+    # The two long ones first.
+    tests = sorted((ROOT / "tests").glob("test_*.py"), key=lambda p: (p.stem not in ("test_identity", "test_extract"), p.name))
+    failed = []
+    with ThreadPoolExecutor(3) as pool:
+        for test, done in zip(tests, pool.map(run, tests)):
+            print(f"{test.name}: {done.stdout.strip().splitlines()[-1] if done.returncode == 0 else done.stdout}", flush=True)
+            if done.returncode:
+                failed.append(test.name)
+    print("failed: " + ", ".join(failed) if failed else f"{len(tests)} test files passed")
+    return 1 if failed or not tests else 0
 
 
 if __name__ == "__main__":

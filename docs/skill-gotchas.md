@@ -21,3 +21,5 @@ here (`../osu-tatakae-ouendan-en/docs/skill-gotchas.md`).
 - references/emulator-qa.md (Debug tool): wireless screens can be shown without a second console: let the host lobby create the link object, then keep writing "connected" and made-up players into RAM every frame.
 - scripts/emu.py: its driver has globals of its own (`SHOTS` is a table). A `--var` or script global of the same name breaks one of the two: the error is "arithmetic on a table value".
 - scripts/emu.py: `--route` wants a file; a route given as text fails with "bad argument #1 to 'lines'". `scene_states.py --sav-route` is the one that takes text.
+- references/platform-nds.md: affine NSCR maps (`kind >> 16 == 1`) have one byte per entry, the tile alone; a reader that assumes two bytes draws them scrambled.
+- references/pipeline.md (Extract): in a picture roundtrip test, wipe the tiles the picture shows before encoding. Without that, an encoder that leaves tiles untouched passes.

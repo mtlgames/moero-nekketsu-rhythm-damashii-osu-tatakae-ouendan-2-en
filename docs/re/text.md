@@ -16,8 +16,11 @@ least four kana: outside the places below, every hit is a number table.
 | `data/rom/mb_btl_dsc.txt` | same, CR LF | チームにわかれておうえんがっせん / おうえんのうでをきそうべし! | overlay 3, 0x020A8AE8 | 96 |
 
 - The `/` in the three titles is part of the text, not a line break. The files are titles and descriptions another DS shows
-  in its Download Play list; the limits are the SDK's (guess, not read from this game's code). They are plain files, so they
-  can grow; check in phase 5 that the code doesn't read a fixed size.
+  in its Download Play list. The limits are the code's (verified: 0x02034B5C reads a title, 0x02034B7C a description, both
+  through 0x02034AA0, which skips the byte order mark, copies at most 48 or 96 characters and adds a NUL). The files can
+  grow up to that; anything longer is cut off.
+- Out of the ROM and back: `tools/romtext.py`, texts in `script/strings.tsv` (verified by `tests/test_extract.py`, which also
+  scans all code and all files but pictures, models, sound and the Download Play children for runs of five kana: none).
 - The banner's CRC16 (banner +2, over 0x20-0x83F) must be updated with the text.
 - No script, no text engine, no control codes, no pointer tables for text: the picture inventory replaces them.
 - Debug formats in the ARM9 (`FRAME:%07d,TIME:%06d/%06d`, `HP:%06x/%06x SH:%05x/%05x`, `BGM:%d`, `DBG:%d`) are already English.
