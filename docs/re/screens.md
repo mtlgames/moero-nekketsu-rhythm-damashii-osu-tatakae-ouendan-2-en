@@ -49,7 +49,8 @@ ov4, 0x2000 -> ov1, 0x4000 -> ov2, 0x8000 -> ov0. "Go" routine 0x02056174.
 - Versus game over (`govr/OM01`) draws garbage after a warp loss. Whether a real match can end there is unknown.
 
 ## Game state: G = [0x020A7A88] (0x020D70FC once running)
-+0 difficulty (0-3, 4 tutorial), +8 stage 0-18, +0xC map area, +0x7C/+0x84 table and count of the song's parts (4 bytes
++0 difficulty (0-3, 4 tutorial), +4 team (0 ours, 1 the rivals; the map sets it), +0xB0 time of the failure (a review starts
+600 before it), +8 stage 0-18, +0xC map area, +0x7C/+0x84 table and count of the song's parts (4 bytes
 each, s16 at +2: 0 = went badly), +0xCC mode (0 alone, 1 co-op, 2 versus), +0x158 full life (0x3E8000).
 Player block +0xD0 (0x44 bytes; versus teams at +0x174 and +0x1B8): +0x14/+0x18/+0x1C life, +0x26 best combo, +0x2A.. u16
 counts of 300, 100, 50, miss, +0x38 激, +0x3A 喝, +0x3C score. Life at or below 0x1000 = game over.
@@ -79,7 +80,23 @@ closed, 1 open, 3 cleared; +0x1E every part went well, which puts the picture in
 Chip (0x40000 bytes): `--BKUPDEV HDR--`, S at 0x10, CRC-16 (0xA001, start 0); replay index at 0xD06, 20 x 0x3C bytes, then its
 CRC; replay i at 0x11C6 + i * 0x2E04, 0x2E00 bytes and a CRC (0x0207C1FC); a second copy of S + CRC at the very end.
 
+## A song playing by itself
+Verified: whole songs from intro to results. Options of `warp.lua` in capitals (all listed at its top).
+- 0x020BAAD0 scores a note, result 0-3 = 300, 100, 50, miss. Its callers have the result at 0x020BA404 (u16 in the note at
+  +0x42, beats), 0x020B7900 (r7, slides) and 0x020BD848 (r4, spinners): HIT. A spinner is only won by turning it: SPIN.
+- 0x020B3C40 (r2 = notes in a row) brings the cheerleader (`cbf*`) at 30, 60, 100, 150, 200 .. 600 (0x020BFD64): COMBO.
+- On easy, low life brings the captain (`chf_*`, 0x020B1720, from 0x020ACD64) instead of a game over: FAIL with DIFF=0.
+- 押忍!/GO! (`osu_text`) comes when a spinner is over. The results show a thumbnail per part only after a real game.
+- Names by number: `cbf1<n>` and `cbf2<n>` with n = difficulty d, + 5 for the rivals; `cbf18` the second half of OS15A,
+  `cbf2d` OS15B;
+  `CHRCNTR<team><d>0` the leader, `CHRSIDE..` the others, `CHRMBTL..` versus characters; `_t<d>` menu backdrops;
+  `M0x_<team><d|l|w>` versus results (draw, lose, win); `chf_*0<team>` captains.
+- A dialog (`data/menu/*.gui`) shows the controls named `<state>--`: state at 0x0207F518 (r2), DIALOG sets it. SWAP loads one
+  file in place of another: that shows the dialogs and backdrops of wireless play. SEND = connected consoles in `demo_send`.
+- Cheats on code that runs once need `emu.py --debugger`; the fast emulation skips such hooks without a word.
+
 ## Movie player
+- The shot viewer's clock stops after about 3,200 frames. For the credits (18,000 frames) warp to `ending`.
 - `data/mov/*.oml_` and `data/seq/*.oml*` are play lists: a list version, then the count of shot names at +12 (version below
   2) or +36, names, and a timeline. `data/mov/**/*.omv_` is one shot (`graphics.md`). `tools/movies.py --list` shows all.
 - List player: +0 timeline (16 bytes per entry: start frame, then shot indices), +0x14 shots; shot +4 = length in frames.

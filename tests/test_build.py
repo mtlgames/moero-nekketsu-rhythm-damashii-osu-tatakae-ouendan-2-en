@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import build
 import check_rom
+import romtext
 
 needs_rom = pytest.mark.skipif(not build.ROM.is_file(), reason="no dump in rom/")
 
@@ -28,7 +29,7 @@ def test_wrong_dump_is_refused(tmp_path):
 @needs_rom
 def test_build_keeps_the_header():
     check_rom.check()
-    out = build.build(build.ROM.read_bytes())
+    out = build.build(build.ROM.read_bytes(), {})
     assert out[0x0C:0x10] == b"AO2J"
     assert len(out) == 0x8000000
     crc = 0xFFFF
@@ -37,3 +38,13 @@ def test_build_keeps_the_header():
         for _ in range(8):
             crc = crc >> 1 ^ (0xA001 if crc & 1 else 0)
     assert struct.unpack_from("<H", out, 0x15E)[0] == crc
+
+
+@needs_rom
+def test_strings_go_in(monkeypatch):
+    texts = {r["id"]: f"Test {i}" for i, r in enumerate(romtext.rows())}
+    monkeypatch.setattr(romtext, "english", lambda: texts)
+    data = romtext.places(build.build(build.ROM.read_bytes(), {}))
+    for r in romtext.rows():
+        at = int(r["offset"], 16)
+        assert romtext.decode(data[r["place"]][at:at + int(r["size"])]) == texts[r["id"]]

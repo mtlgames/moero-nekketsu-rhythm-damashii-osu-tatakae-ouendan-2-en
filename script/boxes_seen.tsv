@@ -1,0 +1,37 @@
+id	shot	line_max	note
+2d/menu/hscr_stamp.screen	work/qa/boxes/eye/record_stamp.png	60	record stamp in the top left corner of the upper screen, cut off by the edge and the portrait: text at 6,28 about 40x65, see-through
+2d/mv/cmc/MC_01A_e/bg4_s.screen@2	work/qa/boxes/0257.png	128	no script names this copy (Damy_bg4_s); same picture as copy 1, whose box this is
+2d/mv/cmc/MC_01A_h/Damy_bg4_s.screen	work/qa/boxes/0260.png	128	no script names this copy; same picture as copy 2, whose box this is
+2d/mv/s02/KNC_04_GD/obj_s.cells	work/qa/boxes/eye/s02_KNC_04_GD.png	175	アブナーイ at 40,36 175x40 in an arc over the singers' heads, red rays behind it; frames 0-231
+2d/mv/s04/OV_01/bg2_s.screen@2	work/qa/boxes/1240.png	128	no script names this copy; same picture as copy 1, whose box this is
+2d/mv/s10/PLB_GK+PLB_KT/obj_s.cells	work/qa/boxes/1861.png	208	no script names this copy; same picture as copy 2, whose box this is
+2d/mv/sb01/IN_04/obj_s.cells	work/qa/boxes/2450.png	244	no script names this copy; same picture as copy 2 (sb03/KND_03), whose box this is
+2d/mv/sb02/KNA_03_G/obj_s.cells	work/qa/boxes/2559.png	248	no script names this copy; same picture as copy 2 (KNA_03_GD), whose box this is
+2d/mv/sb03/PLB_NL/bg1_ma.screen	work/qa/boxes/2700.png	112	no script names this copy; same picture as copy 2 (OP_03_04), whose box this is
+2d/mv/sb03/PLB_NL/bg1_mb.screen	work/qa/boxes/2702.png	240	no script names this copy; same picture as copy 2 (OP_03_04), whose box this is
+2d/mv/sb03/PLC_GK/obj_s.cells	work/qa/boxes/eye/sb03_PLC_GK.png	220	ゴヒュー rising to the right at 21,119 220x65, comes and goes in steps of about 25 frames
+3d/demobnr.tex	work/qa/boxes/2725.png	24	upright banner, once at each edge of the lower screen: 24x107 at 4,235 and at 228,235
+3d/hk/graph_t_221_105.tex	work/qa/boxes/eye/result.png	221	graph at 18,240 221x105: 気合 in its top left corner, 時間 bottom right, about 30x12 each
+3d/hk/stamp.tex	work/qa/boxes/eye/result.png	94	stamp at 82,245 94x94 over the graph, lands bigger, then see-through; tilted upright text inside about 50x50
+3d/mdl/CHRCNTR000/TH2	work/qa/boxes/eye/dancer_easy.png	10	gold crest on the leader's cap (easy) at 123,216 10x4, not readable; can stay
+3d/mdl/CHRCNTR000/TH2@2	work/qa/boxes/eye/dancer_easy.png	10	second copy of the crest on the leader's cap (easy), 10x4, not readable; can stay
+3d/mdl/CHRCNTR020/DK2	work/qa/boxes/eye/dancer_hard.png	6	gold crest on the leader's cap (hard) at 124,211 6x5, not readable; can stay
+3d/mdl/CHRCNTR020/DK2@2	work/qa/boxes/eye/dancer_hard.png	6	second copy of the crest on the leader's cap (hard), 6x5, not readable; can stay
+3d/mdl/CHRCNTR030/AS2	work/qa/boxes/eye/dancer_extra.png	12	white crest on the leader's skirt (extra) at 139,291 about 12x12, not readable; can stay
+3d/mdl/CHRMBTL030/AS2	work/qa/boxes/eye/versus_030.png	12	white crest on the skirt of a versus character at 139,284 about 12x12, not readable; can stay; model swapped into stage 1
+3d/mdl/CHRMBTL032/AL2	work/qa/boxes/eye/versus_032.png	12	white crest on the skirt of a versus character at 139,284 about 12x12, not readable; can stay; model swapped into stage 1
+3d/mdl/CHRMBTL033/KA2	work/qa/boxes/eye/versus_033.png	12	white crest on the skirt of a versus character at 139,284 about 12x12, not readable; can stay; model swapped into stage 1
+3d/mdl/CHRMBTL037/M_CU_J	work/qa/boxes/eye/versus_037.png	4	a singer in a black suit; the red marks of the texture showed in none of 54 shots of the dance; can stay; model swapped into stage 1
+3d/mdl/CHRSIDE030/AL2	work/qa/boxes/eye/dancer_extra.png	12	white crest on the right dancer's skirt (extra) at 206,292 about 12x10, not readable; can stay
+3d/mdl/CHRSIDE030/KA2	work/qa/boxes/eye/dancer_extra.png	12	crest on the left dancer's skirt (extra), hidden behind the pompon here, as small as the right one's; can stay
+3d/mdl/map/3Dmap/OS01	work/qa/boxes/eye/map_sign_OS01.png	34	shop sign 花田金物店 at 111,292 34x7 behind the person of stage 1; seen when the person jumps away, not readable
+3d/mdl/map/3Dmap/OS10	work/qa/boxes/eye/map_sign_OS10.png	20	yellow shop sign モリヤマ on the house at 116,254, seen at a slant and mostly behind the person, not readable
+3d/mdl/map/sos_model/sos_flag	work/qa/boxes/eye/map_flag.png	46	waving red flag of a cleared stage at 127,218 46x48, the crest on it about 28x34
+3d/mdl/map/sos_model/sos_flag@2	work/qa/boxes/eye/map_flag.png	46	second copy of the waving red flag, 46x48, the crest on it about 28x34
+3d/menu/abort_msg.tex	work/qa/boxes/eye/abort_msg.png	192	one or more 14-pixel lines, centred in a dialog 224 wide; here リプレイデータが壊れています at 40,273
+3d/menu/mcoop_song1.tex	work/qa/boxes/eye/song_button.png	176	song name button at 34,271 188x22, same place as mcoop_song2, which covers it in this shot
+3d/osu_text.tex	work/qa/boxes/eye/osu_text.png	64	押忍! or GO! (at extra) at 96,272 64x32 on the spinner's centre, grows; the hit mark covers its middle
+3d/replaybnr.tex	work/qa/boxes/eye/replay.png	24	upright banner, once at each edge of the lower screen: 23x84 at 6,235 and at 236,235
+3d/reviewbnr.tex	work/qa/boxes/eye/review.png	30	upright banner, once at each edge of the lower screen: 30x75 at 1,240 and at 226,240
+3d/roll_base.tex	work/qa/boxes/eye/roll_base.png	166	spinner disc at 45,210 166x166, turns with the pen; three letters 応 援 団 of about 40x40, 120 degrees apart
+3d/text_mawase.tex	work/qa/boxes/eye/mawase.png	64	prompt 回せ! at 96,322 64x24 over the spinner's lower part, blinks

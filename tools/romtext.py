@@ -28,6 +28,11 @@ def rows():
     return [dict(zip(COLUMNS, line.split("\t"), strict=True)) for line in lines[1:]]
 
 
+def english():
+    """{id: English text} of the strings that have one."""
+    return {r["id"]: r["en"] for r in rows() if r["en"]}
+
+
 def decode(raw):
     text = raw.removeprefix(BOM).decode("utf-16-le")
     return text.split("\0")[0].replace("\r", "\\r").replace("\n", "\\n")

@@ -58,17 +58,15 @@ all they show wiped first; maps, sprite attributes and palettes too. The other 1
 - `script/pictures.tsv` gives the files of every copy of a row's picture (rows can have up to 5 copies) and the other
   palettes the game draws it with (176 pictures): a redraw must look right in all of them. The PNG holds the game's colour
   numbers; the format is described at the top of `gfx.py`. Copies agree in every colour number, so one redraw fits all.
-- `gfx.encode()` is the strict way back: same map, same tile count. Phase 5 needs a way to add tiles (the first game's
-  `insert.py` does that).
-- 14 tile files serve several maps of the inventory: their pictures have to go in together. Maps outside the inventory that
-  use the same tiles are not listed yet (phase 5; first game: `script/users.tsv`).
+- `gfx.encode()` is the strict way back: same map, same tile count. `tools/insert.py` adds tiles (next section but one).
+- 14 tile files serve several maps of the inventory: their pictures go in together. All maps per file: `script/users.tsv`.
 - Every known palette hides 12 of the pictures (black or a fade): their PNG has a grey ramp.
 - 46 of the files have a few tiles with ink that no picture shows: filler and scraps of scenery, no text
   (`script/unshown.tsv`, looked at 2026-12-23). The big one, `s09/KNC_04/dummy`, is a scrambled leftover that nothing names.
 
 ## Movie scripts (`.omv`)
-Verified for the file names: rendering by these pairs draws the scenes unscrambled. The rest of the format is not decoded;
-the first game's repo has notes on it. The first byte is a version: 8 (348 files) or 9 (1,730 files).
+Decoded to the last byte: `tools/omv.py` (layout at its top, from the game's reader 0x0205F524) reads all 2,078 shots without
+a byte left over. The first byte is a version: 8 (348 files) or 9 (1,730 files). The names, as used before that:
 - Names are 24-byte NUL-padded fields with junk after the NUL: read up to the NUL only.
 - Version 8 and all palette lists: `u32 count`, then `{u32 time, char name[24]}` per key. Other lists of version 9:
   `u32 count`, `{u32 time, u32 index}` per key (only the index's low 16 bits count), `u32 names`, then the names.
@@ -78,10 +76,25 @@ the first game's repo has notes on it. The first byte is a version: 8 (348 files
 - Suffix `_m` = main engine, `_s` = sub engine. `~2`, `~3` in our picture ids = the same map with other tiles or palettes.
 - Lines of a bubble often appear one after another as separate layers. Redraw all pieces of a scene together.
 
+## English pictures into the ROM
+- **Lettering:** `gfx/letters/*.tsv` + `tools/letter.py` (operations at its top; fonts: `docs/fonts.md`) draw text over the
+  Japanese PNGs. Hand-made PNGs win over it. `gfx/places.tsv` moves sprites that the game places one by one.
+- **Insert:** `tools/insert.py` puts all edited pictures of a tile file in together, adds tiles up to the layer's room and
+  stops with a reason if something doesn't fit. `tools/build.py` runs it. `script/users.tsv` lists every map that uses a
+  tile file (2,714 of them), also maps outside the inventory; `FALSE_PAIRS` in `insert.py` are maps that fit by name only.
+- **Room** (tiles a layer's file may hold; measured, `room N` in `docs/boxes.tsv`): sub screen background 0 512, 1-3 1,024;
+  main screen 2 512, 3 1,024. A whole stage may grow by 100,000 bytes (`STAGE_ROOM`). Sprite memory peaks at 47 KB of
+  128 KB (sub) and 16 KB (main), so sprites can grow; `tools/debug/objcheck.py SCENE` finds sprites that run into others.
+- **Boxes:** `tools/marker.py` builds `build/marker.nds`, every picture filled with its number (3 hex digits) and block
+  number. `tools/debug/boxtour.py` tours it and measures `docs/boxes.tsv`: 2,730 pictures, 36 of them by eye
+  (`script/boxes_seen.tsv`). 87 pictures marked `no` in `graphics.tsv` are never loaded or never shown, and need no redraw.
+- `tools/debug/torture.py` shows every character of the fonts in the game (last look 2026-12-24: all fine).
+- Too small to read and can stay: the 応援 crests on caps and skirts of the 3D dancers, the two shop signs on the map.
+
 ## The game draws these files
 Verified by blanking two of them: `files.md`, Compression.
 
 ## Files nothing names
 742 files, `python -X utf8 tools/loadable.py` lists them: about 60 loose names in `2d/`, `2d/menu/`, `3d/` and `3d/menu/`
-(old buttons, the first game's song titles, placeholder faces) and the rest in movie folders. Don't redraw them unless the
-marker tour (phase 5) or QA (phase 8) shows one on screen.
+(old buttons, the first game's song titles, placeholder faces) and the rest in movie folders. The marker tour showed none of
+them, so don't redraw them.

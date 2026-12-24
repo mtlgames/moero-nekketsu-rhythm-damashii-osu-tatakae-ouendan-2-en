@@ -2,7 +2,13 @@
 --   emu.py ROM --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='intro_s05'" --frames 900 --sheet
 --   scene names: tools/debug/scenes.tsv; what the numbers mean: docs/re/screens.md
 --   options, each --var NAME=1: GOD (life bar stays full), FAIL (life bar stays empty: game over)
---   DIFF=0..3 (easy, normal, hard, extra) overrides a scene's difficulty
+--   HIT=0..3: every note counts as 300, 100, 50, miss without touching; SPIN=1: the pen keeps circling (spinners)
+--   TEAM=0..1 (ours, the rivals) overrides the stage's team, COMBO=29: cheerleaders at once, FAIL=1 on easy: the captain
+--   SEND=1..3 (demo_send): connected consoles
+--   DIALOG=0.. every dialog shows this state (its question, its buttons, its answer..)
+--   STAGE=0..18 (the game's stage order) overrides the stage, e.g. of result_a
+--   REVIEW=4000 (over_review): the time of the failure (game state +0xB0); the review starts 600 before it
+--   DIFF=0..3 (easy, normal, hard, extra) overrides a scene's difficulty, SCORE=1500000 its total score (rank title)
 -- Any screen by number, for exploring: --var GO=0x4007 [--var STAGE=5] [--var MODE=2] [--var LINK=1] [--var ALL=1]
 -- Shot viewer: any movie shots by name, in the game's own player, one after another in one boot:
 --   --var "VIEW='s01/OP_01_02 misc/title'" [--var HOLD=60] [--var EVERY=30]
@@ -16,6 +22,7 @@
 local PC_LOOP = 0x02056B24      -- main loop, r0 = what the current screen's update returned, r5 = screen manager
 local PC_OPEN_SHOT = 0x0205F6B8 -- r1 = name of the .omv to open
 local PC_OPEN_FILE = 0x0202F1DC -- r1 = path of any file; the hook on the list opener (0x0205DFF8) does not always fire
+local PATH_BUFFER = 0x0209D4FC  -- where the picture loaders build a file's path
 local P_GAME, P_SAVE, P_LINK = 0x020A7A88, 0x020A7A84, 0x020A79B0
 local P_NEXT = 0x020A7FB4       -- what the game decided to show after a stage
 local GOTO = 0xE0010000
@@ -150,6 +157,7 @@ touched("over_again", "over", { SKIP, { 300, "-" } })
 touched("over_yes", "over", { SKIP, { 420, "t72,88" } }, { after = PLAY, want = { "seq/OS01" } })
 touched("over_no", "over", { SKIP, { 420, "t182,88" } }, { after = 0x2003 })
 touched("over_review", "over", { SKIP, { 420, "t106,168" } }, { after = PLAY })
+touched("review_pause", "over", { SKIP, { 420, "t106,168" }, { 1300, "start" } }, { after = PLAY })
 touched("result_save", "result", { { 600, "t126,177" } }, { after = 0x8007 })
 touched("result_next", "result", { { 600, "t238,176" } }, { after = 0x2006 })
 -- with a replay recorded by the game itself: saved, then its menu
@@ -181,6 +189,7 @@ for i, clears in ipairs({ 0, 1, 4, 7, 11, 12, 14, 15 }) do -- stages cleared whe
   SCENES["map_" .. (i - 1)] = { id = 0x2003, clears = clears, stage = clears, pick = clears >= 14 } -- the finale's globe
   SCENES["block_" .. (i - 1)] = { id = 0x2006, clears = clears, want = { string.format("block/%d_n", i - 1) } }
 end
+touched("card_ok", "map_0", { { 260, "t124,86" }, { 460, "t241,174" } }, { after = INTRO, want = {} }) -- HELP! turns into 押忍
 SCENES.block_end = { id = 0x2008, clears = 15, want = { "block/7_n" } }
 for _, s in ipairs({ 16, 17, 18 }) do -- "a new request": the three bonus stages
   SCENES["bonus_" .. NAMES[s + 1]] = { id = 0x2007, all = true, bonus = s, want = { "bonus/" .. NAMES[s + 1] } }
@@ -189,11 +198,15 @@ end
 -- Game state and save ------------------------------------------------------------------------------------------------
 local CLEARED, OPEN = 3, 1
 local AREA_OF = { 0, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 4, 5, 5, 6, 7 } -- map area of each story stage
+-- 1 = the rival team's stages: the count-in shot of their script is cmc/CM_01B, not CM_01A. The map sets this on a touch.
+local TEAM_OF = { [1] = 1, [3] = 1, [6] = 1, [8] = 1, [10] = 1, [13] = 1, [16] = 1, [18] = 1 }
 local function set_state(s)
   local g, save = rd(P_GAME), rd(P_SAVE)
   local diff = DIFF or s.diff or 1
   wd(g, diff)
-  wd(g + 8, s.stage or 0)
+  local stage = STAGE or s.stage or 0
+  wd(g + 4, TEAM or TEAM_OF[stage] or 0)
+  wd(g + 8, stage)
   wd(g + 0xCC, s.mode or 0)
   local function record(stage, d, state, rank, score)
     local r = save + 0x10 + stage * 0xA0 + d * 0x28
@@ -211,7 +224,7 @@ local function set_state(s)
     end
     wb(save + 0xBF0 + diff, area) -- the area's opening scene was seen
   end
-  if s.score then record(0, 0, CLEARED, 0, s.score) end
+  if SCORE or s.score then record(0, 0, CLEARED, 0, SCORE or s.score) end
   if s.all then
     for i = 0, STAGES - 1 do for d = 0, DIFFS - 1 do record(i, d, CLEARED, (i + d) % 5, 1234567 + 11111 * i) end end
     for d = 0, DIFFS - 1 do wb(save + 0xBF0 + d, 7) end
@@ -389,6 +402,53 @@ L.on_exec(PC_OPEN_SHOT, function()
   L.log("SHOT " .. shot)
 end)
 
+-- HIT=0..3: every beat, slide and spinner ends as 300, 100, 50 or a miss, whatever is touched. The three places of the play
+-- code (overlay 5) that hand a result to the scoring (0x020BAAD0).
+if HIT then
+  local function hit(pc, change) L.on_exec(pc, function() if id == PLAY then change() end end) end
+  hit(0x020BA404, function() ww(reg("r5") + 0x42, HIT) end)
+  hit(0x020B7900, function() memory.setregister("arm9.r7", HIT) end)
+  hit(0x020BD848, function() memory.setregister("arm9.r4", HIT) end)
+end
+-- DIALOG=0..: every dialog that opens shows this state (its controls are named "<state>--").
+if DIALOG then
+  L.on_exec(0x0207F518, function() memory.setregister("arm9.r2", DIALOG) end)
+  L.on_exec(0x0207F5A4, function() memory.setregister("arm9.r0", 0) end) -- the buttons too, whatever was chosen
+end
+if SEND then -- demo_send: so many consoles are connected, so the send button comes up
+  L.on_exec(0x020ACF90, function() if id == 0x400C then memory.setregister("arm9.r6", SEND) end end)
+end
+-- COMBO=29: the display counts 29 more in a row than there are; at 30, 60, 100.. the cheerleader comes in.
+if COMBO then
+  L.on_exec(0x020B3C48, function()
+    local r = reg("r2")
+    if id == PLAY and r > 0 then memory.setregister("arm9.r2", r + COMBO) end
+  end)
+end
+-- SWAP='2d/bg/opt_bg1.NSCR=2d/bg/guide.NSCR ..' loads other picture files in place of a screen's own: for pictures that
+-- only a second console can bring up. Names as in script/pictures.tsv, without the `_` at the end; layouts too
+-- (menu/delete_dlg.gui=menu/quit_dlg.gui). SCROLL=256 shows the right half of wide backdrops on the upper screen.
+if SCROLL then
+  L.on_frame(function() for a = 0x04001010, 0x0400101C, 4 do ww(a, SCROLL) end end)
+end
+if SWAP then
+  local swaps = {}
+  for from, to in SWAP:gmatch("(%S-)=(%S+)") do swaps["data/" .. from] = "data/" .. to end
+  local function swap(reg_name)
+    local a = reg(reg_name)
+    local name, tail = cstr(a):match("^(.-)(_?)$")
+    local to = swaps[name]
+    if to then
+      to = to .. tail
+      for i = 1, #to + 1 do wb(PATH_BUFFER + i - 1, to:byte(i) or 0) end
+      memory.setregister("arm9." .. reg_name, PATH_BUFFER) -- a layout's path is a constant elsewhere
+      L.log("SWAP " .. to)
+    end
+  end
+  L.on_exec(0x0202EF04, function() swap("r2") end) -- the two routines that read a file
+  L.on_exec(0x0202E7CC, function() swap("r1") end)
+end
+
 -- Every frame --------------------------------------------------------------------------------------------------------
 local function reached()
   if phase ~= "there" or id ~= target then return false end
@@ -410,7 +470,9 @@ L.on_frame(function(n)
   if SNAP and n % SNAP == 0 and (phase == "load" or phase == "there") then L.shot(string.format("s_%05d.png", n)) end
   if scene and scene.link and (phase == "walk" and step > 3 or phase == "load" or phase == "there") then fake_link() end
   if scene and phase == "there" then
-    if id == PLAY and (scene.life or GOD or FAIL) then set_life(FAIL and 0 or scene.life or 100) end
+    if id == PLAY and (scene.life or GOD or FAIL) then
+      set_life(FAIL and 0 or scene.life or 100)
+    end
     if scene.pick and arrived and n == arrived + 60 then -- +0x54 = the 3D map: +0x30 its 19 people, +0x7C the chosen one
       local map = rd(cur + 0x54)
       wd(rd(P_GAME) + 8, scene.stage)
@@ -419,10 +481,14 @@ L.on_frame(function(n)
     if not arrived then
       arrived = n
       press(scene.taps or {})
+      for i = 1, SPIN and 6000 or 0 do -- a circle in 10 steps of 1 frame
+        L.press(string.format("t%d,%d", 128 + 55 * math.cos(i * 0.628), 100 + 55 * math.sin(i * 0.628)), 1)
+      end
     end
   elseif GOD and id == PLAY then
     set_life(100)
   end
+  if REVIEW and id == 0x8005 then wd(rd(P_GAME) + 0xB0, REVIEW) end
   if phase == "view_load" and n - view_at > 900 then -- a name with no file hangs the game's loader
     L.log("VIEW_FAIL " .. vname .. ": no such shot?")
     phase = "end"

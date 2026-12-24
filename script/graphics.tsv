@@ -6,25 +6,25 @@ id	kind	tiles	used	jp	notes
 2d/hk/M02_1d.screen	sign	2d/hk/M02_1d.NCGR_	yes	侍/七	vertical, on the shirt
 2d/hk/M02_1l.screen	sign	2d/hk/M02_1l.NCGR_	yes	侍/七	vertical, on the shirt
 2d/hk/M02_1w.screen	sign	2d/hk/M02_1w.NCGR_	yes	侍	on the shirt
-2d/hk/hscr_stamp.screen	label	2d/hk/hscr_stamp.NCGR_	yes	たいへん/よく/できました	vertical, tilted, about 7 px a letter; round high-score stamp, 64 px, small copy of menu/hscr_stamp
+2d/hk/hscr_stamp.screen	label	2d/hk/hscr_stamp.NCGR_	no	たいへん/よく/できました	leftover: the code only loads its copy menu/hscr_stamp
 2d/hk/num.cells	label	2d/hk/num.NCGR_	yes	連 | 得点 | 激 | 喝	false colours; also digits, 300/100/50 bursts and PERFECT!!
 2d/hk/rank.cells	label	2d/hk/rank.NCGR_	yes	ランク	ランク is a small tag on each of the big rank letters S A B C D; a small 祝 is drawn inside the S; also HI SCORE!
 2d/if/score_num.cells	label	2d/if/score_num.NCGR_	yes	得点	beside the score digits
 2d/if/skipbtn.cells	label	2d/if/skipbtn.NCGR_	yes	スキップ	red on white with an arrow, two sizes
-2d/menu/co-op_ttl.cells	label	2d/menu/co-op_ttl.NCGR_	no	みんなで協力	header tab; false colours
+2d/menu/co-op_ttl.cells	label	2d/menu/co-op_ttl.NCGR_	yes	みんなで協力	header tab; false colours; seen in the wireless song list (scene guest_songs_coop)
 2d/menu/delete_bg_t.screen	system	2d/menu/delete_bg_t.NCGR_	yes	セーブデータの消去	white on black
 2d/menu/demo_bg_b.screen	sign	2d/menu/demo_bg_b.NCGR_ 2d/menu/demo_bg_b2.NCGR_ 2d/menu/moption_bg_b.NCGR_ 2d/menu/replay_bg_b.NCGR_ 2d/menu/save_bg_b.NCGR_	yes	応/援	crest; big star carved into the wood background
 2d/menu/demo_bg_demo.screen	label	2d/menu/demo_bg_demo.NCGR_	yes	お試し版の配信 | 春よ来い!イチかバチかの就職戦線!! | ♪全力少年 | 残念 | 不採用 | ダメ | 用	header tab, stage title and song title over art; 残念/不採用/ダメ are hand-written paper slips (vertical, tilted, partly covered)
 2d/menu/demo_bg_t.screen	label	2d/menu/demo_bg_t.NCGR_	yes	お試し版の配信 | 応援練習 | イチかバチかの就職戦線!! | 残念 | 不採用 | 応援団	two tilted small cards; the title on the lower card is cut off at the left and bottom; 応援団 on the spinner disc and paper slips are tiny
 2d/menu/demo_bg_tut.screen	label	2d/menu/demo_bg_tut.NCGR_	yes	お試し版の配信 | 応援練習 | 応/援/団 | 応援	応/援/団 are rotated letters on the spinner disc; 応援 is the big red star crest behind it
 2d/menu/glry_bg_b.screen	sign	2d/menu/glry_bg_b.NCGR_ 2d/menu/glry_bg_b0.NCGR_ 2d/menu/record_bg_b.NCGR_	yes	応/援	crest; big star carved into the wood background
-2d/menu/glry_bg_b1.screen	sign	2d/menu/glry_bg_b1.NCGR_	yes	応/援	crest; big star carved into the wood background, partly covered by photos
-2d/menu/glry_bg_b2.screen	sign	2d/menu/glry_bg_b2.NCGR_	yes	応/援	crest; big star carved into the wood background, partly covered by photos
-2d/menu/glry_bg_b3.screen	sign	2d/menu/glry_bg_b3.NCGR_	yes	応/援	crest; big star carved into the wood background, 応 almost covered by photos
-2d/menu/glry_bg_b4.screen	sign	2d/menu/glry_bg_b4.NCGR_	yes	応/援	crest; big star carved into the wood background, 応 almost covered by photos
-2d/menu/glry_bg_b5.screen	sign	2d/menu/glry_bg_b5.NCGR_	yes	応/援	crest; big star carved into the wood background, 応 almost covered by photos
-2d/menu/glry_bg_b6.screen	sign	2d/menu/glry_bg_b6.NCGR_	yes	応/援	crest; big star carved into the wood background, only traces left between the photos
-2d/menu/glry_bg_b7.screen	sign	2d/menu/glry_bg_b7.NCGR_	yes	応/援	crest; big star carved into the wood background, only traces left between the photos
+2d/menu/glry_bg_b1.screen	sign	2d/menu/glry_bg_b1.NCGR_	no	応/援	crest; leftover: no program file or layout names it (the album loads glry_bg_b)
+2d/menu/glry_bg_b2.screen	sign	2d/menu/glry_bg_b2.NCGR_	no	応/援	crest; leftover: no program file or layout names it (the album loads glry_bg_b)
+2d/menu/glry_bg_b3.screen	sign	2d/menu/glry_bg_b3.NCGR_	no	応/援	crest; leftover: no program file or layout names it (the album loads glry_bg_b)
+2d/menu/glry_bg_b4.screen	sign	2d/menu/glry_bg_b4.NCGR_	no	応/援	crest; leftover: no program file or layout names it (the album loads glry_bg_b)
+2d/menu/glry_bg_b5.screen	sign	2d/menu/glry_bg_b5.NCGR_	no	応/援	crest; leftover: no program file or layout names it (the album loads glry_bg_b)
+2d/menu/glry_bg_b6.screen	sign	2d/menu/glry_bg_b6.NCGR_	no	応/援	crest; leftover: no program file or layout names it (the album loads glry_bg_b)
+2d/menu/glry_bg_b7.screen	sign	2d/menu/glry_bg_b7.NCGR_	no	応/援	crest; leftover: no program file or layout names it (the album loads glry_bg_b)
 2d/menu/glry_bg_b8.screen	sign	2d/menu/glry_bg_b8.NCGR_	yes	応/援	crest; big star carved into the wood background, only traces left between the photos
 2d/menu/glry_bg_t.screen	label	2d/menu/glry_bg_t.NCGR_	yes	応援アルバム | 項目を選んで下さい	header tab and message on paper
 2d/menu/glry_bg_t0.screen	label	2d/menu/glry_bg2_t0.NCGR_ 2d/menu/glry_bg_t0.NCGR_	yes	応援アルバム	header tab
@@ -549,7 +549,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/m05/ED_02/bg1_s.screen	bubble	2d/mv/m05/ED_02/bg1_s.NCGR_	yes	お客様/いかがでしょう？	vertical
 2d/mv/m05/ED_02/bg2_s.screen	sfx	2d/mv/m05/ED_02/bg2_s.NCGR_	yes	ゴン	vertical
 2d/mv/m05/ED_03/bg1_s.screen	sfx	2d/mv/m05/ED_03/bg1_s.NCGR_	yes	シャッ	red, tilted
-2d/mv/m05/ED_04_A/obj_m.cells	unclear	2d/mv/m05/ED_04_A/obj_s.NCGR_	yes	?	26x32 white bubble edge with cut-off black bits at the left border, may be a sliver of a speech bubble (main-screen half of ED_04_A)
+2d/mv/m05/ED_04_A/obj_m.cells	unclear	2d/mv/m05/ED_04_A/obj_s.NCGR_	no	?	leftover: no shot names these cells. 26x32 white bubble edge with cut-off black bits at the left border, may be a sliver of a speech bubble (main-screen half of ED_04_A)
 2d/mv/m05/ED_04_A/obj_s.cells	bubble	2d/mv/m05/ED_04_A/obj_s.NCGR_	yes	もちろん、全部/いただくわ！	vertical; round bubble cut off at the right edge
 2d/mv/m05/ED_04_B/obj_s.cells	bubble	2d/mv/m05/ED_04_B/obj_s.NCGR_	yes	もちろん、全部/いただくよ！	vertical; round bubble cut off at the right edge
 2d/mv/m05/ED_04_E/bg2_s.screen	bubble	2d/mv/m05/ED_04_E/bg2_s.NCGR_	yes	今回は/引き分けね・・・	vertical
@@ -717,11 +717,11 @@ id	kind	tiles	used	jp	notes
 2d/mv/rnk/LV_00/bg0_s.screen	label	2d/mv/rnk/LV_00/bg0_s.NCGR_	yes	格付アップ	slanted heading on a red band at the bottom
 2d/mv/rnk/LV_00/bg10_m.screen	label	2d/mv/rnk/LV_00/bg10_m.NCGR_	yes	おめでとうございます!/あなたは「極限の格付」を/手に入れました!/燃えろ! 熱血リズム魂!	slanted; 「極限の格付」 red and larger; over paper with crest watermark
 2d/mv/rnk/LV_00/bg1_m.screen	label	2d/mv/rnk/LV_00/bg1_m.NCGR_	yes	次の格付に昇格するために/必要な得点は/あと　　　点です	slanted; over paper with crest watermark; gap for the point number
-2d/mv/rnk/LV_00/bg2_m.screen	label	2d/mv/rnk/LV_00/bg2_m.NCGR_	yes	次の格付に昇格するために/必要な得点は/あと　　　点です | おまけモードが/プレイ可能になりました!	slanted; over paper with crest watermark; gap for the point number
+2d/mv/rnk/LV_00/bg2_m.screen	label	2d/mv/rnk/LV_00/bg2_m.NCGR_	no	次の格付に昇格するために/必要な得点は/あと　　　点です | おまけモードが/プレイ可能になりました!	leftover: no shot names it, and the album's bg%d_m starts at 5
 2d/mv/rnk/LV_00/bg3_m.screen	label	2d/mv/rnk/LV_00/bg3_m.NCGR_	yes	次の格付に昇格するために/必要な得点は/あと　　　点です | Hiddenモードが/プレイ可能になりました!	slanted; over paper with crest watermark; gap for the point number
 2d/mv/rnk/LV_00/bg4_m.screen	label	2d/mv/rnk/LV_00/bg4_m.NCGR_	yes	次の格付に昇格するために/必要な得点は/あと　　　点です | 応援アルバムに/思い出が追加されました!	slanted; over paper with crest watermark; gap for the point number
 2d/mv/rnk/LV_00/bg7_s.screen	sign	2d/mv/rnk/LV_00/bg7_s.NCGR_	yes	応援	crest; large star on the red flag, tilted, partly covered; the blue flag has a Latin monogram
-2d/mv/rnk/LV_00/bg9-1_s.screen	unclear	2d/mv/rnk/LV_00/bg9-1_s.NCGR_	no	?	wrong palette (group picture under the cherry trees); no lettering recognised, but a bottle label could hide some
+2d/mv/rnk/LV_00/bg9-1_s.screen	unclear	2d/mv/rnk/LV_00/bg9-1_s.NCGR_	yes	?	lower half of the reward picture of the highest rank (shot rnk/LV_11, looked at in the game): no lettering, nothing to redraw
 2d/mv/rnk/LV_00/obj_s.cells	label	2d/mv/rnk/LV_00/obj_s.NCGR_	yes	？？？ | かけだし団員 | 半人前 | 期待のルーキー | 盛り上げ上手 | 一丁前 | 精鋭団員 | 頼れるリーダー | 我が街の誇り | エールの鬼 | 根性の伝道師 | 救世主 | 気合神 | 本格リズム馬鹿	vertical; rank plates, one brush-lettered rank per sprite, beige plate with pink frame
 2d/mv/s00/KNA_01/bg10_s.screen	bubble	2d/mv/s00/KNA_01/bg10_s.NCGR_	yes	助けを求めている/人に対し	tutorial
 2d/mv/s00/KNA_01/bg11_s.screen	bubble	2d/mv/s00/KNA_01/bg11_s.NCGR_	yes	流れる音楽の/リズムに合わせて	tutorial; リズムに合わせて in blue
@@ -1002,7 +1002,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s02/OP_05_06/bg1_m.screen	sfx	2d/mv/s02/OP_05_06/bg1_m.NCGR_	yes	おうえんだぁん	yellow-red brush lettering over a detailed picture, with music notes
 2d/mv/s02/OP_05_06/bg1_s.screen	bubble	2d/mv/s02/OP_05_06/bg1_s.NCGR_	yes	ゆりあ！/力を合わせて/頑張ろう!!	vertical; inside a slanted panel; name: ゆりあ
 2d/mv/s02/OP_05_06/bg2_m.screen	bubble	2d/mv/s02/OP_05_06/bg2_m.NCGR_	yes	ところで/他の部員は？ | じゃあ/部費も・・・？ | いない!!	vertical
-2d/mv/s02/OP_05_06/bg2_m1.screen	bubble	2d/mv/s02/OP_05_06/bg2_m.NCGR_	yes	いない!!	vertical
+2d/mv/s02/OP_05_06/bg2_m1.screen	bubble	2d/mv/s02/OP_05_06/bg2_m.NCGR_	no	いない!!	leftover map: no shot names bg2_m1
 2d/mv/s02/OP_05_06/bg2_m2.screen	bubble	2d/mv/s02/OP_05_06/bg2_m.NCGR_	yes	ところで/他の部員は？	vertical
 2d/mv/s02/OP_05_06/bg2_m3.screen	bubble	2d/mv/s02/OP_05_06/bg2_m.NCGR_	yes	ところで/他の部員は？ | いない!!	vertical
 2d/mv/s02/OP_05_06/obj_m.cells	bubble	2d/mv/s02/OP_05_06/obj_m.NCGR_	yes	ということは？ | 当然無い!! | おぅ	vertical; おぅ is large and tilted
@@ -1146,7 +1146,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s04/ED_06_B/bg2_s.screen	bubble	2d/mv/s04/ED_06_B/bg2_s.NCGR_	yes	勝ち越し/ダー――!!	vertical
 2d/mv/s04/ED_06_B/bg3_s.screen	bubble	2d/mv/s04/ED_06_B/bg3_s.NCGR_	yes	なんとか	vertical
 2d/mv/s04/ED_06_B/obj_s.cells	sfx	2d/mv/s04/ED_06_B/obj_s.NCGR_	yes	ホッ	vertical; small hand lettering
-2d/mv/s04/ED_06_B/obl_s.cells	unclear	2d/mv/s04/ED_06_B/obj_s.NCGR_	yes	?	scrambled pieces of black hand lettering with white outline; same scene (s04/ED_06_B) as ホッ in 2745, probably the same word with wrong sprite tiles
+2d/mv/s04/ED_06_B/obl_s.cells	unclear	2d/mv/s04/ED_06_B/obj_s.NCGR_	no	?	leftover cells whose own tiles are not on the cartridge; no script names them (insert.py, FALSE_PAIRS)
 2d/mv/s04/ED_06_G/bg2_s.screen	bubble	2d/mv/s04/ED_06_G/bg2_s.NCGR_	yes	奇跡の	vertical
 2d/mv/s04/ED_06_G/bg3_s.screen	bubble	2d/mv/s04/ED_06_G/bg3_s.NCGR_	yes	優勝だー/――!!	vertical
 2d/mv/s04/ED_06_S/obj_s.cells	bubble	2d/mv/s04/ED_06_S/obj_s.NCGR_	yes	優勝だー/――!! | 全勝で	vertical; 全勝で comes first in the sentence
@@ -1969,7 +1969,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s12/ED_06/bg1_s.screen	sfx	2d/mv/s12/ED_06/bg1_s.NCGR_	no	ワァー!	red, rising to the right
 2d/mv/s12/ED_07/bg6_s.screen	bubble	2d/mv/s12/ED_07/bg6_s.NCGR_	yes	リナ姉、/二人で取った/メダルだよ!	vertical lettering without a bubble, white outline
 2d/mv/s12/ED_07/obj_s.cells	bubble	2d/mv/s12/ED_07/obj_s.NCGR_	yes	だから…	vertical lettering without a bubble, white outline
-2d/mv/s12/ED_08_S/bg4_s.screen	bubble	2d/mv/s12/ED_08_S/bg4_s.NCGR_	yes	いつまでも/一緒だよ	vertical lettering without a bubble, white outline
+2d/mv/s12/ED_08_S/bg4_s.screen	bubble	2d/mv/s12/ED_08_S/bg4_s.NCGR_	no	いつまでも/一緒だよ	never shown: its layer stays off in both shots that name it (s12/ED_08_B, s12/ED_08_G)
 2d/mv/s12/IN_01/bg3_s.screen	label	2d/mv/s12/IN_01/bg3_s.NCGR_	yes	跳べ!/ふたりの想い、/今ひとつに!!	stage title caption, white
 2d/mv/s12/IN_01/obj_s.cells	bubble	2d/mv/s12/IN_01/obj_s.NCGR_	yes	マナ!	vertical
 2d/mv/s12/IN_02/obj_s.cells	bubble	2d/mv/s12/IN_02/obj_s.NCGR_	yes	これ	vertical
@@ -2123,7 +2123,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s13/OP_03_04/obj_m.cells	bubble	2d/mv/s13/OP_03_04/obj_m.NCGR_	yes	命より/大事な/工場がっ!! | 今こそ「あれ」を!	first vertical, second horizontal; two bubbles
 2d/mv/s13/OP_03_04/obj_s.cells	bubble	2d/mv/s13/OP_03_04/obj_s.NCGR_	yes	ニャー!! | ニャー? | ニャラゴン!! | ニャー! | このままでは/……	separate sprites; ニャー? and the last bubble vertical; the second ニャー! is a coloured sfx
 2d/mv/s13/OP_05_06/bg0_m.screen	bubble	2d/mv/s13/OP_05_06/bg0_m.NCGR_	yes	ボクらが作った/富士1号!!! | 富1士	horizontal bubble at the top right; 富1士 is the robot's chest mark (1 with a Mt Fuji logo in a circle), tilted
-2d/mv/s13/OP_05_06/bg1_m.screen	bubble	2d/mv/s13/OP_05_06/bg0_m.NCGR_	yes	ボクらが作った/富士1号!!!	same scene as 4684 with scrambled tiles; robot chest mark not readable here
+2d/mv/s13/OP_05_06/bg1_m.screen	bubble	2d/mv/s13/OP_05_06/bg0_m.NCGR_	no	ボクらが作った/富士1号!!!	never shown: the layer is off until map and tiles have both changed (insert.py, FALSE_PAIRS); with its own tiles bg1_m has no Japanese
 2d/mv/s13/OP_05_06/bg2_s.screen	sign	2d/mv/s13/OP_05_06/bg2_s.NCGR_	yes	富1士	robot chest mark, tilted, cut into a panel
 2d/mv/s13/OP_05_06/obj_m.cells	sfx	2d/mv/s13/OP_05_06/obj_m.NCGR_	yes	ドゴーン	coloured
 2d/mv/s13/OP_05_06/obj_s.cells	bubble	2d/mv/s13/OP_05_06/obj_s.NCGR_	yes	すばらしい/頭脳! | 切れのある/動き! | 強靭な/ボディ!	vertical; three bubbles
@@ -2551,8 +2551,8 @@ id	kind	tiles	used	jp	notes
 2d/mv/sb02/KNC_03_GD/obj_s.cells	bubble	2d/mv/sb02/KNC_03_GD/obj_s.NCGR_	yes	クツクレ! | うほ!/銭まで/デカイがな	vertical; sprites
 2d/mv/sb02/KNC_04/bg2_s.screen	bubble	2d/mv/sb02/KNC_04/bg2_s.NCGR_	yes	在庫がまだまだ/あるでぇ!	vertical
 2d/mv/sb02/OP_01_02/bg0_m.screen	sfx	2d/mv/sb02/OP_01_02/bg0_m.NCGR_	yes	ワナワナ	small, tilted, inside a colour comic panel
-2d/mv/sb02/OP_01_02/bg0_ma.screen	sfx	2d/mv/sb02/OP_01_02/bg0_m.NCGR_	yes	ワナワナ	small, tilted, inside a panel in partly wrong colours
-2d/mv/sb02/OP_01_02/bg0_mb.screen	sfx	2d/mv/sb02/OP_01_02/bg0_m.NCGR_	yes	ワナワナ	the panel of 6092 in partly wrong colours
+2d/mv/sb02/OP_01_02/bg0_ma.screen	sfx	2d/mv/sb02/OP_01_02/bg0_m.NCGR_	no	ワナワナ	leftover map: no shot names it (the shot uses bg0_m)
+2d/mv/sb02/OP_01_02/bg0_mb.screen	sfx	2d/mv/sb02/OP_01_02/bg0_m.NCGR_	no	ワナワナ	leftover map as bg0_ma: no shot names it (the shot uses bg0_m)
 2d/mv/sb02/OP_01_02/bg0_s.screen	label	2d/mv/sb02/OP_01_02/bg0_s.NCGR_	yes	靴問屋/財古商会 | くつの財	vertical caption in a white box over a detailed background; small red shop sign くつの財古 half hidden by the box
 2d/mv/sb02/OP_01_02/bg1_m.screen	sfx	2d/mv/sb02/OP_01_02/bg1_m.NCGR_	yes	落ちつけ!	vertical, white outline, over a detailed colour panel
 2d/mv/sb02/OP_01_02/bg2_m.screen	sfx	2d/mv/sb02/OP_01_02/bg2_m.NCGR_	yes	ワナワナ	small, tilted, inside a colour panel
@@ -2719,7 +2719,7 @@ id	kind	tiles	used	jp	notes
 3d/mdl/CHRSIDE030/KA2	sign	3d/mdl/CHRSIDE030.nsbmd_:KA2	yes	応援	crest on the skirt, 3D dancer
 3d/mdl/map/3Dmap/OS01	sign	3d/mdl/map/3Dmap.nsbmd_:OS01	yes	花田金物店	shop sign, 32x32 texture of the 3D stage map; read with help from the same sign in the 2D pictures
 3d/mdl/map/3Dmap/OS10	sign	3d/mdl/map/3Dmap.nsbmd_:OS10	yes	モリヤマ	shop sign, 32x32 texture of the 3D stage map
-3d/mdl/map/sos_model/OSU	label	3d/mdl/map/sos_model.nsbmd_:OSU	yes	押忍	64x64 texture inside a 3D model (stage map balloon), 16 colours
+3d/mdl/map/sos_model/OSU	label	3d/mdl/map/sos_model.nsbmd_:OSU	no	押忍	64x64 texture inside a 3D model (stage map balloon), 16 colours; no animation of the map's people shows it (card_OS01 and card_ok watched frame by frame)
 3d/mdl/map/sos_model/sos_flag	sign	3d/mdl/map/sos_model.nsbmd_:sos_flag 3d/mdl/map/sos_model_last.nsbmd_:sos_flag	yes	応援	crest on the red flag of the 3D stage map, 64x64
 3d/menu/abort_msg.tex	system	3d/menu/abort_msg.ntft_	yes	リプレイデータを上書きしますか? | リプレイデータを受信中/カードを抜いたり/電源を切ったりしないでください | リプレイデータが壊れています | リプレイデータを削除しますか? | リプレイデータを削除しました	dark with outline, one below the other
 3d/menu/demo_btn.tex	label	3d/menu/demo_btn.ntft_	yes	ステージの/お試し版 | 応援練習	two round buttons, each twice (normal and pressed); slanted lettering over the picture
@@ -2764,7 +2764,7 @@ id	kind	tiles	used	jp	notes
 3d/menu/option_btn.tex	label	3d/menu/option_btn.ntft_	yes	応援の/記録 | 設定 | 格付 | お試し版の/配信 | リプレイ/データ | 応援/アルバム	six round option buttons, slanted lettering over the picture
 3d/menu/rank_plate01.tex	label	3d/menu/rank_plate01.ntft_	yes	かけだし団員 | 半人前 | 期待のルーキー | 盛り上げ上手 | 一丁前 | 精鋭団員 | 頼れるリーダー	rank names, brush lettering on wooden plates
 3d/menu/rank_plate02.tex	label	3d/menu/rank_plate02.ntft_	yes	我が街の誇り | エールの鬼 | 根性の伝道師 | 救世主 | 気合神 | 本格リズム馬鹿	rank names, brush lettering on wooden plates
-3d/menu/rank_plate03.tex	label	3d/menu/rank_plate03.ntft_	yes	本格リズム馬鹿	rank name, brush lettering on a wooden plate
+3d/menu/rank_plate03.tex	label	3d/menu/rank_plate03.ntft_	no	本格リズム馬鹿	leftover: the rank screen loads plate rank*2/13+1, which is 1 or 2 for ranks 0-12; rank_plate02 has this name too
 3d/menu/replay_menu2.tex	label	3d/menu/replay_menu2.ntft_	yes	配信	small button, three animation frames
 3d/menu/replay_mgr1.tex	label	3d/menu/replay_mgr1.ntft_	yes	全力少年 | リルラ リルハ | 贈る言葉 | POP STAR | Go my way | ジュリアに傷心 | VISTA | 少年ハート | 気分上々↑↑ | バンビーナ | BANG!BANG!バカンス! | Believe | 族 | ミュージック・アワー | COUNTDOWN | 世界はそれを愛と呼ぶんだぜ | MONKEY MAGIC | GLAMOROUS SKY | サムライブルー | データがありません	song titles, the whole list twice (blue and green rows); データがありません twice, dark on the empty blue and green plates
 3d/menu/replay_mgr2.tex	label	3d/menu/replay_mgr2.ntft_	yes	華麗 | 激烈 | 果敢 | 気軽 | 削除 | 受信 | 配信 | 再生 | 保存 | 対戦	difficulty tags dark on red; every button twice (normal and pressed, pale); 対戦 three times; other icons and digits 1-20 around them
@@ -2783,7 +2783,7 @@ id	kind	tiles	used	jp	notes
 3d/start_s.tex	label	3d/start_s.ntft_	no	タッチでスタート	white on a red bar, thin plain font
 3d/text_mawase.tex	label	3d/text_mawase.ntft_	yes	回せ!	spinner prompt, light blue on dark blue
 3d/touch_s.tex	label	3d/touch_s.ntft_	yes	スキップ	tiny red lettering above an arrow, in two sizes
-3d/tut_nextbg.tex	system	3d/tut_nextbg.ntft_	yes	次の心得に進むには/ボタンをタッチしてください	white, over a darkened tutorial background
+3d/tut_nextbg.tex	system	3d/tut_nextbg.ntft_	no	次の心得に進むには/ボタンをタッチしてください	white, over a darkened tutorial background; its name is in overlay 0 but no code points to it
 3d/tut_nextbtn.tex	label	3d/tut_nextbtn.ntft_	no	次へ	button, twice (red and pale)
 3d/tut_norm.tex	label	3d/tut_norm.ntft_	yes	2回成功でクリア! | 3回成功でクリア!	red on black, squashed to half height
 nested/trial/2d/mv/misc/end/bg0_m.screen	label	rom/trial.srl:2d/mv/misc/end/bg0_m.NCGR_	yes	燃えろ!/熱血リズム魂 | 押忍!闘え!応援団2 | お試し頂きありがとうございます!/この続きは製品版でお楽しみ下さい! | つづく	trial version end screen; logo in brush lettering; text over detailed art

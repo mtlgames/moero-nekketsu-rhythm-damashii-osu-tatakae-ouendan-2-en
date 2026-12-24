@@ -1,7 +1,8 @@
 """check.py: the repo's one-command check (tests + lint). The pre-commit hook runs it; exit non-zero fails the commit.
 
-Runs every file of tests/ in a pytest of its own, three at a time (tests that need the ROM skip when rom/ is absent).
-Keep it under a minute."""
+Runs every file of tests/ in a pytest of its own, two at a time (tests that need the ROM skip when rom/ is absent). Not
+more: the long ones start ten processes each, and with three of them Windows ran out of memory (MemoryError, or OSError 22
+on reading a small file) while other projects ran emulators. Keep it under two minutes."""
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -21,10 +22,10 @@ def main():
     if any((ROOT / "rom").glob("*.nds")) and not (data / "data/2d").is_dir():
         import nitro
         nitro.unpack(data)  # once, before several test files want it
-    # The two long ones first.
-    tests = sorted((ROOT / "tests").glob("test_*.py"), key=lambda p: (p.stem not in ("test_identity", "test_extract"), p.name))
+    long = ("test_identity", "test_extract", "test_insert")  # first
+    tests = sorted((ROOT / "tests").glob("test_*.py"), key=lambda p: (p.stem not in long, p.name))
     failed = []
-    with ThreadPoolExecutor(3) as pool:
+    with ThreadPoolExecutor(2) as pool:
         for test, done in zip(tests, pool.map(run, tests)):
             print(f"{test.name}: {done.stdout.strip().splitlines()[-1] if done.returncode == 0 else done.stdout}", flush=True)
             if done.returncode:
