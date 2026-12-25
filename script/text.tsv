@@ -83,16 +83,16 @@ id	scene	shot	jp	en
 2d/mv/s01/OP_01_02/bg3_s.screen	s01	s01/OP_01_02 303-312	ポイ | 不採用	TOSS | REJECTED
 2d/mv/s01/OP_01_02/bg4_s.screen	s01	s01/OP_01_02 312-321	不採用	REJECTED
 2d/mv/s01/OP_01_02/bg5_s.screen	s01	s01/OP_01_02 711-1230	ハッ	GASP
-2d/mv/s01/OP_01_02/bg0_m.screen	s01	s01/OP_01_02 801-1230	キャハハ | ウハハ | ナハー | うま?	KYAHAHA | UHAHA | NYAHAA | ~
+2d/mv/s01/OP_01_02/bg0_m.screen	s01	s01/OP_01_02 801-1230	キャハハ | ウハハ | ナハー | うま?	KYAHAHA | UHAHA | NYAHAA | RACES
 2d/mv/s01/OP_01_02/obj_m.cells	s01	s01/OP_01_02 801-1230	ガーン	SHOCK!
 2d/mv/s01/OP_03_04/bg0_s.screen	s01	s01/OP_03_04 0-1191	エントリー/シート | 5?レース/3-6/3-5	Application Form | RACE 5 3-6 3-5
 2d/mv/s01/OP_03_04/bg1_s.screen	s01	s01/OP_03_04 90-1191	会社案内 | ?ャガイモ/ネギ	Brochure | POTATOES LEEKS
 2d/mv/s01/OP_03_04/bg2_s.screen	s01	s01/OP_03_04 165-1191	履歴書 | 履歴書	Resume | ~
 2d/mv/s01/OP_03_04/obj_s.cells	s01	s01/OP_03_04 318-324	それ今日の/入社試験で/必要なんだぞ！ | こらーー/なんて事して/くれるんだ！	I need those for my job exam today! | HEEEY!! What have you done!?
-2d/mv/s01/OP_03_04/bg0_m.screen	s01	s01/OP_03_04 654-1191	うま?	
+2d/mv/s01/OP_03_04/bg0_m.screen	s01	s01/OP_03_04 654-1191	うま?	RACES
 2d/mv/s01/OP_03_04/obj_m.cells	s01	s01/OP_03_04 738-1191	ん？	Huh?
-2d/mv/s01/OP_03_04/bg1_m.screen	s01	s01/OP_03_04 825-1191	もう後がない/んだよー!! | もう99社も/落ちて今日が/最後の1社！ | 不採用 | 不採用 | 残念 | ダメ	This is my last chance!! | 99 firms turned me down! Today's the last one! | REJECTED | REJECTED | SORRY | NO GOOD
-2d/mv/s01/OP_05_06/bg0_s.screen	s01	s01/OP_05_06 0-864	ゴミかと/思ったぜー | なんでぇ | ナハー | うま?	We thought it was trash! | Sheesh | NYAHAA | ~
+2d/mv/s01/OP_03_04/bg1_m.screen	s01	s01/OP_03_04 825-1191	もう後がない/んだよー!! | もう99社も/落ちて今日が/最後の1社！ | 不採用 | 不採用 | 残念 | ダメ | ダメ	This is my last chance!! | 99 firms turned me down! Today's the last one! | REJECTED | REJECTED | SORRY | NO GOOD | NO
+2d/mv/s01/OP_05_06/bg0_s.screen	s01	s01/OP_05_06 0-864	ゴミかと/思ったぜー | なんでぇ | ナハー | うま?	We thought it was trash! | Sheesh | NYAHAA | RACES
 2d/mv/s01/OP_05_06/obj_s.cells	s01	s01/OP_05_06 0-864	ギャハハハ	GYAHAHAHA
 2d/mv/s01/OP_05_06/bg1_s.screen	s01	s01/OP_05_06 111-864	お前ら… | フル | フル	You people... | TREMBLE | TREMBLE
 2d/mv/s01/OP_05_06/bg0_m.screen	s01	s01/OP_05_06 327-417	お	O...
@@ -131,7 +131,7 @@ id	scene	shot	jp	en
 2d/mv/s01/KNB_02/bg1_s.screen	s01	s01/KNB_02 3-6	サイフ/忘れた・・・	I forgot my wallet...
 2d/mv/s01/KNB_03/obj_s.cells	s01	s01/KNB_03 0-225	ハッ	GASP
 2d/mv/s01/KNB_03/bg2_s.screen	s01	s01/KNB_03 60-225	母より	From Mom
-2d/mv/s01/KNB_04/obj_s.cells	s01	s01/KNB_04 3-6	ダッシュだ！ | 剛、ちょっと/待って！ | ゴン | ゴン	Gotta dash! | Tsuyoshi, wait a second! | BONK | BONK
+2d/mv/s01/KNB_04/obj_s.cells	s01	s01/KNB_04 3-6	ダッシュだ！ | 剛、ちょっと/待って！ | ゴソ | ゴソ	Gotta dash! | Tsuyoshi, wait a second! | RUSTLE | RUSTLE
 2d/mv/s01/KNB_05/bg1_s.screen	s01	s01/KNB_05 0-87	母より	From Mom
 2d/mv/s01/KNB_05/bg2_s.screen	s01	s01/KNB_05 0-87	後で/読みなさい	Read this later
 2d/mv/s01/KNB_06_BD/bg1_s.screen	s01	s01/KNB_06_BD 0-186	ジャガイモ/ニンジン/ブタ肉/買ってきて。/お金は出しといて！/母より	Potatoes, carrots, pork. Go buy them. You pay for now! From Mom
@@ -220,7 +220,7 @@ id	scene	shot	jp	en
 2d/mv/s02/IN_06/bg2_s.screen	s02	s02/IN_06 0-213	ウオオオオオオ	UOOOOOOH!
 2d/mv/s02/KNA_01/bg0_s.screen	s02	s02/KNA_01 0-210	ぞろ | ぞろ	SHUFFLE | SHUFFLE
 2d/mv/s02/KNA_01/bg2_s.screen	s02	s02/KNA_01 18-210	部長、こんなに/希望者がっ♡	President, look how many want to join!
-2d/mv/s02/KNA_02/bg2_s.screen	s02	s02/KNA_02 9-192	でかしたっ!!	Splendidly done!!
+2d/mv/s02/KNA_02/bg2_s.screen	s02	s02/KNA_02 9-192	でかしたっ!!	Well done!!
 2d/mv/s02/KNA_02/bg1_s.screen	s02	s02/KNA_02 36-192	せーの！	Ready, and...
 2d/mv/s02/KNA_03/obj_s.cells	s02	s02/KNA_03 0-150	ハイィ	SIIING!
 2d/mv/s02/KNA_04_BD/bg1_s.screen	s02	s02/KNA_04_BD 0-249	ボヘェ〜	BLEEEGH
@@ -441,7 +441,7 @@ id	scene	shot	jp	en
 2d/mv/s04/KNA_06_GD/obj_s.cells	s04	s04/KNA_06_GD 0-210	シュバ | ドン！	SWISH | BAM!
 2d/mv/s04/KNA_07_BD/obj_s.cells	s04	s04/KNA_07_BD 0-210	兄ちゃんの | のろまー!! | ワシの/部屋が…	Big bro!! | SLOWPOKE!! | My stable...
 2d/mv/s04/KNA_07_GD/obj_s.cells	s04	s04/KNA_07_GD 0-210	目にも/とまらぬ/ツッパリ/だー!!	Palm thrusts too fast for the eye to follow!!
-2d/mv/s04/IN_04_n/bg2_s.screen	s04	s04/KNA_08 0-237	粘りが/たりない・・・	I'm not sticky enough...
+2d/mv/s04/IN_04_n/bg2_s.screen	s04	s04/KNA_08 0-237	粘りが/たりない・・・	I need more sticking power...
 2d/mv/s04/KNB_01/bg1_s.screen	s04	s04/KNB_01 0-159	マッチョ系/ムキムキ錦 | 四日目	The muscle man, Mukimukinishiki | Day 4
 2d/mv/s04/KNB_02/bg2_s.screen	s04	s04/KNB_02 0-231	ムキムキ錦 VS 海老山	Mukimukinishiki VS Ebiyama
 2d/mv/s04/KNB_03/obj_s.cells	s04	s04/KNB_03 0-210	ねば〜〜〜!!	STICKYYY!!
@@ -450,7 +450,7 @@ id	scene	shot	jp	en
 2d/mv/s04/KNB_05_BD/obj_s.cells	s04	s04/KNB_05_BD 0-180	ねばー | ドン！	STICKYY | BAM!
 2d/mv/s04/KNB_05_GD/bg0_s.screen	s04	s04/KNB_05_GD 0-180	ワー	YAAAY
 2d/mv/s04/KNB_05_GD/bg2_s.screen	s04	s04/KNB_05_GD 0-180	ねばぁ	STICKYY
-2d/mv/s04/KNB_06_BD/bg1_s.screen	s04	s04/KNB_06_BD 0-219	さてと… | 転職/MAGAZINE	Right, then... | New Job Magazine
+2d/mv/s04/KNB_06_BD/bg1_s.screen	s04	s04/KNB_06_BD 0-219	さてと… | 転職	Right, then... | New Job
 2d/mv/s04/KNB_06_BD/obj_s.cells	s04	s04/KNB_06_BD 0-219	兄ちゃんの | 根性なしー	Big bro!! | WIMP!!
 2d/mv/s04/KNB_06_GD/bg2_s.screen	s04	s04/KNB_06_GD 0-219	海老山、/土俵際で/すごい粘り/だー!!	Ebiyama sticks it out at the ring's edge!!
 2d/mv/s04/KNC_01/bg1_s.screen	s04	s04/KNC_01 0-159	パワー系/出過ノ杉 | 九日目	The powerhouse, Desuginosugi | Day 9
@@ -492,8 +492,8 @@ id	scene	shot	jp	en
 2d/mv/s04/ED_06_B/bg2_s.screen	s04	s04/ED_06_B 42-45	勝ち越し/ダー――!!	...a winning record!!
 2d/mv/s04/ED_06_B/obj_s.cells	s04	s04/ED_06_B 87-276	ホッ	PHEW
 2d/mv/s04/ED_06_G/bg2_s.screen	s04	s04/ED_06_G 0-3	奇跡の	The miracle...
-2d/mv/s04/ED_06_G/bg3_s.screen	s04	s04/ED_06_G 42-45	優勝だー/――!!	...CHAMPION!!
-2d/mv/s04/ED_06_S/obj_s.cells	s04	s04/ED_06_S 0-3	優勝だー/――!! | 全勝で	...CHAMPION!! | The undefeated...
+2d/mv/s04/ED_06_G/bg3_s.screen	s04	s04/ED_06_G 42-45	優勝だー/――!!	... CHAMPION!!
+2d/mv/s04/ED_06_S/obj_s.cells	s04	s04/ED_06_S 0-3	優勝だー/――!! | 全勝で	... CHAMPION!! | The undefeated...
 2d/mv/s04/ED_07_B/obj_s.cells	s04	s04/ED_07_B 0-480	来場所は/もっと | がんばり/ます！ | ホッ	Next tournament, I'll try... | ...even harder! | PHEW
 2d/mv/s04/ED_07_G/obj_s.cells	s04	s04/ED_07_G 3-6	ごっつぁん/です!!	Much obliged!!
 2d/mv/s04/ED_07_S/bg2_s.screen	s04	s04/ED_07_S 0-309	ごっつぁ/んです！	Much obliged!
@@ -528,7 +528,7 @@ id	scene	shot	jp	en
 2d/mv/s05/IN_08/bg2_s.screen	s05	s05/IN_08 0-228	ゴオオォォォ	FWOOOSH
 2d/mv/s05/KNA_01/bg4_s.screen	s05	s05/KNA_01 21-24	はああああ	HAAAAAH!
 2d/mv/s05/KNA_02_BD/obj_s.cells	s05	s05/KNA_02_BD 30-33	アダァ | ホゲエッ | イデェ	OWWW! | GWEH! | YOWCH!
-2d/mv/s05/KNA_02_GD/obj_s.cells	s05	s05/KNA_02_GD 9-225	ドゴッ | ボスッ | バキッ | シャァ!! | フンッ | ワタッ	WHACK | THUD | CRACK | SHAAA!! | HMPH! | WATAH!
+2d/mv/s05/KNA_02_GD/obj_s.cells	s05	s05/KNA_02_GD 9-225	ドゴッ | ボスッ | バキッ | シャァ!! | フンッ | ワタッ	WHACK | THUD | CRACK | SHAAA!! | HAH! | WATAH!
 2d/mv/s05/KNA_03_BD/bg3_s.screen	s05	s05/KNA_03_BD 0-333	ウシシ	MOO HOO HOO
 2d/mv/s05/KNA_03_BD/obj_s.cells	s05	s05/KNA_03_BD 0-333	ズガガガガ | ちょっ / あぶっ / やめっ | バカな / おばちゃん達ね	RATATATAT | Hey! Watch it! Stop! | Silly old biddies!
 2d/mv/s05/KNA_03_GD/obj_s.cells	s05	s05/KNA_03_GD 27-33	サンライズギャルズ / 見参よ♥ | くっ～～	The Sunrise Gals have arrived! | NNNGH!
@@ -560,9 +560,9 @@ id	scene	shot	jp	en
 2d/mv/s05/KNC_03_GD/bg2_s.screen	s05	s05/KNC_03_GD 0-66	女神・・・	Goddesses...
 2d/mv/s05/KNC_03_GD/obj_s.cells	s05	s05/KNC_03_GD 0-66	う / うつくしぃ・・・	S-so beautiful...
 2d/mv/s05/KNC_03_GD/bg3_s.screen	s05	s05/KNC_03_GD 66-228	パタ	FLOP
-2d/mv/s05/KNC_04_BD/bg1_s.screen	s05	s05/KNC_04_BD 0-279	やりすぎた	We overdid it...
+2d/mv/s05/KNC_04_BD/bg1_s.screen	s05	s05/KNC_04_BD 0-279	やりすぎた	We went too far...
 2d/mv/s05/KNC_04_BD/obj_s.cells	s05	s05/KNC_04_BD 3-9	キャー!! / ＪＩＮ２までぇぇ	EEEEE!! Not JIN2 TOOOO!
-2d/mv/s05/KNC_04_GD/obj_s.cells	s05	s05/KNC_04_GD 9-279	まだまだね♥ | くっ～～	Lots left to learn! | NNNGH!
+2d/mv/s05/KNC_04_GD/obj_s.cells	s05	s05/KNC_04_GD 9-279	まだまだね♥ | くっ～～	Not even close! | NNNGH!
 2d/mv/s05/KNC_05/bg1_s.screen	s05	s05/KNC_05 18-21	モウ / 許さないわよ！	You MOO-rons won't get away with this!
 2d/mv/s05/PLC_GK/obj_s.cells	s05	s05/PLA_GK 0-12	ドゴッ | バキッ | ドガッ	WHACK | CRACK | WHAM
 2d/mv/s05/PLC_KT/obj_s.cells	s05	s05/PLA_KT 27-51	ぐぐぐ | ぐぐっ	Nnnngh... | Nnngh...
@@ -635,14 +635,14 @@ id	scene	shot	jp	en
 2d/mv/s06/KNA_04_GD/obj_s.cells	s06	s06/KNA_04_GD 0-252	当然 / です | この先生は / 本物の名医 / だべー!!	But of course. | This here doc's the real deal!!
 2d/mv/s06/KNB_03_GD/bg0_s.screen	s06	s06/KNA_04_GD 0-252	フッ	HEH
 2d/mv/s06/KNA_05/bg1_s.screen	s06	s06/KNA_05 0-195	ハァー | うちのゴサクが / 元気ねーだべ	SIGH | My Gosaku ain't got no pep!
-2d/mv/s06/KNA_06/bg3_s.screen	s06	s06/KNA_06 0-204	元気に / しましょう!! | わかりました	Let's pep him up!! | Understood.
+2d/mv/s06/KNA_06/bg3_s.screen	s06	s06/KNA_06 0-204	元気に / しましょう!! | わかりました	Let's pep him up!! | Very well.
 2d/mv/s06/KNB_02_BD/obj_s.cells	s06	s06/KNB_02_BD 0-24	それが・・・ | 元気に / なり過ぎ / まして・・・ | ブルル	Well, you see... | ...he has a bit too much pep now... | SNORT
 2d/mv/s06/KNB_02_GD/obj_s.cells	s06	s06/KNB_02_GD 0-24	ほら・・・ | とっても元気に / なりましたよ！ | ムッフー | おー！	There, you see... | ...he's just bursting with pep! | SNOOORT! | Whoa!
 2d/mv/s06/KNB_03_BD/bg1_s.screen	s06	s06/KNB_03_BD 9-261	ヒュー	WHOOSH
 2d/mv/s06/KNB_03_BD/obj_s.cells	s06	s06/KNB_03_BD 9-261	先生やりすぎ / だんべ！ | スイマ / セーン！ | ドカッ | ブヒーン	Ya overdid it, doc! | I'M SORRYYY! | WHACK | NEEEIGH!
 2d/mv/s06/KNB_03_GD/obj_s.cells	s06	s06/KNB_03_GD 0-261	しょうが / ないなぁ | 先生ー!! / 今度は牛の / ハナコも / 頼むべ！	Oh, all right... | Doc!! Do Hanako the cow next, would ya!
 2d/mv/s06/KNB_04/bg2_s.screen	s06	s06/KNB_04 0-201	電子レンジの / 調子が悪いだよ！	My microwave ain't workin' right!
-2d/mv/s06/KNB_05/bg3_s.screen	s06	s06/KNB_05 3-9	分かりました / 修理しましょう!!	Understood. I'll repair it!!
+2d/mv/s06/KNB_05/bg3_s.screen	s06	s06/KNB_05 3-9	分かりました / 修理しましょう!!	Very well. I'll repair it!!
 2d/mv/s06/KNB_05/obj_s.cells	s06	s06/KNB_05 12-165	たのむだ	Much obliged!
 2d/mv/s06/KNC_02/bg3_s.screen	s06	s06/KNC_02 0-186	このように / ボタンを / 押すだけで・・・	Just press the button, like so...
 2d/mv/s06/KNC_03_BD/bg1_s.screen	s06	s06/KNC_03_BD 0-183	プス | プス	FIZZ | FIZZ
@@ -687,7 +687,7 @@ id	scene	shot	jp	en
 2d/mv/s06/OV_02/bg1_s.screen	s06	s06/OV_02 0-273	ヒエエエ	YIIIKES!
 2d/mv/s06/OV_02/obj_s.cells	s06	s06/OV_02 0-3	ヤブ医者は / 島から / 出て行けー!!	Get off our island, ya quack!!
 2d/mv/s06/OV_03/obj_s.cells	s06	s06/OV_03 273-741	まっとうな医者には厳しい時代だな	Such hard times we're in for a decent, honest man of medicine, eh?
-2d/mv/s06/KNC_06/bg3_s.screen	s06	s06/KNC_06 0-210	治して / みましょう!! | わかりました	Let's get it cured!! | Understood.
+2d/mv/s06/KNC_06/bg3_s.screen	s06	s06/KNC_06 0-210	治して / みましょう!! | わかりました	Let's get it cured!! | Got it.
 2d/mv/s07/OP_01_02/bg0_s.screen	s07	s07/OP_01_02 0-810	祭田家	The Matsurida Home
 2d/mv/s07/OP_01_02/bg1_s.screen	s07	s07/OP_01_02 177-810	タクヤ(6) / おねしょが悩み	Takuya (6). His trouble: bed-wetting
 2d/mv/s07/OP_01_02/obj_s.cells	s07	s07/OP_01_02 267-810	もう / お兄ちゃん / なんだから・・・	You're a big brother now...
@@ -715,15 +715,15 @@ id	scene	shot	jp	en
 2d/mv/s07/KNA_02/obj_s.cells	s07	s07/KNA_02 9-15	俺たちに / まかせなっ!!	Leave it to us!!
 2d/mv/s07/KNA_03_BD/bg1_s.screen	s07	s07/KNA_03_BD 0-39	水道局	WATER DEPT.
 2d/mv/s07/KNA_03_BD/obj_s.cells	s07	s07/KNA_03_BD 0-303	ドゴーン	KABOOM
-2d/mv/s07/KNA_03_BD/bg2_s.screen	s07	s07/KNA_03_BD 45-84	水道局	
+2d/mv/s07/KNA_03_BD/bg2_s.screen	s07	s07/KNA_03_BD 45-84	水道局	WATER DEPT.
 2d/mv/s07/KNA_03_GD/bg3_s.screen	s07	s07/KNA_03_GD 0-18	水道局	WATER DEPT.
 2d/mv/s07/KNA_03_GD/bg4_s.screen	s07	s07/KNA_03_GD 18-42	水道局	WATER DEPT.
 2d/mv/s07/KNA_03_GD/bg5_s.screen	s07	s07/KNA_03_GD 102-141	水道局	WATER DEPT.
 2d/mv/s07/KNA_04_BD/bg0_s.screen	s07	s07/KNA_04_BD 0-204	水道局 | 水道局	WATER DEPT. | WATER DEPT.
-2d/mv/s07/KNA_04_BD/bg1_s.screen	s07	s07/KNA_04_BD 0-204	任務完了 / ！？	Mission accomplished!?
+2d/mv/s07/KNA_04_BD/bg1_s.screen	s07	s07/KNA_04_BD 0-204	任務完了 / ！？	Mission complete!?
 2d/mv/s07/KNA_04_BD/obj_s.cells	s07	s07/KNA_04_BD 0-204	アレ？	HUH?
 2d/mv/s07/KNA_02/bg0_sa.screen	s07	s07/KNA_04_GD 0-204	水道局 | 水道局	WATER DEPT. | WATER DEPT.
-2d/mv/s07/KNA_02/bg2_s.screen	s07	s07/KNA_04_GD 9-15	任務完了!!	Mission accomplished!!
+2d/mv/s07/KNA_02/bg2_s.screen	s07	s07/KNA_04_GD 9-15	任務完了!!	Mission complete!!
 2d/mv/s07/KNA_05_GD/obj_s.cells	s07	s07/KNA_05_GD 0-3	ありがとう！	Thank you...
 2d/mv/s07/KNA_05_GD/bg1_s.screen	s07	s07/KNA_05_GD 30-33	おじちゃん / たち！	...mister plumbers!
 2d/mv/s07/KNA_05_BD/obj_s.cells	s07	s07/KNA_05_BD 0-3	おじちゃん / たちの・・・ | ばが―― / ――!!	Mister plumbers, you're... | ...BIG DUMMIIIES!!
@@ -755,7 +755,7 @@ id	scene	shot	jp	en
 2d/mv/s07/KNC_08_BD/bg2_s.screen	s07	s07/KNC_08_BD 0-291	しびれる / ――!!	I'M GETTING ZAAAPPED!!
 2d/mv/s07/KNC_08_BD/obj_s.cells	s07	s07/KNC_08_BD 0-291	あ゛ぁ～	AAAGH
 2d/mv/s07/KNC_08_GD/bg1_s.screen	s07	s07/KNC_08_GD 9-291	きめっ!!	Nailed it!!
-2d/mv/s07/PLA_GK/obj_s.cells	s07	s07/PLA_GK 0-48	ドドドドドドド	STOMP STOMP STOMP
+2d/mv/s07/PLA_GK/obj_s.cells	s07	s07/PLA_GK 0-48	ドドドドドドド	RUMBLE RUMBLE
 2d/mv/s07/PLA_NL/obj_s.cells	s07	s07/PLA_NL 0-36	もれる～ | うず | うず	Gonna leeeak! | SQUIRM | SQUIRM
 2d/mv/s07/PLB_GK/bg1_s.screen	s07	s07/PLB_GK 0-312	おねしょダム水漏れ厳禁	Bed-Wetting Dam: NO LEAKS ALLOWED
 2d/mv/s07/PLB_GK/obj_s.cells	s07	s07/PLB_GK 0-312	ゴオォォォォ	FWOOOSH
@@ -968,8 +968,8 @@ id	scene	shot	jp	en
 2d/mv/s09/KNB_05/obj_s.cells	s09	s09/KNB_05 0-237	どいた | どいた | どいたー!!	Mind out! | Mind out! | MIND OUUUT!!
 2d/mv/s09/KNC_01/bg0_s.screen	s09	s09/KNC_01 0-282	夕日町	Sunset Town
 2d/mv/s09/KNC_01/obj_s.cells	s09	s09/KNC_01 0-282	新夕日/新夕日 | 待て~い!! | キャピ | キャピ | LOCK/ON	New Sunset! New Sunset! | Oi, WAAAIT!! | GIGGLE | GIGGLE | ~
-2d/mv/s09/KNC_02/obj_s.cells	s09	s09/KNC_02 0-9	彼に送信! | Pi	Mailing my boyfriend! | ~
-2d/mv/s09/KNC_02/bg3_s.screen	s09	s09/KNC_02 3-9	もしもーし!	Hello, hellooo!
+2d/mv/s09/KNC_02/obj_s.cells	s09	s09/KNC_02 0-9	彼に送信! | Pi	Send to my man! | ~
+2d/mv/s09/KNC_02/bg3_s.screen	s09	s09/KNC_02 3-9	もしもーし!	Hello, hello!
 2d/mv/s09/KNC_02/bg2_s.screen	s09	s09/KNC_02 36-42	うん、私ー!!	Yeah, meee!!
 2d/mv/s09/KNC_03/bg2_s.screen	s09	s09/KNC_03 24-228	妨害電波/大発生!!	MASSIVE SIGNAL JAM!!
 2d/mv/s09/KNC_04/obj_s.cells	s09	s09/KNC_04 0-324	べっ | べっ | べっ	Bla... | Bla... | Bla...
@@ -998,10 +998,10 @@ id	scene	shot	jp	en
 2d/mv/s09/ED_03_G/bg0_s.screen	s09	s09/ED_03_G 0-216	From:太郎/Sub:ゴメン/少し遅れるけど/必ず行くから/待っててね♪/愛してる♥♥♥	From: Taro Sub: Sorry I'll be a bit late, but I'll be there! Wait for me! I love you!!!
 2d/mv/s09/ED_03_G/obj_s.cells	s09	s09/ED_03_G 6-12	まあ!	Oh, my!
 2d/mv/s09/ED_04_B/bg0_s.screen	s09	s09/ED_04_B 0-231	ブル | ブル	SHIVER | SHIVER
-2d/mv/s09/ED_04_B/obj_s.cells	s09	s09/ED_04_B 0-231	ごめん/寒かったろー!! | 30分後	Sorry! You must've been freezing!! | 30 minutes later
+2d/mv/s09/ED_04_B/obj_s.cells	s09	s09/ED_04_B 0-231	ごめん/寒かったろー!! | 30分後	Sorry! You must be cold!! | 30 minutes later
 2d/mv/s09/ED_04_G/obj_s.cells	s09	s09/ED_04_G 0-231	30分後	30 minutes later
 2d/mv/s09/ED_04_G/bg3_s.screen	s09	s09/ED_04_G 12-231	お待たせー!!	Sorry I'm late!!
-2d/mv/s09/ED_05_B/obj_s.cells	s09	s09/ED_05_B 0-297	当たり前だ/バカ!! | ドゴッ	Of course I was, you idiot!! | WHACK
+2d/mv/s09/ED_05_B/obj_s.cells	s09	s09/ED_05_B 0-297	当たり前だ/バカ!! | ドゴッ	Of course I am, you idiot!! | WHACK
 2d/mv/s09/ED_05_G/bg1_s.screen	s09	s09/ED_05_G 0-267	ごめんね/寒かっただろう?	I'm sorry. Weren't you cold?
 2d/mv/s09/ED_05_G/bg2_s.screen	s09	s09/ED_05_G 63-267	ううん/暖かいトコに/居たから大丈夫!	No, I'm fine! I was waiting somewhere warm!
 2d/mv/s09/ED_05_S/bg1_s.screen	s09	s09/ED_05_S 0-297	ごめんね/寒かっただろう?	I'm sorry. Weren't you cold?
@@ -1045,7 +1045,7 @@ id	scene	shot	jp	en
 2d/mv/s10/KNA_04/bg1_s.screen	s10	s10/KNA_04 3-6	ビシッと/男らしく	Sharp and manly...
 2d/mv/s10/KNA_04/bg2_s.screen	s10	s10/KNA_04 36-39	決めて/くれよ!	...that's how I want it!
 2d/mv/s10/KNB_01/obj_s.cells	s10	s10/KNB_01 3-297	秘技/魔具南無嵐	Secret Art: Magnum Storm
-2d/mv/s10/KNB_02_GD/bg1_s.screen	s10	s10/KNB_02_GD 0-252	金かえせ!!	Gimme my money back!!
+2d/mv/s10/KNB_02_GD/bg1_s.screen	s10	s10/KNB_02_GD 0-252	金かえせ!!	Gimme my cash!!
 2d/mv/s10/KNB_02_GD/obj_s.cells	s10	s10/KNB_02_GD 9-252	おー!!/こりゃ | 勇ましいな!	Whoa!! Now this... | ...is heroic!
 2d/mv/s10/KNB_02_BD/bg0_s.screen	s10	s10/KNB_02_BD 0-252	いいねー	Niiice
 2d/mv/s10/KNB_02_BD/obj_s.cells	s10	s10/KNB_02_BD 0-252	どこが/男らしい/んだよ! | たたるぞ!/コラー! | ガーン	What's manly about this!? | I'll haunt you! You hear!? | SHOCK!
@@ -1057,12 +1057,12 @@ id	scene	shot	jp	en
 2d/mv/s10/KNC_02_GD/bg1_s.screen	s10	s10/KNC_02_GD 0-234	キャー/素敵! | お祝いの席に/ぴったりね!	EEEEE! It's lovely! | Just right for a celebration!
 2d/mv/s10/KNC_02_BD/bg0_s.screen	s10	s10/KNC_02_BD 0-234	ラブリー	Lovely!
 2d/mv/s10/KNC_02_BD/obj_s.cells	s10	s10/KNC_02_BD 0-234	なんじゃ/こりゃー/ー!! | 縁起/わるー! | ガーン	What the heck is THIS!? | It's a bad omen! | SHOCK!
-2d/mv/s10/PLA_GK/bg0_s.screen	s10	s10/PLA_GK 0-162	男前	HANDSOME
+2d/mv/s10/PLA_GK/bg0_s.screen	s10	s10/PLA_GK 0-162	男前	HUNK
 2d/mv/s10/PLA_GK/bg2_s.screen	s10	s10/PLA_GK 0-162	あわわ	WAAAGH
 2d/mv/s10/PLA_GK/obj_s.cells	s10	s10/PLA_GK 0-162	シャカ	SCRUB
 2d/mv/s10/PLA_NL/obj_s.cells	s10	s10/PLA_NL 0-18	オリャー | あわわ | どよーん	HIYAAA | WAAAGH | GLOOM
 2d/mv/s10/PLB_GK+PLB_KT/obj_s.cells	s10	s10/PLB_GK 0-36	ガガガガ | くう~	VRRRRR | Nngh...
-2d/mv/s10/PLC_KT/bg0_m.screen	s10	s10/PLB_GK 0-240	男前	HANDSOME
+2d/mv/s10/PLC_KT/bg0_m.screen	s10	s10/PLB_GK 0-240	男前	HUNK
 2d/mv/s10/PLB_KT/obj_s.cells	s10	s10/PLB_KT 0-12	チョキ | バリ	SNIP | BUZZ
 2d/mv/s10/PLB_NL/obj_s.cells	s10	s10/PLB_NL 0-240	どよーん | シャッ | あわわ	GLOOM | SWISH | WAAAGH
 2d/mv/s10/PLC_GK/obj_s.cells	s10	s10/PLC_GK 0-240	くう~ | サ	Nngh... | ZIP
@@ -1116,7 +1116,7 @@ id	scene	shot	jp	en
 2d/mv/s11/IN_01_n/bg1_s.screen	s11	s11/IN_01_e 0-309	夕日町役場	Sunset Town Hall
 2d/mv/s11/IN_03_e/bg1_s.screen	s11	s11/IN_03_e 0-9	勇者に定年なし!?/目指せ鬼ヶ島!!	Heroes never retire!? Onward to Ogre Island!!
 2d/mv/s11/IN_03_e/bg0_s.screen	s11	s11/IN_03_e 9-300	勇者に定年なし!?/目指せ鬼ヶ島!!	Heroes never retire!? Onward to Ogre Island!!
-2d/mv/s11/IN_04/bg0_s.screen	s11	s11/IN_04 0-198	夕日町	Sunset Town
+2d/mv/s11/IN_04/bg0_s.screen	s11	s11/IN_04 0-198	夕日町	
 2d/mv/s11/IN_04/bg3_s.screen	s11	s11/IN_04 0-198	きゅっ	TUG
 2d/mv/s11/IN_04/obj_s.cells	s11	s11/IN_04 0-198	くぅぅん	WHIIINE
 2d/mv/s11/IN_04/bg2_s.screen	s11	s11/IN_04 3-6	一丁やるしか/ないか…	Well, nothing for it but to have a go...
@@ -1272,7 +1272,7 @@ id	scene	shot	jp	en
 2d/mv/s12/ED_03/bg1_s.screen	s12	s12/ED_03 84-375	ありがとう/リナ姉!	Thank you, Rina!
 2d/mv/s12/ED_07/bg6_s.screen	s12	s12/ED_07 0-450	リナ姉、/二人で取った/メダルだよ!	Rina, we won this medal together!
 2d/mv/s12/ED_07/obj_s.cells	s12	s12/ED_07 69-450	だから…	So...
-2d/mv/s12/OV_01/bg1_s.screen	s12	s12/OV_01 21-240	残念ね/頑張ったけど/ここまでね	I'm sorry. You tried hard, but it ends here
+2d/mv/s12/OV_01/bg1_s.screen	s12	s12/OV_01 21-240	残念ね/頑張ったけど/ここまでね	I'm sorry. You tried hard, but it ends here.
 2d/mv/s12/OV_02/bg1_s.screen	s12	s12/OV_02 15-240	ごめんね/リナ姉…	I'm sorry, Rina...
 2d/mv/s13/OP_01_02/bg0_s.screen	s13	s13/OP_01_02 0-1185	ある/町工場の/一角 | 山田モータース | 山下重工 | 深井電	A street of small factories | Yamada Motors | Yamashita Heavy Industries | Fukai Electronics
 2d/mv/s13/OP_01_02/bg1_s.screen	s13	s13/OP_01_02 255-1185	うちの/計算力は/宇宙レベル! | 深井電子/深井 守(37)	Our computing power is cosmic! | Fukai Electronics, Mamoru Fukai (37)
@@ -1281,7 +1281,7 @@ id	scene	shot	jp	en
 2d/mv/s13/OP_01_02/obj_m.cells	s13	s13/OP_01_02 783-789	目指せ大企業!	Big business, here we come!
 2d/mv/s13/OP_01_02/bg1_m.screen	s13	s13/OP_01_02 1011-1185	ドーン	BOOM
 2d/mv/s13/OP_03_04/obj_s.cells	s13	s13/OP_03_04 0-51	ニャー!! | ニャー? | ニャラゴン!! | ニャー! | このままでは/……	MEOW!! | Meow? | Nyaragon!! | MEOW! | At this rate...
-2d/mv/s13/OP_03_04/bg0_m.screen	s13	s13/OP_03_04 660-1143	山田モータース | 山下重工	
+2d/mv/s13/OP_03_04/bg0_m.screen	s13	s13/OP_03_04 660-1143	山田モータース | 山下重工	~ | ~
 2d/mv/s13/OP_03_04/obj_m.cells	s13	s13/OP_03_04 660-666	命より/大事な/工場がっ!! | 今こそ「あれ」を!	Our factories! They mean more than life!! | Now's the time for "IT"!
 2d/mv/s13/OP_05_06/obj_s.cells	s13	s13/OP_05_06 9-735	すばらしい/頭脳! | 切れのある/動き! | 強靭な/ボディ!	A brilliant brain! | Razor-sharp moves! | A body of steel!
 2d/mv/s13/OP_05_06/bg2_s.screen	s13	s13/OP_05_06 132-735	富1士	
@@ -1391,7 +1391,7 @@ id	scene	shot	jp	en
 2d/mv/s14/OP_01_02/obj_m.cells	s14	s14/OP_01_02 825-855	書けない/…… | もう/一行も | 書けない!	I can't write...... | Not one more line... | I can't write!
 2d/mv/s14/OP_01_02/bg1_m.screen	s14	s14/OP_01_02 1107-1296	?日	
 2d/mv/s14/OP_01_02/bg0_m.screen	s14	s14/OP_01_02 1296-1299	ガシャン | ?日	SMASH | ~
-2d/mv/s14/OP_03_04/obj_s.cells	s14	s14/OP_03_04 0-1212	と、/いうか | こんな/缶詰め/状態じゃ | 足りない! | 愛が!	I mean... | Cooped up in here like this... | I'm starved... | ...of love!
+2d/mv/s14/OP_03_04/obj_s.cells	s14	s14/OP_03_04 0-1212	と、/いうか | こんな/缶詰め/状態じゃ | 足りない! | 愛が!	I mean... | Cooped up in here like this... | I'm starved | ...of love!
 2d/mv/s14/OP_03_04/bg0_m.screen	s14	s14/OP_03_04 540-1212	愛がなきゃ | 書けないっ!	Without love... | ...I can't write!
 2d/mv/s14/OP_03_04/obj_m.cells	s14	s14/OP_03_04 777-1212	愛をくださ〜い!!	GIVE ME LOOOVE!!
 2d/mv/s14/OP_05_06/bg0_s.screen	s14	s14/OP_05_06 0-1530	〆切まで/あと/1日 | はら…	Deadline: 1 day left | FLUTTER...
@@ -1401,10 +1401,10 @@ id	scene	shot	jp	en
 2d/mv/s14/OP_05_06/obj_m.cells	s14	s14/OP_05_06 738-996	お | お | 応援団 | 応援団 | 応援団 | 応援団 | 応援団 | 応援団	O... | O... | OUENDAN | OUENDAN | OUENDAN | OUENDAN | OUENDAN | OUENDAN
 2d/mv/s14/OP_05_06/bg1_m.screen	s14	s14/OP_05_06 996-999	おうえんだーん	OUENDAAAN!!
 2d/mv/s14/IN_01_n/bg0_s.screen	s14	s14/IN_01_e 0-171	〆切まで/あと/1日	Deadline: 1 day left
-2d/mv/s14/IN_01_e/bg3_s.screen	s14	s14/IN_01_e 51-336	応援/入	Intro to Cheering
-2d/mv/s14/IN_01_n/bg2_s.screen	s14	s14/IN_01_e 51-336	セミの一生 | 猫の/?	Life of a Cicada | All About Cats
-2d/mv/s14/IN_01_n/bg3_s.screen	s14	s14/IN_01_n 51-336	貴公子	The Young Noble
-2d/mv/s14/IN_01_h/bg3_s.screen	s14	s14/IN_01_h 51-336	?	Timetable
+2d/mv/s14/IN_01_e/bg3_s.screen	s14	s14/IN_01_e 51-336	応援/入	Cheering
+2d/mv/s14/IN_01_n/bg2_s.screen	s14	s14/IN_01_e 51-336	セミの一生 | 猫の/?	Cicadas | Cats
+2d/mv/s14/IN_01_n/bg3_s.screen	s14	s14/IN_01_n 51-336	貴公子	Noble
+2d/mv/s14/IN_01_h/bg3_s.screen	s14	s14/IN_01_h 51-336	?	Times
 2d/mv/s14/IN_01_x/bg2_s.screen	s14	s14/IN_01_x 51-336	うさぎ/通信 | PonPon | ラーメン/珍道中	Bunny News | ~ | Ramen Road Trip
 2d/mv/s14/IN_03_e/bg1_s.screen	s14	s14/IN_03_e 3-9	華麗なる妄想!?/悶えよ、/ベストセラー作家!!	Glamorous delusions!? Swoon, best-selling author!!
 2d/mv/s14/IN_03_e/bg0_s.screen	s14	s14/IN_03_e 9-312	華麗なる妄想!?/悶えよ、/ベストセラー作家!!	Glamorous delusions!? Swoon, best-selling author!!
@@ -1471,8 +1471,8 @@ id	scene	shot	jp	en
 2d/mv/s14/ED_07_G/bg2_s.screen	s14	s14/ED_07_G 0-3	よい/恋愛を♥	...have a lovely romance!
 2d/mv/s14/ED_07_B/bg0_s.screen	s14	s14/ED_07_B 0-237	〆切まで/あと/1日 | ヒラリッ	Deadline: 1 day left | FLUTTER
 2d/mv/s14/ED_07_B/bg1_s.screen	s14	s14/ED_07_B 0-237	〆切まで/あと/2日	Deadline: 2 days left
-2d/mv/s14/ED_08_S/bg0_s.screen	s14	s14/ED_08_S 0-198	愛に撃たれて/完	Shot Down by Love - The End
-2d/mv/s14/ED_08_G/bg0_s.screen	s14	s14/ED_08_G 0-318	愛に撃たれて/完	Shot Down by Love - The End
+2d/mv/s14/ED_08_S/bg0_s.screen	s14	s14/ED_08_S 0-198	愛に撃たれて/完	Shot Down by Love The End
+2d/mv/s14/ED_08_G/bg0_s.screen	s14	s14/ED_08_G 0-318	愛に撃たれて/完	Shot Down by Love The End
 2d/mv/s14/ED_08_B/bg0_s.screen	s14	s14/ED_08_B 0-318	愛に撃たれて/つづく…	Shot Down by Love - To be continued...
 2d/mv/s14/ED_01_G/obj_s.cells	s14	s14/ED_01_G 123-216	「愛に撃たれて」/ミリオンセラー大増刷中!!	"Shot Down by Love": a million-seller! Reprinting like mad!!
 2d/mv/s14/OV_01/obj_s.cells	s14	s14/OV_01 0-327	ダメ | も…/もう… | ガク	Can't... | I... I just... | SLUMP
@@ -1633,7 +1633,7 @@ id	scene	shot	jp	en
 2d/mv/sb01/OP_01_02/bg1_s.screen	sb01	sb01/OP_01_02 297-1311	マサシ(10)/小学四年生	Masashi (10) Fourth Grader
 2d/mv/sb01/OP_01_02/bg0_m.screen	sb01	sb01/OP_01_02 462-1311	マサシ/元気ねーな | 腹減ってん/だろ？/食うか？	Why so down, Masashi? | Hungry, huh? Want one?
 2d/mv/sb01/OP_01_02/obj_m.cells	sb01	sb01/OP_01_02 633-1311	はは〜ん/… | ケンちゃん(10) | ゴンちゃん(10) | えっ/そーなの	Ohooo... | Ken-chan (10) | Gon-chan (10) | Huh, really?
-2d/mv/sb01/OP_01_02/bg1_m.screen	sb01	sb01/OP_01_02 987-1311	サクラ/のこと/考えて/たろ!	You're thinking about Sakura, right!
+2d/mv/sb01/OP_01_02/bg1_m.screen	sb01	sb01/OP_01_02 987-1311	サクラ/のこと/考えて/たろ!	You were thinking of Sakura!
 2d/mv/sb01/OP_03_04/obj_s.cells	sb01	sb01/OP_03_04 3-6	ちちち/違うよ | ぜっ/全然/違うって! | 照れる/なって! | ホント/違うって! | まあ/リンゴ/食えって!	N-N-No way! | N-Not at all! | Don't be shy! | I'm really not! | C'mon, have an apple!
 2d/mv/sb01/OP_03_04/bg0_1m.screen	sb01	sb01/OP_03_04 1101-1203	4年3組 | ガヤ ガヤ	Class 4-3 | CHATTER CHATTER
 2d/mv/sb01/OP_03_04/bg0_2m.screen	sb01	sb01/OP_03_04 1203-1353	今日は皆に/悲しい/お知らせ/があります | 4年3組 | ガヤ ガヤ	I have some sad news for you all today | Class 4-3 | CHATTER CHATTER
@@ -1641,7 +1641,7 @@ id	scene	shot	jp	en
 2d/mv/sb01/OP_03_04/bg2_m.screen	sb01	sb01/OP_03_04 1548-1551	今日は皆に/悲しい/お知らせ/があります | サクラ君が/今月で転校/する事に/なりました | 4年3組 | ガヤ | ガヤ | えー	I have some sad news for you all today | Sakura-kun will be changing schools at the end of the month | Class 4-3 | CHATTER | CHATTER | WHAAAT!?
 2d/mv/sb01/OP_05_06/bg0_s.screen	sb01	sb01/OP_05_06 0-1392	チラッ	PEEK
 2d/mv/sb01/OP_05_06/obj_s.cells	sb01	sb01/OP_05_06 117-1392	ブワ〜 | …… | へ!?	GUSH | ~ | Huh!?
-2d/mv/sb01/OP_05_06/bg2_s.screen	sb01	sb01/OP_05_06 324-1392	マサシ…	Masashi...
+2d/mv/sb01/OP_05_06/bg2_s.screen	sb01	sb01/OP_05_06 324-1392	マサシ…	Masashi
 2d/mv/sb01/OP_05_06/bg3_s.screen	sb01	sb01/OP_05_06 450-1392	お前/サクラに/告れ!	Go tell Sakura you like her!
 2d/mv/sb01/OP_05_06/obj_m.cells	sb01	sb01/OP_05_06 663-666	で、でも… | このまま/お別れに/なっても/いいのか!? | お… | お…	B-But... | You gonna let her leave like this!? | O... | O...
 2d/mv/sb01/OP_05_06/bg2_m.screen	sb01	sb01/OP_05_06 894-1236	最後の/チャンス/だぞ! | このまま/お別れに/なっても/いいのか!? | で、でも…	It's your last chance! | You gonna let her leave like this!? | B-But...
@@ -1812,8 +1812,8 @@ id	scene	shot	jp	en
 2d/mv/sb03/OP_01_02/obj_s.cells	sb03	sb03/OP_01_02 87-90	ママー!! | ママ! | どうしたの?/風花	MOOOM!! | Mom! | What is it, Fuka?
 2d/mv/sb03/OP_01_02/bg2_s.screen	sb03	sb03/OP_01_02 498-1500	ぬいぐるみの/サル君/知らない?	Have you seen Mr. Monkey, my toy?
 2d/mv/sb03/OP_01_02/bg3_s.screen	sb03	sb03/OP_01_02 498-1500	あと/兵隊さん/も…	And my soldier, too...
-2d/mv/sb03/OP_01_02/bg0_ma.screen	sb03	sb03/OP_01_02 756-981	あらまだ/大事にして/たの? | もうボロボロ/だったから/捨てちゃった | ゴメン	Oh dear, you still cared about those? | They were falling apart, so I threw them out | Sorry!
-2d/mv/sb03/OP_01_02/bg0_mb.screen	sb03	sb03/OP_01_02 981-984	あらまだ/大事にして/たの? | もうボロボロ/だったから/捨てちゃった | ゴメン | ガーン | ええっ!?	Oh dear, you still cared about those? | They were falling apart, so I threw them out | Sorry! | SHOCK! | WHAAAT!?
+2d/mv/sb03/OP_01_02/bg0_ma.screen	sb03	sb03/OP_01_02 756-981	あらまだ/大事にして/たの? | もうボロボロ/だったから/捨てちゃった | ゴメン	Oh dear, you still cared about those? | They were falling apart, so I threw them out. | Sorry!
+2d/mv/sb03/OP_01_02/bg0_mb.screen	sb03	sb03/OP_01_02 981-984	あらまだ/大事にして/たの? | もうボロボロ/だったから/捨てちゃった | ゴメン | ガーン | ええっ!?	Oh dear, you still cared about those? | They were falling apart, so I threw them out. | Sorry! | SHOCK! | WHAAAT!?
 2d/mv/sb03/OP_01_02/bg1_m.screen	sb03	sb03/OP_01_02 1233-1500	そんなぁ…	Oh, no...
 2d/mv/sb03/OP_03_04/bg0_s.screen	sb03	sb03/OP_03_04 0-1410	サル君/…	Mr. Monkey...
 2d/mv/sb03/OP_03_04/obj_s.cells	sb03	sb03/OP_03_04 0-1410	ゴメン | 今日スキヤキに/するからっ | ブォォォ | ガタ | ゴト	Sorry! | I'll make sukiyaki tonight! | VROOOM | RATTLE | CLATTER
@@ -1905,14 +1905,14 @@ id	scene	shot	jp	en
 2d/mv/sb03/PLD_NL/bg1_s.screen	sb03	sb03/PLD_NL 9-30	はぁ	PANT
 2d/mv/sb03/PLD_NL/bg2_s.screen	sb03	sb03/PLD_NL 51-72	はぁ	PANT
 2d/mv/sb03/ED_01/bg1_s.screen	sb03	sb03/ED_01 45-48	ママー	Mooom!
-2d/mv/sb03/ED_02/obj_s.cells	sb03	sb03/ED_02 36-270	サル君まだ/部屋にあったよ? | あら	Mr. Monkey was still in my room! | Oh my
+2d/mv/sb03/ED_02/obj_s.cells	sb03	sb03/ED_02 36-270	サル君まだ/部屋にあったよ? | あら	Mr. Monkey was still in my room! | Oh my!
 2d/mv/sb03/ED_03/bg0_s.screen	sb03	sb03/ED_03 0-237	変ねえ/確かに捨てたん/だけど…	That's odd. I'm sure I threw him out...
 2d/mv/SB03/ED_04/bg3_s.screen	sb03	sb03/ED_04 6-210	なーんてね	Who knows!
 2d/mv/SB03/ED_04/bg2_s.screen	sb03	sb03/ED_04 21-210	アナタに会いたくて/帰ってきたんじゃ/ないの?	Maybe he missed you so much he came back?
 2d/mv/sb03/ED_05/bg2_s.screen	sb03	sb03/ED_05 0-345	サルくん…	Mr. Monkey...
 2d/mv/sb03/ED_06_B/obj_s.cells	sb03	sb03/ED_06_B 60-288	なんかズイブン/汚れてるわね…	He sure got filthy, though...
-2d/mv/SB03/ED_06_G/obj_s.cells	sb03	sb03/ED_06_G 0-288	これからは/気をつける/からね | 捨てたりして/ゴメンね	I'll be more careful from now on | Sorry you got thrown out
-2d/mv/sb03/ED_06_S/bg3_s.screen	sb03	sb03/ED_06_S 0-210	捨てたりして/ゴメンね	Sorry you got thrown out
+2d/mv/SB03/ED_06_G/obj_s.cells	sb03	sb03/ED_06_G 0-288	これからは/気をつける/からね | 捨てたりして/ゴメンね	I'll be more careful from now on. | Sorry you got thrown out.
+2d/mv/sb03/ED_06_S/bg3_s.screen	sb03	sb03/ED_06_S 0-210	捨てたりして/ゴメンね	Sorry you got thrown out.
 2d/mv/sb03/ED_06_S/obj_s.cells	sb03	sb03/ED_06_S 0-27	チュッ	SMOOCH
 2d/mv/sb03/ED_06_S/bg2_s.screen	sb03	sb03/ED_06_S 54-210	これからも/大事にする/からね!!	I'll treasure you forever and ever!!
 2d/mv/sb03/ED_07_B/bg1_s.screen	sb03	sb03/ED_07_B 0-600	ガラクタ	JUNK
@@ -1926,7 +1926,7 @@ id	scene	shot	jp	en
 2d/mv/sb03/OV_02/bg1_s.screen	sb03	sb03/OV_02 0-264	だっ	...GAH!
 2d/mv/sb03/OV_02/bg2_s.screen	sb03	sb03/OV_02 0-264	パタ	FLOP
 2d/mv/sb03/OV_03/obj_s.cells	sb03	sb03/OV_03 183-591	行き倒れ思い出すのは愛の日々	Fallen by the road, all we can remember now: the days we were loved
-2d/mv/block/b_01_x/bg0_m.screen	block	block/b00_1/b_01_e 0-600	夕日川 | ・ゴミは もちかえる。/・犬のふんは しまつする。/・花火は大人といっしょに。	Sunset River | ~
+2d/mv/block/b_01_x/bg0_m.screen	block	block/b00_1/b_01_e 0-600	夕日川 | ・ゴミは もちかえる。/・犬のふんは しまつする。/・花火は大人といっしょに。	Sunset River | No littering Clean up after dogs Fireworks: with adults
 2d/mv/block/b_01_x/obj_s.cells	block	block/b00_1/b_01_e 0-228	健在!!	Still going strong!!
 2d/mv/block/b_01_x/obj_m.cells	block	block/b00_1/b_01_e 42-270	チアガールズ | 雨宮 沙耶花	The Cheer Girls | Sayaka Amemiya
 2d/mv/block/b_01_x/bg4_s.screen	block	block/b00_1/b_01_e 72-492	夕日町	Sunset Town
@@ -1938,11 +1938,11 @@ id	scene	shot	jp	en
 2d/mv/block/b_01_h/obj_m.cells	block	block/b00_1/b_01_h 1290-1650	団長 | 百目鬼 魁	Captain | Kai Domeki
 2d/mv/block/b_01_n/bg0_m.screen	block	block/b00_1/b_01_n 900-1200	応/援	
 2d/mv/block/b_01_n/obj_m.cells	block	block/b00_1/b_01_n 1290-1650	リーダー | 一本木 龍太	Leader | Ryuta Ippongi
-2d/mv/block/b_02a_n/bg0_s.screen	block	block/b00_2/b_02a_e 0-750	夕日川 | ・ゴミは もちかえる。/・犬のふんは しまつする。/・花火は大人といっしょに。	Sunset River | ~
+2d/mv/block/b_02a_n/bg0_s.screen	block	block/b00_2/b_02a_e 0-750	夕日川 | ・ゴミは もちかえる。/・犬のふんは しまつする。/・花火は大人といっしょに。	Sunset River | No littering Clean up after dogs
 2d/mv/block/b_02a_n/bg1_s.screen	block	block/b00_2/b_02a_e 0-750	対岸には朝日町	Across the river: Sunrise Town
 2d/mv/block/b_02a_n/obj_s.cells	block	block/b00_2/b_02a_e 0-114	ドドドドド | 高潔の	RUMBLE | The noble
 2d/mv/block/b_02a_n/obj_m.cells	block	block/b00_2/b_02a_e 264-1320	ドドドドド | 応援団!	RUMBLE | Ouendan!
-2d/mv/block/b_02a_n/bg0_m.screen	block	block/b00_2/b_02a_e 267-750	夕日川	
+2d/mv/block/b_02a_n/bg0_m.screen	block	block/b00_2/b_02a_e 267-750	夕日川	Sunset River
 2d/mv/block/b_02b_n/obj_s.cells	block	block/b00_2/b_02b_e 3-357	参上!!	We're here!!
 2d/mv/block/b_02b_e/obj_m.cells	block	block/b00_2/b_02b_e 96-357	新入団員 | 菊地 新太	New Recruit | Arata Kikuchi
 2d/mv/block/b_02b_h/obj_m.cells	block	block/b00_2/b_02b_h 96-357	団長 | 鬼龍院 薫	Captain | Kaoru Kiryuin
@@ -1954,13 +1954,13 @@ id	scene	shot	jp	en
 2d/mv/block/b_04b_n/obj_m.cells	block	block/b00_4/b_04b_e 384-780	それぞれの道	To each their own path
 2d/mv/block/b_05_n/bg0_s.screen	block	block/b00_5/b_05_e 0-6	花田金物店	Hanada Hardware
 2d/mv/block/b_05_n/bg1_s.screen	block	block/b00_5/b_05_e 6-12	花田金物店	Hanada Hardware
-2d/mv/block/b_05_e/bg1_m.screen	block	block/b00_5/b_05_e 507-765	みかん | み	Oranges | Oranges
+2d/mv/block/b_05_e/bg1_m.screen	block	block/b00_5/b_05_e 507-765	みかん | み	Oranges | Or
 2d/mv/block/b_05_e/bg1_s.screen	block	block/b00_5/b_05_e 765-1125	靴の財古	Zaiko Shoes
 2d/mv/block/b_05_e/bg2_m.screen	block	block/b00_5/b_05_e 765-1125	みかん	Oranges
-2d/mv/block/b_05_h/bg1_m.screen	block	block/b00_5/b_05_h 507-765	みかん | み	Oranges | Oranges
+2d/mv/block/b_05_h/bg1_m.screen	block	block/b00_5/b_05_h 507-765	みかん | み	Oranges | Or
 2d/mv/block/b_05_h/bg1_s.screen	block	block/b00_5/b_05_h 765-1125	古	Zaiko
 2d/mv/block/b_05_h/bg2_m.screen	block	block/b00_5/b_05_h 765-1125	みかん | みかん	Oranges | Oranges
-2d/mv/block/b_05_n/bg1_m.screen	block	block/b00_5/b_05_n 507-765	みかん | み	Oranges | Oranges
+2d/mv/block/b_05_n/bg1_m.screen	block	block/b00_5/b_05_n 507-765	みかん | み	Oranges | Or
 2d/mv/block/b_05_n/bg2_m.screen	block	block/b00_5/b_05_n 765-1125	みかん	Oranges
 2d/mv/block/b_05_n/bg3_s.screen	block	block/b00_5/b_05_n 765-1125	靴の財古	Zaiko Shoes
 2d/mv/block/b_06_e/obj_s.cells	block	block/b00_6/b_06_e 54-312	切磋琢磨	Iron sharpens iron
@@ -2225,13 +2225,13 @@ id	scene	shot	jp	en
 2d/mv/m03/KNB_04_B/obj_s.cells	m03	m03/KNB_04_B 0-264	ドグ | きゃうん! | スカッ	BONK | Yipe! | WHIFF
 2d/mv/m03/KNB_04_E/bg3_s.screen	m03	m03/KNB_04_E 0-264	ギギギギ	GRIND
 2d/mv/m03/KNB_04_E/obj_s.cells	m03	m03/KNB_04_E 0-3	うぐぐ…	Nngh...
-2d/mv/m03/KNB_05_AGD/obj_s.cells	m03	m03/KNB_05_AGD 0-294	ラケットは/飾りかしらね	Is that racket just an accessory?
+2d/mv/m03/KNB_05_AGD/obj_s.cells	m03	m03/KNB_05_AGD 0-294	ラケットは/飾りかしらね	Is that racket just for show?
 2d/mv/m03/KNB_05_E/obj_s.cells	m03	m03/KNB_05_E 0-294	ハッ! | やるな!	HAH! | We're impressed!
 2d/mv/m03/KNB_06/obj_s.cells	m03	m03/KNB_06 0-360	これからよ!	I'm just getting started!
 2d/mv/m03/ED_03_B/obj_s.cells	m03	m03/KNC_04_B 0-264	わらわが/クイーンじゃ! | ドゴッ	WE are the queen! | WHACK
 2d/mv/m03/KNC_04_B/obj_s.cells	m03	m03/KNC_04_B 21-24	倍返しじゃ!	We return it twofold!
 2d/mv/m03/KNC_04_E/obj_s.cells	m03	m03/KNC_04_E 15-18	ギギギギ | 何のこれしき!	GRIND | This is nothing to us!
-2d/mv/m03/KNC_05_AGD/obj_s.cells	m03	m03/KNC_05_AGD 0-294	お気の毒様!	My condolences, darling!
+2d/mv/m03/KNC_05_AGD/obj_s.cells	m03	m03/KNC_05_AGD 0-294	お気の毒様!	What a pity, darling!
 2d/mv/m03/KNC_05_ABD/obj_s.cells	m03	m03/KNC_05_ABD 0-294	弱すぎてつまらぬ! | キィ〜 | キヒヒ	So weak, you bore us! | EEERGH! | Heehee!
 2d/mv/m03/KNC_06/obj_s.cells	m03	m03/KNC_06 0-540	私が勝つ!	I'm going to win!
 2d/mv/m03/PL_A/bg4_s.screen	m03	m03/PL_A 0-33	オリャー	HIYAAA!
@@ -2386,6 +2386,7 @@ id	scene	shot	jp	en
 2d/hk/M02_1w.screen	menu	-	侍	
 2d/hk/num.cells	menu	-	連 | 得点 | 激 | 喝	Combo | Score | SUPER | GOOD
 2d/hk/rank.cells	menu	-	ランク	Rank
+2d/if/glow.cells	menu	-	喝/100 | 喝/300 | 激/300	GOOD 100 | GOOD 300 | SUPER 300
 2d/if/score_num.cells	menu	-	得点	Score
 2d/if/skipbtn.cells	menu	-	スキップ	Skip
 2d/menu/co-op_ttl.cells	menu	-	みんなで協力	Co-op Play
@@ -2574,7 +2575,7 @@ id	scene	shot	jp	en
 3d/osu_text.tex	menu	-	押忍! | GO!	OSU! | ~
 3d/pause.tex	menu	-	応援再開 | やりなおす | 中止	Resume | Retry | Quit
 3d/pause_r.tex	menu	-	応援再開 | 最初から | 中止	Resume | Restart | Quit
-3d/ren.tex	menu	-	連	Combo
+3d/ren.tex	menu	-	連	Hits
 3d/replaybnr.tex	menu	-	リプレイ	Replay
 3d/reviewbnr.tex	menu	-	復習中	Review
 3d/roll_base.tex	menu	-	応 | 援 | 団	OU | EN | DAN

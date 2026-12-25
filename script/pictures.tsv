@@ -11,7 +11,7 @@ id	copy	kind	map	tiles	palette	more
 2d/hk/rank.cells	1	cells	2d/hk/rank.NCER_	2d/hk/rank.NCGR_	2d/hk/result.NCLR_	-
 2d/if/score_num.cells	1	cells	2d/if/score_num.NCER_	2d/if/score_num.NCGR_	2d/if/score_num.NCLR_	-
 2d/if/skipbtn.cells	1	cells	2d/if/skipbtn.NCER_	2d/if/skipbtn.NCGR_	2d/if/skipbtn.NCLR_	-
-2d/menu/co-op_ttl.cells	1	cells	2d/menu/co-op_ttl.NCER_	2d/menu/co-op_ttl.NCGR_	-	2d/menu/co-op_ttl.NCLR_
+2d/menu/co-op_ttl.cells	1	cells	2d/menu/co-op_ttl.NCER_	2d/menu/co-op_ttl.NCGR_	2d/menu/mlhud.NCLR_	-
 2d/menu/delete_bg_t.screen	1	screen	2d/menu/delete_bg_t.NSCR_	2d/menu/delete_bg_t.NCGR_	2d/menu/delete_bg_t.NCLR_	-
 2d/menu/demo_bg_b.screen	1	screen	2d/menu/demo_bg_b.NSCR_	2d/menu/demo_bg_b.NCGR_	2d/menu/demo_bg_b.NCLR_	-
 2d/menu/demo_bg_b.screen	2	screen	2d/menu/demo_bg_b2.NSCR_	2d/menu/demo_bg_b2.NCGR_	2d/menu/demo_bg_b2.NCLR_	-
@@ -56,7 +56,7 @@ id	copy	kind	map	tiles	palette	more
 2d/menu/hscr_rank.cells	1	cells	2d/menu/hscr_rank.NCER_	2d/menu/hscr_rank.NCGR_	2d/menu/hscr_rank.NCLR_	-
 2d/menu/hscr_stamp.screen	1	screen	2d/menu/hscr_stamp.NSCR_	2d/menu/hscr_stamp.NCGR_	2d/hk/OS01.NCLR_	-
 2d/menu/kettei.sheet	1	sheet	-	2d/menu/kettei.NCGR_	2d/menu/sky0.NCLR_	-
-2d/menu/lvsel_bg_obi.screen	1	screen	2d/menu/lvsel_bg_obi.NSCR_	2d/menu/lvsel_bg_obi.NCGR_	2d/menu/lvsel_bg_b.NCLR_	-
+2d/menu/lvsel_bg_obi.screen	1	screen	2d/menu/lvsel_bg_obi.NSCR_	2d/menu/lvsel_bg_obi.NCGR_	2d/menu/lvsel_bg_t.NCLR_	-
 2d/menu/lvsel_btn.cells	1	cells	2d/menu/lvsel_btn.NCER_	2d/menu/lvsel_btn.NCGR_	2d/menu/lvsel_btn.NCLR_	-
 2d/menu/m_ghost_bg_t.screen	1	screen	2d/menu/m_ghost_bg_t.NSCR_	2d/menu/m_ghost_bg_t.NCGR_	2d/menu/m_ghost_bg_t.NCLR_	-
 2d/menu/m_ghost_bg_t2.screen	1	screen	2d/menu/m_ghost_bg_t2.NSCR_	2d/menu/m_ghost_bg_t2.NCGR_	2d/menu/m_ghost_bg_t2.NCLR_	-
@@ -257,7 +257,7 @@ id	copy	kind	map	tiles	palette	more
 2d/mv/cmc/MC_01A_BDx/bg2_s.screen	1	screen	2d/mv/cmc/MC_01A_BDx/bg2_s.NSCR_	2d/mv/cmc/MC_01A_BDx/bg2_s.NCGR_	2d/mv/cmc/MC_01A_BDx/bg_s.NCLR_	-
 2d/mv/cmc/MC_01A_e/bg4_s.screen	1	screen	2d/mv/cmc/MC_01A_e/bg4_s.NSCR_	2d/mv/cmc/MC_01A_e/bg4_s.NCGR_	2d/mv/cmc/MC_01A_e/bg_s.NCLR_	2d/mv/cmc/MC_01A_e/bg_sg.NCLR_
 2d/mv/cmc/MC_01A_e/bg4_s.screen	2	screen	2d/mv/cmc/MC_01A_e/damy_bg4_s.NSCR_	2d/mv/cmc/MC_01A_e/damy_bg4_s.NCGR_	2d/mv/cmc/MC_01A_e/bg_s.NCLR_	-
-2d/mv/cmc/MC_01A_h/Damy_bg4_s.screen	1	screen	2d/mv/cmc/MC_01A_h/Damy_bg4_s.NSCR_	2d/mv/cmc/MC_01A_h/Damy_bg4_s.NCGR_	2d/mv/cmc/MC_01A_h/bg_s.NCLR_	-
+2d/mv/cmc/MC_01A_h/Damy_bg4_s.screen	1	screen	2d/mv/cmc/MC_01A_h/Damy_bg4_s.NSCR_	2d/mv/cmc/MC_01A_h/Damy_bg4_s.NCGR_	2d/mv/cmc/MC_01A_h/bg_s.NCLR_	2d/mv/cmc/MC_01A_e/bg_sg.NCLR_ 2d/mv/cmc/MC_01A_h/bg_sg.NCLR_
 2d/mv/cmc/MC_01A_h/Damy_bg4_s.screen	2	screen	2d/mv/cmc/MC_01A_h/bg4_s.NSCR_	2d/mv/cmc/MC_01A_h/bg4_s.NCGR_	2d/mv/cmc/MC_01A_h/bg_s.NCLR_	2d/mv/cmc/MC_01A_e/bg_sg.NCLR_ 2d/mv/cmc/MC_01A_h/bg_sg.NCLR_
 2d/mv/cmc/MC_01A_n/bg2_s.screen	1	screen	2d/mv/cmc/MC_01A_n/bg2_s.NSCR_	2d/mv/cmc/MC_01A_n/bg2_s.NCGR_	2d/mv/cmc/MC_01A_e/bg_s.NCLR_	2d/mv/cmc/MC_01A_h/bg_s.NCLR_ 2d/mv/cmc/MC_01A_n/bg_s.NCLR_ 2d/mv/cmc/MC_01A_e/bg_sg.NCLR_ 2d/mv/cmc/MC_01A_h/bg_sg.NCLR_ 2d/mv/cmc/MC_01A_n/bg_sg.NCLR_
 2d/mv/cmc/MC_01A_n/bg3_s.screen	1	screen	2d/mv/cmc/MC_01A_n/bg3_s.NSCR_	2d/mv/cmc/MC_01A_n/bg3_s.NCGR_	2d/mv/cmc/MC_01A_e/bg_s.NCLR_	2d/mv/cmc/MC_01A_h/bg_s.NCLR_ 2d/mv/cmc/MC_01A_n/bg_s.NCLR_ 2d/mv/cmc/MC_01A_e/bg_sg.NCLR_ 2d/mv/cmc/MC_01A_h/bg_sg.NCLR_ 2d/mv/cmc/MC_01A_n/bg_sg.NCLR_
@@ -2697,9 +2697,9 @@ id	copy	kind	map	tiles	palette	more
 2d/mv/sb03/PLB_GK/bg5_s.screen	1	screen	2d/mv/sb03/PLB_GK/bg5_s.NSCR_	2d/mv/sb03/PLB_GK/bg5_s.NCGR_	2d/mv/sb03/PLB_GK/bg_s.NCLR_	-
 2d/mv/sb03/PLB_KT/bg0_s.screen	1	screen	2d/mv/sb03/PLB_KT/bg0_s.NSCR_	2d/mv/sb03/PLB_KT/bg0_s.NCGR_	2d/mv/sb03/PLB_KT/bg_s.NCLR_	-
 2d/mv/sb03/PLB_KT/bg1_s.screen	1	screen	2d/mv/sb03/PLB_KT/bg1_s.NSCR_	2d/mv/sb03/PLB_KT/bg1_s.NCGR_	2d/mv/sb03/PLB_KT/bg_s.NCLR_	-
-2d/mv/sb03/PLB_NL/bg1_ma.screen	1	screen	2d/mv/sb03/PLB_NL/bg1_ma.NSCR_	2d/mv/sb03/PLB_NL/bg1_m.NCGR_	2d/mv/sb03/PLB_NL/bg_m.NCLR_	-
+2d/mv/sb03/PLB_NL/bg1_ma.screen	1	screen	2d/mv/sb03/PLB_NL/bg1_ma.NSCR_	2d/mv/sb03/PLB_NL/bg1_m.NCGR_	2d/mv/sb03/OP_03_04/bg_m.NCLR_	-
 2d/mv/sb03/PLB_NL/bg1_ma.screen	2	screen	2d/mv/sb03/OP_03_04/bg1_ma.NSCR_	2d/mv/sb03/OP_03_04/bg1_m.NCGR_	2d/mv/sb03/OP_03_04/bg_m.NCLR_	-
-2d/mv/sb03/PLB_NL/bg1_mb.screen	1	screen	2d/mv/sb03/PLB_NL/bg1_mb.NSCR_	2d/mv/sb03/PLB_NL/bg1_m.NCGR_	2d/mv/sb03/PLB_NL/bg_m.NCLR_	-
+2d/mv/sb03/PLB_NL/bg1_mb.screen	1	screen	2d/mv/sb03/PLB_NL/bg1_mb.NSCR_	2d/mv/sb03/PLB_NL/bg1_m.NCGR_	2d/mv/sb03/OP_03_04/bg_m.NCLR_	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	2	screen	2d/mv/sb03/OP_03_04/bg1_mb.NSCR_	2d/mv/sb03/OP_03_04/bg1_m.NCGR_	2d/mv/sb03/OP_03_04/bg_m.NCLR_	-
 2d/mv/sb03/PLB_NL/bg1_s.screen	1	screen	2d/mv/sb03/PLB_NL/bg1_s.NSCR_	2d/mv/sb03/PLB_NL/bg1_s.NCGR_	2d/mv/sb03/PLB_NL/bg_s.NCLR_	-
 2d/mv/sb03/PLB_NL/bg2_s.screen	1	screen	2d/mv/sb03/PLB_NL/bg2_s.NSCR_	2d/mv/sb03/PLB_NL/bg2_s.NCGR_	2d/mv/sb03/PLB_NL/bg_s.NCLR_	-
@@ -2818,3 +2818,4 @@ id	copy	kind	map	tiles	palette	more
 3d/tut_nextbg.tex	1	tex	-	3d/tut_nextbg.ntft_	3d/tut_nextbg.ntfp_	-
 3d/tut_nextbtn.tex	1	tex	-	3d/tut_nextbtn.ntft_	3d/tut_nextbtn.ntfp_	-
 3d/tut_norm.tex	1	tex	-	3d/tut_norm.ntft_	3d/tut_norm.ntfp_	-
+2d/if/glow.cells	1	cells	2d/if/glow.NCER_	2d/if/glow.NCGR_	2d/if/glow.NCLR_	-

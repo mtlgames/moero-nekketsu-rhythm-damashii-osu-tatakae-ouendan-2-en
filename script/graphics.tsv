@@ -850,7 +850,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s01/KNB_02/bg1_s.screen	bubble	2d/mv/s01/KNB_02/bg1_s.NCGR_	yes	サイフ/忘れた・・・	vertical
 2d/mv/s01/KNB_03/bg2_s.screen	bubble	2d/mv/s01/KNB_03/bg2_s.NCGR_	yes	母より	handwritten on a tilted envelope inside a thought cloud
 2d/mv/s01/KNB_03/obj_s.cells	sfx	2d/mv/s01/KNB_03/obj_s.NCGR_	yes	ハッ	hand lettering; two empty bubble dots beside it
-2d/mv/s01/KNB_04/obj_s.cells	bubble	2d/mv/s01/KNB_04/obj_s.NCGR_	yes	ダッシュだ！ | 剛、ちょっと/待って！ | ゴン | ゴン	vertical; the two ゴン are sfx hand lettering; name: 剛
+2d/mv/s01/KNB_04/obj_s.cells	bubble	2d/mv/s01/KNB_04/obj_s.NCGR_	yes	ダッシュだ！ | 剛、ちょっと/待って！ | ゴソ | ゴソ	vertical; the two ゴソ are sfx hand lettering; name: 剛
 2d/mv/s01/KNB_05/bg1_s.screen	sign	2d/mv/s01/KNB_05/bg1_s.NCGR_	yes	母より	handwritten on an envelope, tilted
 2d/mv/s01/KNB_05/bg2_s.screen	bubble	2d/mv/s01/KNB_05/bg2_s.NCGR_	yes	後で/読みなさい	vertical
 2d/mv/s01/KNB_06_BD/bg1_s.screen	sign	2d/mv/s01/KNB_06_BD/bg1_s.NCGR_	yes	ジャガイモ/ニンジン/ブタ肉/買ってきて。/お金は出しといて！/母より	handwritten on a tilted letter; red wavy underlines under 買ってきて。 and お金は出しといて！
@@ -877,7 +877,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s01/OP_01_02/obj_s.cells	bubble	2d/mv/s01/OP_01_02/obj_s.NCGR_	yes	うわー！/もうこんな/時間だ！ | ギャハハハハ | 花田 剛(24)/ただいま/就職活動中 | エントリーシート/どこだっ!?	vertical; two bubbles, one hand-lettered laugh and one name caption in outlined type, separate sprites
 2d/mv/s01/OP_03_04/bg0_m.screen	sign	2d/mv/s01/OP_03_04/bg0_m.NCGR_	yes	うま?	headline of the father's newspaper at the right edge, tiny, cut off
 2d/mv/s01/OP_03_04/bg0_s.screen	label	2d/mv/s01/OP_03_04/bg0_s.NCGR_	yes	エントリー/シート | 5?レース/3-6/3-5	caption エントリーシート over the panel; the form is rotated about 75 degrees with horse race bets in handwriting; mark after 5 unclear; tiny printed エントリーシート heading on the form; scribbles at its foot
-2d/mv/s01/OP_03_04/bg1_m.screen	bubble	2d/mv/s01/OP_03_04/bg1_m.NCGR_	yes	もう後がない/んだよー!! | もう99社も/落ちて今日が/最後の1社！ | 不採用 | 不採用 | 残念 | ダメ	vertical; two bubbles in the picture; 不採用, 残念, ダメ are handwritten on tilted papers, some partly covered
+2d/mv/s01/OP_03_04/bg1_m.screen	bubble	2d/mv/s01/OP_03_04/bg1_m.NCGR_	yes	もう後がない/んだよー!! | もう99社も/落ちて今日が/最後の1社！ | 不採用 | 不採用 | 残念 | ダメ | ダメ	vertical; two bubbles in the picture; 不採用, 残念, ダメ are handwritten on tilted papers, some partly covered
 2d/mv/s01/OP_03_04/bg1_s.screen	label	2d/mv/s01/OP_03_04/bg1_s.NCGR_	yes	会社案内 | ?ャガイモ/ネギ	caption 会社案内 over the panel; handwriting in the booklet is vertical and tilted, its first letter hidden by the caption (ジャガイモ)
 2d/mv/s01/OP_03_04/bg2_s.screen	label	2d/mv/s01/OP_03_04/bg2_s.NCGR_	yes	履歴書 | 履歴書	caption on the panel; second one is a tiny blurred heading on the paper plane
 2d/mv/s01/OP_03_04/obj_m.cells	bubble	2d/mv/s01/OP_03_04/obj_m.NCGR_	yes	ん？	vertical
@@ -1188,7 +1188,7 @@ id	kind	tiles	used	jp	notes
 2d/mv/s04/KNB_05_BD/obj_s.cells	bubble	2d/mv/s04/KNB_05_BD/obj_s.NCGR_	yes	ねばー | ドン！	ねばー is a vertical balloon; ドン！ is yellow-red sfx lettering in its own sprite
 2d/mv/s04/KNB_05_GD/bg0_s.screen	sfx	2d/mv/s04/KNB_05_GD/bg0_s.NCGR_	yes	ワー	vertical; white-yellow-red lettering over the crowd picture
 2d/mv/s04/KNB_05_GD/bg2_s.screen	bubble	2d/mv/s04/KNB_05_GD/bg2_s.NCGR_	yes	ねばぁ	vertical
-2d/mv/s04/KNB_06_BD/bg1_s.screen	bubble	2d/mv/s04/KNB_06_BD/bg1_s.NCGR_	yes	さてと… | 転職/MAGAZINE	vertical; さてと… is loose hand lettering; 転職/MAGAZINE is the small tilted magazine cover (sign)
+2d/mv/s04/KNB_06_BD/bg1_s.screen	bubble	2d/mv/s04/KNB_06_BD/bg1_s.NCGR_	yes	さてと… | 転職	vertical; さてと… is loose hand lettering; 転職 is on the small tilted magazine cover (sign), over MAGAZINE, which stays as drawn
 2d/mv/s04/KNB_06_BD/obj_s.cells	bubble	2d/mv/s04/KNB_06_BD/obj_s.NCGR_	yes	兄ちゃんの | 根性なしー	vertical
 2d/mv/s04/KNB_06_GD/bg2_s.screen	bubble	2d/mv/s04/KNB_06_GD/bg2_s.NCGR_	yes	海老山、/土俵際で/すごい粘り/だー!!	vertical; loudspeaker balloon; name: 海老山
 2d/mv/s04/KNB_06_GD/bg3_s.screen	bubble	2d/mv/s04/KNB_06_GD/bg3_s.NCGR_	yes	海老山、/迫力の/押し出しだ/パオーン!!	vertical; loudspeaker balloon; name: 海老山
@@ -2801,3 +2801,4 @@ nested/trial/3d/glow3d.tex	label	rom/trial.srl:3d/glow3d.ntft_ rom/tutorial.srl:
 nested/trial/3d/hk/next.tex	label	rom/trial.srl:3d/hk/next.ntft_	yes	次へ	button, tiny letters under an arrow
 nested/trial/3d/osu_text.tex	label	rom/trial.srl:3d/osu_text.ntft_	yes	押忍! GO!	押忍! and GO! are separate pieces
 nested/trial/3d/text_mawase.tex	label	rom/trial.srl:3d/text_mawase.ntft_ rom/tutorial.srl:3d/text_mawase.ntft_	yes	回せ!	blue spinner prompt
+2d/if/glow.cells	label	2d/if/glow.NCGR_	yes	喝/100 | 喝/300 | 激/300	hit marks on the top screen, as in 3d/glow3d.tex; overlooked by the survey, found on the QA tour

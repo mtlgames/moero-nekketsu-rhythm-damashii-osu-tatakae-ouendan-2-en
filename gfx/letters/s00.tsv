@@ -353,8 +353,8 @@ id	op	where	style	text
 2d/mv/s00/close/obj_s.cells	text	124,30,70,90	bubble:13-18	Come back and do it right!!
 2d/mv/s00/PLA_GK/obj_s.cells	fill	32,9,66,60	#ffffff	-
 2d/mv/s00/PLA_GK/obj_s.cells	text	31,11,66,62	bubble:14-20	THAT'S THE WAY!!
-2d/mv/s00/KNG_02/obj_s.cells	cell	1,-22,-89,64,80,0,176	-	-
-2d/mv/s00/KNG_02/obj_s.cells	text	0,176,64,80	bubble:18-26	LOVE!!
+2d/mv/s00/KNG_02/obj_s.cells	cell	1,-17,-89,64,80,0,176	-	-
+2d/mv/s00/KNG_02/obj_s.cells	text	0,176,64,80	bubble:18-23	LOVE!!
 2d/mv/s00/KNG_02/obj_s.cells	cell	2,-15,-104,64,80,72,176	-	-
 2d/mv/s00/KNG_02/obj_s.cells	text	72,176,64,80	bubble:15-20	Don't forget it!
 2d/mv/s00/KNF_05/bg1_s.screen	fill	25,22,23,80	#ffffff	-
@@ -370,16 +370,18 @@ id	op	where	style	text
 2d/mv/s00/KNF_06/obj_s.cells	text	0,100,64,40	sfx:20-28:#000000:#ffffff::3:-38	TUMP
 2d/mv/s00/KNF_06/obj_s.cells	text	72,102,64,36	sfx:20-28:#000000:#ffffff::3:-55	YELP!
 2d/mv/s00/KNB_02/obj_s.cells	cell	12,0,-30,88,32,0,344	-	-
-2d/mv/s00/KNB_02/obj_s.cells	text	0,344,88,32	sfx:24-30:#ffffc0>#ff0000:#000000::2	TAP!
-2d/mv/s00/KNB_02/obj_s.cells	fill	268,236,32,32	-	-
+2d/mv/s00/KNB_02/obj_s.cells	text	0,344,88,32	sfx:24-30:#ffff00>#ff0000:#000000::2	TAP!
+2d/mv/s00/KNB_02/obj_s.cells	cell	25,-15,-14,64,32,96,344	-	-
+2d/mv/s00/KNB_02/obj_s.cells	cell	27,-14,-15,64,32,168,344	-	-
 2d/mv/s00/KNB_02/obj_s.cells	fill	304,236,32,32	-	-
-2d/mv/s00/KNB_02/obj_s.cells	fill	340,236,32,32	-	-
 2d/mv/s00/KNB_02/obj_s.cells	fill	376,236,32,32	-	-
-2d/mv/s00/KNB_02/obj_s.cells	text	270,236,27,32	sfx:14-19:#ffb0ff>#5010d0:#000000::2	CHE
-2d/mv/s00/KNB_02/obj_s.cells	text	306,236,27,32	sfx:14-19:#ffb0ff>#5010d0:#000000::2	ER
-2d/mv/s00/KNB_02/obj_s.cells	text	342,236,27,32	sfx:14-19:#ffb0ff>#5010d0:#000000::2	FAI
-2d/mv/s00/KNB_02/obj_s.cells	text	378,236,27,32	sfx:14-19:#ffb0ff>#5010d0:#000000::2	LED
+2d/mv/s00/KNB_02/obj_s.cells	text	96,344,34,32	sfx:20:#ffb0ff>#5010d0:#000000:r:2	CHE
+2d/mv/s00/KNB_02/obj_s.cells	text	128,344,30,32	sfx:20:#ffb0ff>#5010d0:#000000:l:2	ER
+2d/mv/s00/KNB_02/obj_s.cells	text	168,344,32,32	sfx:20:#ffb0ff>#5010d0:#000000:r:2	FAI
+2d/mv/s00/KNB_02/obj_s.cells	text	198,344,30,32	sfx:20:#ffb0ff>#5010d0:#000000:l:2	LED
 2d/mv/s00/KNB_02/obj_s.cells	fill	196,272,32,32	-	-
 2d/mv/s00/KNB_02/obj_s.cells	text	196,278,22,24	sfx:18-22:#ffe000:#000000::2	KI
 2d/mv/s00/KNB_02/obj_s.cells	poly	442,280,468,278,475,295,470,313,442,314,436,297	#e81800	-
-2d/mv/s00/KNB_02/obj_s.cells	text	434,280,44,36	bubble:13-16:#ffff60:#000000::2	SUPER\n300
+2d/mv/s00/KNB_02/obj_s.cells	poly	447,284,455,290,465,283,465,292,473,298,465,303,468,311,457,307,450,312,449,304,440,300,449,295	#f89800	-
+2d/mv/s00/KNB_02/obj_s.cells	poly	451,290,459,293,464,291,463,299,467,303,458,304,452,306,450,300,446,296,452,295	#f8d800	-
+2d/mv/s00/KNB_02/obj_s.cells	text	434,280,44,36	bubble:13-16:#ffffc0>#ffa000:#000000::2	SUPER\n300

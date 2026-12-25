@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phase 7 is done: `docs/polish.md` is ticked and the one-command check is green.
-  (Phase 5's check, `boxtour.py check`, reads shots in `work/qa/`, not in git: on a fresh clone run `boxtour.py` first.)
+- **Phase:** 9. Release: not started. Phase 8 passed (`tools/tour.py check` exits 0).
+  (Phase 5's check, `boxtour.py check`, and Phase 8's `tour.py check` read shots and verdicts in `work/qa/`, not in git.)
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: `docs/re/` (files, text, graphics). The game has no script and no text engine: apart from the banner and six
@@ -53,15 +53,28 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `tools/fresh.py` knows which runs and shots a new build changed, so only those are taken again. Fixed on the way: badges in
     wrong colours, texts hidden behind other art, off-centre buttons, name plates under the Back button, message strips that
     leaked into each other, the blinking dots on top of the words (`tools/dots.py`, D21).
+    The review agent (`antigravity:gemini-4-neon-high`) reviewed all 1,529 sheets beside the original, with repair rounds
+    fixing `preview/OS14_*` (`あと 2日` background calendar healed), `m03/KNC_05_AGD`, `s01/OP_03_04` (blank rejection slip
+    and `REJECTED` edge), `s05/OP_05_06`, `s05/KNA_02_GD`, `s05/PLA_NL`, `s05/ED_03`, `s11/OP_01_02` (`Pensions`), `s11/PLC_NL`
+    (`EEEEK!`), `s11/ED_05` (white `Tickets` sign), `s14/IN_01_e` (`Cheering` book cover), and `cmc/CM_01A_x` (`HERE WE GO!`
+    spacing). `flow/play_OS07` settles to frame 1130 so `s07/IN_03_e/bg1_s` (5C3) is covered (`2,726/2,731` shown, 5 waived,
+    0 failing). What stayed on purpose or was verified false positive (with evidence in `work/qa/verdicts/waived_phase8.tsv`):
+    `map_3_*` (raw `s_00400`/`s_00560` identical geometry), `Score` colour reports (6x zoom cyan-blue matching JP),
+    `preview_009`/`010` (shot-viewer leftover; clean in `card_OS05_002` and standalone `view.py`), `s01_019` (sequential bubbles
+    at frames 0 and 45), `sb01_006` (original shake line), `OS13_good_001` (matches JP `ギリッ`), `s11_001`/`s11_028`/`s11_029`
+    (`鬼` kept per D10), and `s05_003`/`s05_019`/`s05_024` (tight SFX boxes). `tools/tour.py check` exits 0.
 - **Not covered by the debug tool:** screen 0x3 never comes up; wireless screens run with made-up players, and some of their
   dialogs and models were only seen by loading them in place of another file (SWAP); thumbnails of the parts on the result
   screen show only after a song that was really played (the `song_*` runs of `boxtour.py`).
-- **Next (phase 8, QA in the emulator):**
-  1. Tour the English build with the debug tool (`tools/debug/check.py`, `explore.py`, `view.py --all`) and make contact sheets for
-     `work/qa/manifest.tsv`; have them reviewed with the skill's `vqa.py`, as `tools/review.py pictures` does for the pictures.
-  2. Every row of `script/graphics.tsv` in English in a zoomed cold-boot shot; stress saves (`tools/debug/save.py`); the skill's
-     `inkbox.py` and `textcover.py`.
-  3. Edit the `check` of phase 8 in `docs/status.json`: `$SKILL` is not a variable, use `$(python tools/skill.py)`.
+- **Next (phase 9, Release):**
+  1. Refresh/clear the two gitignored Phase-6 review caches in `work/qa/` before `release.py`: `work/qa/story/verdicts` has 2
+     false-positive `issue` verdicts (`02_stage_1_the_job_hunter` — `s01/KNC_03_GD` is sequential `[0] A priceless | [45] treasure!`;
+     `15_stage_14_the_romance_novelist` — `s14/OP_03_04` is already `[540] Without love... | [540] ...I can't write!` left-to-right
+     per `order.py list`), and `work/qa/pictures/verdicts` has 40 stale atlas-pair notes on pictures already passed in-game by
+     `tools/tour.py check` (the deterministic tests in `test_pictures.py` and `test_script.py` all pass).
+  2. Write/update `tools/release.py --version X.Y` and run it (build, tests, smoke, `jp_left.py`, every QA manifest, `textcover.py`,
+     `boxes.py`, `docs/polish.md`, README hashes, debug tool off, patch re-applied and verified, zip).
+  3. Never run `gh release create` or change the repo's visibility; stop at a built and verified release zip.
 - **How text is changed:** `tools/batches.py fix FILE --since none` for the script, the same words in `gfx/letters/`
   (`tools/reletter.py`), then `tools/preview.py check SCENE`, `tools/offscreen.py SCENE` and `tools/order.py`. `tools/debug/oneshot.py` plays a
   shot in the game with only its own pictures lettered: it shows when each bubble comes up (decision D15, D16). Any change makes its verdicts stale: `tools/review.py pictures`

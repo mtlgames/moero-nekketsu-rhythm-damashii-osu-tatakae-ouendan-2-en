@@ -224,6 +224,8 @@ def sheets(rows, frames):
 def find(folder=SHOTS, scenes=()):
     """(jobs, ids of the lettered pictures in no measurable place, screenshots, rows): a row = (picture id, text, shot, cell,
     None or (hidden, contrast, frame, box on the screens, frames that show it as well)) for every place of every text."""
+    if newer := [p.name for p in letter.LETTERS.glob("*.tsv") if p.stat().st_mtime > view.ROM.stat().st_mtime]:
+        sys.exit(f"{', '.join(newer)} changed after build/: the shots don't show that lettering. Run tools/build.py first")
     where, ops, frames = places(), letter.operations(), story.screenshots(folder)
     if not frames:
         sys.exit(f"no screenshots in {folder}: run tools/debug/view.py first (see the top of this file)")

@@ -31,7 +31,7 @@ id	op	where	style	text
 2d/mv/misc/endroll/bg5_s.screen	text	0,137,256,16	bubble:12-13:#ffffff	<Graphics Supervisor>
 2d/mv/misc/endroll/bg5_s.screen	text	0,153,256,16	bubble:12-15:#ffffff	Akinori Ozawa
 2d/mv/misc/endroll/bg5_s.screen	text	0,190,256,16	bubble:12-13:#ffffff	<Planning>
-2d/mv/misc/endroll/bg5_s.screen	text	0,207,256,16	bubble:12-15:#ffffff	Tomoya Hariguchi, Shinya Matsumoto, Katsuhiro Nagae
+2d/mv/misc/endroll/bg5_s.screen	text	7,207,242,16	bubble:11-13:#ffffff	Tomoya Hariguchi, Shinya Matsumoto, Katsuhiro Nagae
 2d/mv/misc/endroll/bg7_s.screen	fill	0,0,256,256	#000000	-
 2d/mv/misc/endroll/bg7_s.screen	text	0,20,256,16	bubble:12-13:#ffffff	<Main Program>
 2d/mv/misc/endroll/bg7_s.screen	text	0,37,256,16	bubble:12-15:#ffffff	Tetsuhide Okada, Robert Ota Dieterich
@@ -163,7 +163,7 @@ id	op	where	style	text
 2d/mv/misc/endroll/bg29_s.screen	text	86,18,84,16	bubble:11-13:#ffffff	Yuka Hirota,
 2d/mv/misc/endroll/bg29_s.screen	text	171,18,84,16	bubble:11-13:#ffffff	NoB
 2d/mv/misc/endroll/bg29_s.screen	text	1,36,84,16	bubble:11-13:#ffffff	Singman,
-2d/mv/misc/endroll/bg29_s.screen	text	86,36,84,16	bubble:11-13:#ffffff	Ayako Kawashima,
+2d/mv/misc/endroll/bg29_s.screen	text	77,36,88,16	bubble:11-13:#ffffff	Ayako Kawashima,
 2d/mv/misc/endroll/bg29_s.screen	text	170,36,84,16	bubble:11-13:#ffffff	Hiroshi Takemoto
 2d/mv/misc/endroll/bg29_s.screen	text	1,54,84,16	bubble:11-13:#ffffff	MoJo,
 2d/mv/misc/endroll/bg29_s.screen	text	86,54,84,16	bubble:11-13:#ffffff	Sumisa Tsuji,
@@ -185,7 +185,7 @@ id	op	where	style	text
 2d/mv/misc/endroll/bg29_s.screen	text	171,184,84,16	bubble:11-13:#ffffff	Mai Goto
 2d/mv/misc/endroll/bg29_s.screen	text	1,202,84,16	bubble:11-13:#ffffff	Yukie Abe,
 2d/mv/misc/endroll/bg29_s.screen	text	86,202,84,16	bubble:11-13:#ffffff	Maya Tanaka,
-2d/mv/misc/endroll/bg29_s.screen	text	171,202,84,16	bubble:11-13:#ffffff	Toshiyuki Kusuda
+2d/mv/misc/endroll/bg29_s.screen	text	166,202,84,16	bubble:11-13:#ffffff	Toshiyuki Kusuda
 2d/mv/misc/endroll/bg29_s.screen	text	1,220,84,16	bubble:11-13:#ffffff	Kenta Miyake,
 2d/mv/misc/endroll/bg29_s.screen	text	86,220,84,16	bubble:11-13:#ffffff	Shuhei Hisayama,
 2d/mv/misc/endroll/bg29_s.screen	text	171,220,84,16	bubble:11-13:#ffffff	Ryo Majima
@@ -216,16 +216,19 @@ id	op	where	style	text
 2d/mv/misc/endroll/bg33_s.screen	text	0,154,256,20	bubble:14-16:#ffffff	Thank you for all the love and cheers!!
 2d/mv/misc/endroll/bg33_s.screen	text	0,178,256,22	bubble:18-20:#ffffff	Thanks for playing!!
 2d/mv/misc/endroll/bg4_s.screen	poly	126,155,149,154,156,190,153,197,137,200,131,182	#000000	-
+2d/mv/misc/endroll/bg4_s.screen	fill	127,168,3,7	#000000	-
+2d/mv/misc/endroll/bg4_s.screen	fill	155,185,2,6	#000000	-
+2d/mv/misc/endroll/bg4_s.screen	fill	154,193,2,4	#000000	-
 2d/mv/misc/endroll/bg4_s.screen	text	126,170,40,16	narrow:11-12:#ffffff::::10	WINNER
 2d/mv/misc/continue/bg0_m.screen	fill	130,164,126,40	#000000	-
-2d/mv/misc/continue/bg0_m.screen	text	100,172,148,24	bubble:18-20:#ffffff::r	To Be Continued
+2d/mv/misc/continue/bg0_m.screen	text	100,165,148,24	bubble:18-20:#ffffff::r	To Be Continued
 2d/mv/misc/msg/bg0_s.screen	fill	0,16,256,92	#000000	-
 2d/mv/misc/msg/bg0_s.screen	text	4,20,248,82	bubble:14-16:#ffffff	This is a rhythm action game.\nFor the best experience, please wear\nheadphones or turn the volume up\nenough to hear the music clearly.
 2d/mv/misc/allclr/obj_m.cells	clear	56,0,92,64	-	-
 2d/mv/misc/allclr/obj_m.cells	cell	0,-36,-32,72,64,56,0	-	-
 2d/mv/misc/allclr/obj_m.cells	text	58,0,68,64	sfx:24-30:#101010:#ffffff::3	The\nEnd
 2d/mv/misc/title/obj_s.cells	clear	0,0,136,24	-	-
-2d/mv/misc/title/obj_s.cells	text	0,1,136,22	bubble:18-20:#fff040>#ff8000:#101010::2	Touch to Start
+2d/mv/misc/title/obj_s.cells	text	0,1,136,22	bubble:18-20:#ffffbd>#ff8308:#000000::2	Touch to Start
 2d/mv/misc/title/obj_s.cells	poly	147,17,162,8,197,62,182,71	#f01820	-
 2d/mv/misc/title/obj_s.cells	text	142,6,60,66	bubble:12-14:#ffffff:#900000::1:-58	Cheer Practice
 2d/mv/misc/title/obj_s.cells	poly	215,17,230,8,265,62,250,71	#f01820	-

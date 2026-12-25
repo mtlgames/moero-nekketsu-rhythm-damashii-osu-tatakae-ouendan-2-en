@@ -24,7 +24,7 @@ from skill import SKILL
 REPO = Path(__file__).resolve().parent.parent
 STORY = REPO / "work/qa/story"
 PICTURES = REPO / "work/qa/pictures"
-AGENT = "claude:claude-opus-5-6:high"
+AGENT = "antigravity:gemini-4-neon-high"
 SCRIPTS = Path(SKILL) / "scripts"
 
 

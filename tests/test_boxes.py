@@ -41,7 +41,7 @@ def test_the_shots_show_their_pictures():
 def test_boxes_seen_by_eye_are_few_and_described():
     rows = [r for r in box_rows() if r[4].startswith("by eye")]
     assert all(len(r[4]) > 20 for r in rows)
-    assert len(rows) <= 36
+    assert len(rows) <= 37
     assert [r["id"] for r in seen_rows() if r["id"] not in {b[0] for b in box_rows()}] == []
 
 

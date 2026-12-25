@@ -9,6 +9,7 @@ tiles	map	kind	room
 2d/hk/hscr_stamp.NCGR_	2d/hk/hscr_stamp.NSCR_	screen	512
 2d/hk/num.NCGR_	2d/hk/num.NCER_	cells	1024
 2d/hk/rank.NCGR_	2d/hk/rank.NCER_	cells	1024
+2d/if/glow.NCGR_	2d/if/glow.NCER_	cells	1024
 2d/if/score_num.NCGR_	2d/if/score_num.NCER_	cells	1024
 2d/if/skipbtn.NCGR_	2d/if/skipbtn.NCER_	cells	1024
 2d/menu/co-op_ttl.NCGR_	2d/menu/co-op_ttl.NCER_	cells	1024

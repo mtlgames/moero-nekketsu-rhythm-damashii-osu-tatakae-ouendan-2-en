@@ -28,5 +28,7 @@ lower piece in the shape of the piece that lies on it in the game is no fault. C
 a bit small, a plate that covers unimportant background).
 Kept on purpose: the squad's 応援 star crest, single-kanji emblems on clothes and props, the title's brush logo, song credits, and
 lettering too small to read at the game's own size (half of what you see). On the stage previews (2d/mv/preview) the slim black
-band with gold rules behind the caption is the design of all of them (D20).
+band with gold rules behind the caption is the design of all of them (D20). On the face panels of the countdown and the results
+(2d/mv/cmc) the dark red spiky burst with a black rim behind the English is the design (D23): it is as big as the brush character
+it replaces, and may cover a forehead or a cap like that did.
 Do not judge the translation. Do not guess: name only what you can see.

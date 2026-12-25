@@ -90,6 +90,26 @@ original and English). The words are final; only their lettering changes.
    would find nothing. Then `preview.py check SCENE`. Don't run `preview.py pairs|game|warp`, `tools/review.py` or the build.
 7. A finding that is wrong (kept on purpose, no fault in the picture): leave it, report `NOTFIXED	id	reason`.
 
+## Repairs after the QA tour
+Your prompt names findings files `work/qa/repairs/<scene>.txt`: `sheet.png  what a reviewer saw`, on screenshots of the game. A sheet has
+the English on its left half and the original on its right, each moment labelled `scene or movie shot, frame`.
+1. Open the sheet (Read shows it), find the fault, then the picture: for `movies/` the shot's name is in the column `shot` of
+   `script/text.tsv`, and pictures of a shot lie in `2d/mv/<scene>/<shot>/`; for the other sheets `work/qa/tour_run/en/<sheet name without
+   _001>/log.txt` lists the files the screen loaded. Many findings share one picture: fix it once, and its sister pictures with it.
+2. Fix every fault a player could notice: Japanese left, letters cut off or on an outline, a bubble's text off-centre, clogged letters,
+   art that a wipe damaged (flat blocks, lost gradients or streaks, seams, specks), wrong colours. The original is the measure. For
+   damaged art undo the cause: a smaller wipe that follows the letters, `heal` with the exact colours, `join`, `copy` from a clean sister
+   picture, instead of a `fill` or `clear` over everything. Text too wide: a wider bubble, two lines, a smaller size (dialogue
+   never under 11), then `SHORTER`.
+3. Not a fault, report `NOTFIXED	sheet	reason` (one line per cause, not per sheet): what looks the same in the original, what is up at
+   another frame, what is kept on purpose (`docs/visual-qa-brief.md`, the list after "ok, not a fault"), and what is not a lettering matter.
+   A label of the interface (Score, KI, Skip, Combo) on a movie sheet belongs to the agent of the menus: skip it.
+4. Look at the result with `python -X utf8 tools/preview.py show ID ID..` (at most 12 at once) until a strict reviewer would find nothing, then
+   `preview.py check SCENE` and `offscreen.py SCENE`. Don't run `preview.py pairs|game|warp`, `tools/review.py`, `tools/tour.py` or the build:
+   the machine is short of memory, the controller does it once for everybody.
+5. `gfx/letters/menu.tsv` has several writers at a time: only change lines of your own pictures, with small Edits, never rewrite the file.
+   When an Edit says the file changed, Read the few lines again and repeat it.
+
 ## Report (your final message, under 40 lines)
 Per scene: the last line of `check` (or what is left, which should be only the SHORTER/KEEP rows), then the SHORTER, KEEP,
 MOVE and TEXT lines, tab separated, exactly in those forms.

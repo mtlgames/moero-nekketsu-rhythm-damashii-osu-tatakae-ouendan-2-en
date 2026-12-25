@@ -2,23 +2,17 @@ id	op	where	style	text
 2d/mv/sb03/OP_01_02/bg0_s.screen	fill	56,6,52,41	#000000	-
 2d/mv/sb03/OP_01_02/bg0_s.screen	fill	58,8,48,37	#ffffff	-
 2d/mv/sb03/OP_01_02/bg0_s.screen	text	59,9,46,35	narrow:13-16	Yoshida\nResidence
-2d/mv/sb03/OP_01_02/obj_s.cells	cell	0,-12,-85,88,96,0,136	-	-
+2d/mv/sb03/OP_01_02/obj_s.cells	cell	0,-8,-85,80,96,0,136	-	-
 2d/mv/sb03/OP_01_02/obj_s.cells	copy	0,136,30,64,0,0	-	-
 2d/mv/sb03/OP_01_02/obj_s.cells	copy	0,200,30,32,0,64	-	-
 2d/mv/sb03/OP_01_02/obj_s.cells	copy	30,136,8,64,22,0	-	-
 2d/mv/sb03/OP_01_02/obj_s.cells	copy	30,200,8,32,22,64	-	-
 2d/mv/sb03/OP_01_02/obj_s.cells	copy	38,136,8,64,22,0	-	-
 2d/mv/sb03/OP_01_02/obj_s.cells	copy	38,200,8,32,22,64	-	-
-2d/mv/sb03/OP_01_02/obj_s.cells	copy	46,136,8,64,22,0	-	-
-2d/mv/sb03/OP_01_02/obj_s.cells	copy	46,200,8,32,22,64	-	-
-2d/mv/sb03/OP_01_02/obj_s.cells	copy	54,136,34,64,30,0	-	-
-2d/mv/sb03/OP_01_02/obj_s.cells	copy	54,200,34,32,30,64	-	-
-2d/mv/sb03/OP_01_02/obj_s.cells	fill	17,147,13,60	#ffffff	-
-2d/mv/sb03/OP_01_02/obj_s.cells	fill	30,147,8,60	#ffffff	-
-2d/mv/sb03/OP_01_02/obj_s.cells	fill	38,147,8,60	#ffffff	-
-2d/mv/sb03/OP_01_02/obj_s.cells	fill	46,147,8,60	#ffffff	-
-2d/mv/sb03/OP_01_02/obj_s.cells	fill	54,147,4,60	#ffffff	-
-2d/mv/sb03/OP_01_02/obj_s.cells	text	14,164,46,30	narrow:14-18	MOOOM!!
+2d/mv/sb03/OP_01_02/obj_s.cells	copy	46,136,34,64,30,0	-	-
+2d/mv/sb03/OP_01_02/obj_s.cells	copy	46,200,34,32,30,64	-	-
+2d/mv/sb03/OP_01_02/obj_s.cells	fill	17,147,35,60	#ffffff	-
+2d/mv/sb03/OP_01_02/obj_s.cells	text	11,161,50,24	narrow:13-15	MOOOM!!
 2d/mv/sb03/OP_01_02/obj_s.cells	cell	1,-16,-55,80,64,96,136	-	-
 2d/mv/sb03/OP_01_02/obj_s.cells	copy	96,136,26,64,68,0	-	-
 2d/mv/sb03/OP_01_02/obj_s.cells	copy	122,136,8,64,86,0	-	-
@@ -48,7 +42,7 @@ id	op	where	style	text
 2d/mv/sb03/OP_01_02/bg0_ma.screen	fill	110,16,22,60	#ffffff	-
 2d/mv/sb03/OP_01_02/bg0_ma.screen	fill	124,18,12,52	#ffffff	-
 2d/mv/sb03/OP_01_02/bg0_ma.screen	text	3,14,42,62	narrow:12-15	Oh dear,\nyou still\ncared\nabout\nthose?
-2d/mv/sb03/OP_01_02/bg0_ma.screen	text	103,13,33,62	narrow:11-12	They\nwere\nfalling\napart, so\nI threw\nthem out
+2d/mv/sb03/OP_01_02/bg0_ma.screen	text	103,10,32,62	narrow:11	They\nwere\nfalling\napart, so\nI threw\nthem out.
 2d/mv/sb03/OP_01_02/bg0_ma.screen	fill	48,62,37,23	#ffffff/#000000	-
 2d/mv/sb03/OP_01_02/bg0_ma.screen	text	49,64,35,19	bubble:12-14	Sorry!
 2d/mv/sb03/OP_01_02/bg0_mb.screen	fill	2,6,41,68	#ffffff	-
@@ -58,7 +52,7 @@ id	op	where	style	text
 2d/mv/sb03/OP_01_02/bg0_mb.screen	fill	110,16,22,60	#ffffff	-
 2d/mv/sb03/OP_01_02/bg0_mb.screen	fill	124,18,12,52	#ffffff	-
 2d/mv/sb03/OP_01_02/bg0_mb.screen	text	3,14,42,62	narrow:12-15	Oh dear,\nyou still\ncared\nabout\nthose?
-2d/mv/sb03/OP_01_02/bg0_mb.screen	text	103,13,33,62	narrow:11-12	They\nwere\nfalling\napart, so\nI threw\nthem out
+2d/mv/sb03/OP_01_02/bg0_mb.screen	text	103,10,32,62	narrow:11	They\nwere\nfalling\napart, so\nI threw\nthem out.
 2d/mv/sb03/OP_01_02/bg0_mb.screen	fill	48,62,37,23	#ffffff/#000000	-
 2d/mv/sb03/OP_01_02/bg0_mb.screen	text	49,64,35,19	bubble:12-14	Sorry!
 2d/mv/sb03/OP_01_02/bg0_mb.screen	poly	40,104,65,113,63,121,62,128,58,140,54,150,58,154,57,159,48,167,36,167,34,150,40,130	#0031ff	-
@@ -75,16 +69,16 @@ id	op	where	style	text
 2d/mv/sb03/OP_03_04/bg0_s.screen	text	80,16,46,38	bubble:13-16	Mr.\nMonkey...
 2d/mv/sb03/OP_03_04/bg0_m.screen	poly	68,32,67,43,66,53,63,62,60,68,55,73,51,74,47,73,42,68,39,62,36,53,35,43,34,32,35,21,36,11,39,2,42,-4,47,-9,51,-10,55,-9,60,-4,63,2,66,11,67,21	#000000	-
 2d/mv/sb03/OP_03_04/bg0_m.screen	poly	66,32,65,42,64,52,62,60,58,67,55,71,51,72,47,71,44,67,40,60,38,52,37,42,36,32,37,22,38,12,40,4,43,-3,47,-7,51,-8,55,-7,58,-3,62,4,64,12,65,22	#ffffff	-
-2d/mv/sb03/OP_03_04/bg0_m.screen	text	36,11,31,44	narrow:13-16	Aw,\nman...
+2d/mv/sb03/OP_03_04/bg0_m.screen	text	36,11,31,44	narrow:12	Aw,\nman...
 2d/mv/sb03/OP_03_04/obj_s.cells	fill	149,11,15,44	#ffffff	-
 2d/mv/sb03/OP_03_04/obj_s.cells	text	142,18,28,28	narrow:11-14	Sorry!
-2d/mv/sb03/OP_03_04/obj_s.cells	cell	2,-37,-87,104,64,0,184	-	-
+2d/mv/sb03/OP_03_04/obj_s.cells	cell	2,-23,-51,104,64,0,184	-	-
 2d/mv/sb03/OP_03_04/obj_s.cells	text	0,186,104,56	bubble:14-16:#000000:#ffffff::2	I'll make\nsukiyaki\ntonight!
-2d/mv/sb03/OP_03_04/obj_s.cells	cell	3,-70,-23,64,48,112,232	-	-
-2d/mv/sb03/OP_03_04/obj_s.cells	text	112,244,64,24	bubble:14-16:#000000:#ffffff::2:-30	VROOOM
-2d/mv/sb03/OP_03_04/obj_s.cells	cell	4,0,-48,80,64,176,184	-	-
-2d/mv/sb03/OP_03_04/obj_s.cells	text	176,186,46,18	bubble:12-14:#000000:#ffffff::2	RATTLE
-2d/mv/sb03/OP_03_04/obj_s.cells	text	204,230,52,18	bubble:12-14:#000000:#ffffff::2	CLATTER
+2d/mv/sb03/OP_03_04/obj_s.cells	cell	3,-24,-59,64,64,112,232	-	-
+2d/mv/sb03/OP_03_04/obj_s.cells	text	112,248,64,32	bubble:14:#000000:#ffffff::2:-50	VROOOM
+2d/mv/sb03/OP_03_04/obj_s.cells	cell	4,-8,-48,80,64,176,184	-	-
+2d/mv/sb03/OP_03_04/obj_s.cells	text	179,187,46,18	bubble:12-14:#000000:#ffffff::2	RATTLE
+2d/mv/sb03/OP_03_04/obj_s.cells	text	204,215,52,18	bubble:12-14:#000000:#ffffff::2	CLATTER
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	128,87,14,19	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	185,106,3,6	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	185,103,7,4	#ffffff	-
@@ -92,12 +86,14 @@ id	op	where	style	text
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	131,100,11,26	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	187,105,5,10	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	186,112,3,12	#ffffff	-
-2d/mv/sb03/PLB_NL/bg1_ma.screen	text	123,102,25,18	narrow:12-14:#3e3e46	Fu...
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	191,104,31,10	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	188,113,34,41	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	186,122,3,34	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	188,154,24,20	#ffffff	-
-2d/mv/sb03/PLB_NL/bg1_ma.screen	text	187,105,33,52	narrow:11-13:#3e3e46	We've\nbeen\ndumped,\nsir...
+2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	184,112,4,16	#ffffff	-
+2d/mv/sb03/PLB_NL/bg1_ma.screen	fill	221,111,3,11	#ffffff	-
+2d/mv/sb03/PLB_NL/bg1_ma.screen	text	123,102,25,18	narrow:12-14:#000000	Fu...
+2d/mv/sb03/PLB_NL/bg1_ma.screen	text	187,105,33,52	narrow:11-13:#000000	We've\nbeen\ndumped,\nsir...
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	128,87,14,19	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	185,106,3,6	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	185,103,7,4	#ffffff	-
@@ -105,26 +101,26 @@ id	op	where	style	text
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	131,100,11,26	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	187,105,5,10	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	186,112,3,12	#ffffff	-
-2d/mv/sb03/PLB_NL/bg1_mb.screen	text	123,102,25,18	narrow:12-14:#3e3e46	Fu...
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	191,104,31,10	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	188,113,34,41	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	186,122,3,34	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	188,154,24,20	#ffffff	-
-2d/mv/sb03/PLB_NL/bg1_mb.screen	text	187,105,33,52	narrow:11-13:#3e3e46	We've\nbeen\ndumped,\nsir...
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	91,6,26,35	#ffffff	-
-2d/mv/sb03/PLB_NL/bg1_mb.screen	text	90,6,28,36	narrow:12-14:#3e3e46	NEEDS\nMEEE!!
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	2,4,38,40	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	2,42,20,12	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	5,52,11,12	#ffffff	-
-2d/mv/sb03/PLB_NL/bg1_mb.screen	text	3,10,37,40	bubble:13-16:#3e3e46	Fuka\nstill
+2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	184,112,4,16	#ffffff	-
+2d/mv/sb03/PLB_NL/bg1_mb.screen	fill	221,111,3,11	#ffffff	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	heal	8,94,10,17	*@lr	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	heal	15,76,5,6	*@lr	-
 2d/mv/sb03/PLB_NL/bg1_mb.screen	heal	9,79,10,4	*@tb	-
-2d/mv/sb03/PLB_NL/bg1_mb.screen	text	2,78,38,20	bubble:13-15:#3e3e46:#ffffff::2:8	WAAH!
-2d/mv/sb03/PLB_NL/bg1_mb.screen	heal	61,152,35,9	#ff0000~120/#000000~80+1@patch	-
-2d/mv/sb03/PLB_NL/bg1_mb.screen	heal	96,156,10,5	#ff0000~120/#000000~80+1@patch	-
-2d/mv/sb03/PLB_NL/bg1_mb.screen	rows	59,158,60,19	-	-
-2d/mv/sb03/PLB_NL/bg1_mb.screen	text	59,146,60,30	sfx:24-28:#000000:#ffffff::3:6	LEAP
+2d/mv/sb03/PLB_NL/bg1_mb.screen	text	123,102,25,18	narrow:12-14:#000000	Fu...
+2d/mv/sb03/PLB_NL/bg1_mb.screen	text	187,105,33,52	narrow:11-13:#000000	We've\nbeen\ndumped,\nsir...
+2d/mv/sb03/PLB_NL/bg1_mb.screen	text	90,6,27,36	narrow:12-14:#000000	NEEDS\nMEEE!!
+2d/mv/sb03/PLB_NL/bg1_mb.screen	text	3,10,37,40	bubble:13-16:#000000	Fuka\nstill
+2d/mv/sb03/PLB_NL/bg1_mb.screen	text	2,78,38,20	bubble:13-15:#000000:#ffffff::2:8	WAAH!
+2d/mv/sb03/PLB_NL/bg1_mb.screen	heal	61,146,56,30	#ff0000~120/#000000~80+1@patch	-
+2d/mv/sb03/PLB_NL/bg1_mb.screen	text	57,144,60,32	sfx:26-32:#ff0000:#000000::3:6	LEAP
 2d/mv/sb03/OP_05_06/bg0_s.screen	heal	92,1,40,17	#202941~90/#ffffff~90+1@patch	-
 2d/mv/sb03/OP_05_06/bg0_s.screen	fill	56,15,34,12	#cd7329:18	-
 2d/mv/sb03/OP_05_06/bg0_s.screen	text	51,13,42,17	narrow:11-12:#301000::::18	ORANGES
@@ -137,7 +133,8 @@ id	op	where	style	text
 2d/mv/sb03/OP_05_06/bg3_s.screen	text	63,59,50,18	bubble:11:#301000::::-60	ORANGES
 2d/mv/sb03/OP_05_06/obj_s.cells	fill	32,32,19,24	#ffffff	-
 2d/mv/sb03/OP_05_06/obj_s.cells	fill	23,55,22,44	#ffffff	-
-2d/mv/sb03/OP_05_06/obj_s.cells	text	9,56,46,28	narrow:14-18:#000000::::10	WAAAH!
+2d/mv/sb03/OP_05_06/obj_s.cells	fill	42,63,8,12	#ffffff	-
+2d/mv/sb03/OP_05_06/obj_s.cells	text	-3,58,70,22	bubble:16-19:#000000::::-78	WAAAH!
 2d/mv/sb03/OP_05_06/obj_s.cells	fill	78,11,18,17	#ffffff	-
 2d/mv/sb03/OP_05_06/obj_s.cells	text	73,10,28,21	bubble:13-16	O...
 2d/mv/sb03/OP_05_06/obj_s.cells	fill	155,13,18,17	#ffffff	-
@@ -159,7 +156,7 @@ id	op	where	style	text
 2d/mv/sb03/OP_05_06/bg0_m.screen	poly	0,22,0,40,54,58	#100000	-
 2d/mv/sb03/OP_05_06/bg0_m.screen	poly	256,24,256,42,200,61	#100000	-
 2d/mv/sb03/OP_05_06/bg0_m.screen	poly	0,58,0,68,40,68	#100000	-
-2d/mv/sb03/OP_05_06/bg0_m.screen	text	0,11,256,66	sfx:44-72:#fff020>#ff2000:#000000::3:5	OUENDAAAN!!
+2d/mv/sb03/OP_05_06/bg0_m.screen	text	4,11,234,66	sfx:44-72:#fff020>#ff2000:#000000::3:5	OUENDAAAN!!
 2d/mv/sb03/IN_01/bg3_s.screen	fill	0,0,112,72	-	-
 2d/mv/sb03/IN_01/bg3_s.screen	text	0,8,112,40	sfx:30-40:#000000:#ffffff::2:-12	VROOOOM
 2d/mv/sb03/IN_04_e/bg0_s.screen	fill	0,0,144,80	-	-
@@ -181,13 +178,13 @@ id	op	where	style	text
 2d/mv/sb03/KNA_05/obj_s.cells	fill	96,62,6,6	#ffffff	-
 2d/mv/sb03/KNA_05/obj_s.cells	text	81,6,58,68	bubble:14-16	Home is\nthat way,\nsir!
 2d/mv/sb03/IN_08_e/bg1_s.screen	fill	15,5,34,87	#ffffff	-
-2d/mv/sb03/IN_08_e/bg1_s.screen	text	1,9,63,76	bubble:14-18	Back to\nFuka's side\nonce more!
+2d/mv/sb03/IN_08_e/bg1_s.screen	text	2,9,61,76	bubble:13	Back to\nFuka's side\nonce more!
 2d/mv/sb03/IN_08_e/bg2_s.screen	fill	0,0,48,96	-	-
 2d/mv/sb03/IN_08_e/bg2_s.screen	text	5,26,37,36	bubble:13-18:#000000:#ffffff::2:8	YEAH!
 2d/mv/sb03/IN_09/bg2_s.screen	fill	0,0,256,72	-	-
 2d/mv/sb03/IN_09/bg2_s.screen	text	0,4,240,64	sfx:52-64:#fff020>#ff2000:#000000::3:3	FWOOOOSH
 2d/mv/sb03/IN_02b_n/bg2_s.screen	fill	0,0,248,64	-	-
-2d/mv/sb03/IN_02b_n/bg2_s.screen	text	0,2,240,60	sfx:48-60:#fff020>#ff2000:#000000::3:5	BA-BAAAM
+2d/mv/sb03/IN_02b_n/bg2_s.screen	text	0,6,238,58	sfx:44-54:#fff020>#ff2000:#000000::3:5	BA-BAAAM
 2d/mv/sb03/KNA_01/obj_s.cells	fill	26,6,15,39	#ffffff	-
 2d/mv/sb03/KNA_01/obj_s.cells	text	16,6,38,42	bubble:14-18	Let's\ngo!
 2d/mv/sb03/KNA_02/bg2_s.screen	fill	30,3,21,67	#ffffff	-
@@ -207,7 +204,7 @@ id	op	where	style	text
 2d/mv/sb03/KNA_04_GD/bg2_s.screen	fill	39,20,17,50	#ffffff	-
 2d/mv/sb03/KNA_04_GD/bg2_s.screen	fill	20,21,17,47	#ffffff	-
 2d/mv/sb03/KNA_04_GD/bg2_s.screen	fill	25,68,5,17	#ffffff	-
-2d/mv/sb03/KNA_04_GD/bg2_s.screen	text	10,16,48,72	bubble:13-15	Monkey\nsee,\nmonkey\nDID!
+2d/mv/sb03/KNA_04_GD/bg2_s.screen	text	22,16,40,72	narrow:14	Monkey\nsee,\nmonkey\nDID!
 2d/mv/sb03/KNB_01/obj_s.cells	cell	0,-8,4,48,32,0,56	-	-
 2d/mv/sb03/KNB_01/obj_s.cells	text	0,56,48,32	bubble:16-20:#000000:#ffffff::2:8	HM!
 2d/mv/sb03/KNB_01/bg3_s.screen	fill	51,30,19,104	#ffffff	-
@@ -278,7 +275,7 @@ id	op	where	style	text
 2d/mv/SB03/KNB_05_BD/obj_s.cells	copy	24,208,32,8,24,64	-	-
 2d/mv/SB03/KNB_05_BD/obj_s.cells	copy	0,216,32,64,0,72	-	-
 2d/mv/SB03/KNB_05_BD/obj_s.cells	fill	36,173,27,83	#ffffff	-
-2d/mv/SB03/KNB_05_BD/obj_s.cells	text	14,184,68,56	bubble:16-20	MY\nEYYYES!
+2d/mv/SB03/KNB_05_BD/obj_s.cells	text	17,184,68,56	bubble:15-17	MY\nEYYYES!
 2d/mv/sb03/KNB_05_GD/bg0_s.screen	fill	30,44,62,20	#e68339:-20	-
 2d/mv/sb03/KNB_05_GD/bg0_s.screen	text	23,41,76,26	bubble:15-18:#000000::::-20	ORANGES
 2d/mv/sb03/KNB_05_GD/obj_s.cells	cell	0,-76,0,80,80,0,152	-	-
@@ -342,7 +339,7 @@ id	op	where	style	text
 2d/mv/SB03/KNC_06/obj_s.cells	copy	0,112,64,64,68,0	-	-
 2d/mv/SB03/KNC_06/obj_s.cells	copy	0,144,64,64,0,32	-	-
 2d/mv/SB03/KNC_06/obj_s.cells	fill	5,115,36,67	#ffffff	-
-2d/mv/SB03/KNC_06/obj_s.cells	text	1,124,48,56	bubble:13-15	Past\nthis\nforest...
+2d/mv/SB03/KNC_06/obj_s.cells	text	2,124,44,56	bubble:12-14	Past\nthis\nforest...
 2d/mv/SB03/KNC_06/obj_s.cells	cell	1,-72,0,72,104,72,112	-	-
 2d/mv/SB03/KNC_06/obj_s.cells	copy	80,152,64,64,372,40	-	-
 2d/mv/SB03/KNC_06/obj_s.cells	copy	80,112,64,64,296,0	-	-
@@ -362,12 +359,13 @@ id	op	where	style	text
 2d/mv/sb03/KND_02/bg1_s.screen	fill	30,66,17,9	#ffffff	-
 2d/mv/sb03/KND_02/bg1_s.screen	text	13,4,76,68	bubble:15-18	We'll use\nTHOSE,\nsir!!
 2d/mv/sb03/KND_02/bg2_s.screen	fill	0,0,20,56	-	-
-2d/mv/sb03/KND_02/bg2_s.screen	text	0,31,48,24	narrow:13-16:#000000:#ffffff::2	Chestnuts?
+2d/mv/sb03/KND_02/bg2_s.screen	text	-9,16,66,22	bubble:13-14:#000000:#ffffff::2:-62	Chestnuts?
 2d/mv/sb03/KND_04_BD/bg3_s.screen	fill	7,4,18,50	#ffffff	-
 2d/mv/sb03/KND_04_BD/bg3_s.screen	fill	13,54,5,17	#ffffff	-
 2d/mv/sb03/KND_04_BD/bg3_s.screen	text	1,18,34,14	narrow:11	GYAAAH!
 2d/mv/sb03/KND_04_BD/obj_s.cells	fill	68,0,64,64	-	-
-2d/mv/sb03/KND_04_BD/obj_s.cells	text	68,14,62,32	sfx:24-28:#000000:#ffffff::2:-15	PLOP
+2d/mv/sb03/KND_04_BD/obj_s.cells	cell	1,-14,-62,64,64,68,0	-	-
+2d/mv/sb03/KND_04_BD/obj_s.cells	text	68,14,62,32	sfx:23-26:#000000:#ffffff::2:-15	PLOP
 2d/mv/sb03/KND_04_BD/obj_s.cells	fill	154,17,18,33	#ffffff	-
 2d/mv/sb03/KND_04_BD/obj_s.cells	text	147,18,29,28	narrow:11-13	EEEK!
 2d/mv/sb03/KND_04_GD/bg0_s.screen	fill	27,4,21,93	#ffffff	-
@@ -412,46 +410,53 @@ id	op	where	style	text
 2d/mv/sb03/PLB_NL/bg1_s.screen	fill	47,13,6,4	#e67b39	-
 2d/mv/sb03/PLB_NL/bg2_s.screen	poly	28,31,44,37,46,48,70,58,68,62,55,62,40,58,28,54	#e67b39	-
 2d/mv/sb03/PLB_GK/bg0_s.screen	fill	54,30,56,20	#de7b31:-22	-
+2d/mv/sb03/PLB_GK/bg0_s.screen	fill	52,38,4,4	#de7b31	-
+2d/mv/sb03/PLB_GK/bg0_s.screen	fill	74,24,4,4	#de7b31	-
+2d/mv/sb03/PLB_GK/bg0_s.screen	fill	101,35,7,4	#de7b31	-
 2d/mv/sb03/PLB_GK/bg0_s.screen	text	47,27,70,26	bubble:14-17:#000000::::-22	ORANGES
 2d/mv/sb03/PLB_GK/bg0_s.screen	fill	153,98,28,12	#d57331:10	-
 2d/mv/sb03/PLB_GK/bg0_s.screen	text	146,95,42,18	bubble:11:#301000::::10	CHOCO
-2d/mv/sb03/PLB_KT/bg0_s.screen	fill	58,26,60,21	#de7b39:-18	-
+2d/mv/sb03/PLB_KT/bg0_s.screen	poly	64,17,119,35,122,44,119,48,111,48,105,46,96,46,90,48,84,46,58,37	#de7b39	-
+2d/mv/sb03/PLB_KT/bg0_s.screen	fill	78,20,4,4	#de7b39	-
+2d/mv/sb03/PLB_KT/bg0_s.screen	fill	108,31,4,3	#de7b39	-
+2d/mv/sb03/PLB_KT/bg0_s.screen	fill	86,46,4,3	#de7b39	-
 2d/mv/sb03/PLB_KT/bg0_s.screen	text	51,23,74,27	bubble:14-17:#000000::::-18	ORANGES
 2d/mv/sb03/PLB_KT/bg0_s.screen	fill	168,98,29,12	#de7b39:-8	-
 2d/mv/sb03/PLB_KT/bg0_s.screen	text	161,95,43,18	bubble:11:#301000::::-8	CHOCO
-2d/mv/sb03/PLB_NL/bg1_s.screen	fill	37,18,62,21	#e67b39:-7	-
+2d/mv/sb03/PLB_NL/bg1_s.screen	poly	41,14,101,21,99,39,95,38,93,36,84,37,74,37,68,39,37,33	#e67b39	-
 2d/mv/sb03/PLB_NL/bg1_s.screen	fill	85,17,4,4	#e67b39	-
 2d/mv/sb03/PLB_NL/bg1_s.screen	fill	45,13,3,3	#e67b39	-
 2d/mv/sb03/PLB_NL/bg1_s.screen	fill	74,16,3,2	#e67b39	-
 2d/mv/sb03/PLB_NL/bg1_s.screen	text	30,15,76,27	bubble:14-18:#000000::::-7	ORANGES
-2d/mv/sb03/PLB_NL/bg4_s.screen	fill	16,15,26,11	#cd6a29:4	-
+2d/mv/sb03/PLB_NL/bg4_s.screen	fill	16,13,26,13	#cd6a29:4	-
 2d/mv/sb03/PLB_NL/bg4_s.screen	text	9,12,40,17	bubble:10-11:#200800::::4	CHOCO
 2d/mv/sb03/PLB_NL/bg3_s.screen	fill	26,15,29,12	#d57331:-33	-
+2d/mv/sb03/PLB_NL/bg3_s.screen	fill	37,10,4,4	#d57331	-
 2d/mv/sb03/PLB_NL/bg3_s.screen	text	19,12,43,18	bubble:11:#301000::::-33	CHOCO
 2d/mv/sb03/PLB_NL/bg2_s.screen	fill	37,39,50,20	#e67b39:-25	-
 2d/mv/sb03/PLB_NL/bg2_s.screen	text	30,36,64,26	bubble:13-16:#000000::::-25	ORANGES
 2d/mv/sb03/PLB_NL/obj_s.cells	fill	22,8,42,44	-	-
-2d/mv/sb03/PLB_NL/obj_s.cells	text	18,17,44,24	bubble:14-16:#000000:#ffffff::2:-15	SMACK
+2d/mv/sb03/PLB_NL/obj_s.cells	text	18,26,44,24	bubble:14:#000000:#ffffff::2:-15	SMACK
 2d/mv/sb03/PLB_NL/obj_s.cells	fill	68,0,32,64	-	-
 2d/mv/sb03/PLB_NL/obj_s.cells	text	68,20,32,24	narrow:13-15:#000000:#ffffff::2	MEOW
 2d/mv/sb03/PLB_NL/obj_s.cells	fill	104,0,144,64	-	-
-2d/mv/sb03/PLB_NL/obj_s.cells	text	104,6,144,50	sfx:36-48:#ffa0ff>#9000e0:#000000::2:-8	EEEEK!
+2d/mv/sb03/PLB_NL/obj_s.cells	text	104,0,144,48	sfx:36-44:#ffa0ff>#9000e0:#000000::2:-8	EEEEK!
 2d/mv/sb03/PLC_GK/obj_s.cells	cell	0,0,-59,200,64,0,72	-	-
 2d/mv/sb03/PLC_GK/obj_s.cells	text	6,84,188,42	sfx:32-40:#fff020>#ff2000:#000000::3:6	FWOOOM
 2d/mv/sb03/PLC_KT/obj_s.cells	fill	200,0,64,96	-	-
 2d/mv/sb03/PLC_KT/obj_s.cells	text	203,24,56,34	sfx:18-22:#000000:#ffffff::2:-10	GLANCE
 2d/mv/sb03/PLC_KT/obj_s.cells	fill	268,0,64,96	-	-
 2d/mv/sb03/PLC_KT/obj_s.cells	text	270,24,44,34	sfx:12-18:#000000:#ffffff::2:-10	GLANCE
-2d/mv/sb03/PLC_KT/obj_s.cells	fill	336,0,32,64	-	-
-2d/mv/sb03/PLC_KT/obj_s.cells	text	336,14,32,24	narrow:12-14:#000000:#ffffff::2	UGH...
-2d/mv/sb03/PLC_NL/obj_s.cells	cell	0,-16,-100,96,128,0,136	-	-
-2d/mv/sb03/PLC_NL/obj_s.cells	text	4,184,88,32	sfx:24-30:#e0ffff>#0060ff:#000000::2::60	UOOOH!
+2d/mv/sb03/PLC_KT/obj_s.cells	cell	4,-4,-53,40,64,0,96	-	-
+2d/mv/sb03/PLC_KT/obj_s.cells	text	0,110,40,24	bubble:12-13:#000000:#ffffff::2	UGH...
+2d/mv/sb03/PLC_NL/obj_s.cells	cell	0,-24,-100,96,128,0,136	-	-
+2d/mv/sb03/PLC_NL/obj_s.cells	text	4,184,88,32	sfx:22:#e0ffff>#0060ff:#000000::2::60	UOOOH!
 2d/mv/sb03/PLC_NL/obj_s.cells	cell	1,-6,-125,96,128,104,136	-	-
 2d/mv/sb03/PLC_NL/obj_s.cells	text	108,184,86,32	sfx:22-28:#e0ffff>#0060ff:#000000::2::-64	GYAAAH!
 2d/mv/sb03/PLD_GK/bg4_s.screen	fill	0,0,232,96	-	-
 2d/mv/sb03/PLD_GK/bg4_s.screen	text	0,14,224,62	sfx:48-60:#fff020>#ff2000:#000000::3:-7	UOOOOOOH!
 2d/mv/sb03/PLB_GK/bg5_s.screen	fill	0,0,240,88	-	-
-2d/mv/sb03/PLB_GK/bg5_s.screen	text	0,14,240,56	sfx:44-56:#fff020>#ff2000:#000000::3	UOOOOOOOH!
+2d/mv/sb03/PLB_GK/bg5_s.screen	text	0,7,240,56	sfx:44-56:#fff020>#ff2000:#000000::3	UOOOOOOOH!
 2d/mv/sb03/PLD_NL/bg0_s.screen	fill	0,0,192,64	-	-
 2d/mv/sb03/PLD_NL/bg0_s.screen	text	0,4,190,48	sfx:34-44:#ffa0ff>#9000e0:#000000::2:-4	DANGLE...
 2d/mv/sb03/PLD_NL/bg1_s.screen	fill	0,0,24,40	-	-
@@ -480,7 +485,7 @@ id	op	where	style	text
 2d/mv/sb03/ED_02/obj_s.cells	copy	80,168,32,32,348,32	-	-
 2d/mv/sb03/ED_02/obj_s.cells	copy	80,136,32,32,348,0	-	-
 2d/mv/sb03/ED_02/obj_s.cells	fill	77,141,17,35	#ffffff	-
-2d/mv/sb03/ED_02/obj_s.cells	text	72,146,31,36	bubble:15-18	Oh\nmy
+2d/mv/sb03/ED_02/obj_s.cells	text	72,146,31,36	bubble:13-18	Oh\nmy!
 2d/mv/sb03/ED_03/bg0_s.screen	fill	181,1,16,100	#ffffff	-
 2d/mv/sb03/ED_03/bg0_s.screen	fill	202,1,15,43	#ffffff	-
 2d/mv/sb03/ED_03/bg0_s.screen	fill	161,2,14,42	#ffffff	-
@@ -523,7 +528,7 @@ id	op	where	style	text
 2d/mv/SB03/ED_06_G/obj_s.cells	fill	10,206,14,41	#ffffff	-
 2d/mv/SB03/ED_06_G/obj_s.cells	fill	27,206,15,68	#ffffff	-
 2d/mv/SB03/ED_06_G/obj_s.cells	fill	45,207,14,67	#ffffff	-
-2d/mv/SB03/ED_06_G/obj_s.cells	text	9,205,57,72	bubble:13-15	I'll be\nmore\ncareful\nfrom\nnow on
+2d/mv/SB03/ED_06_G/obj_s.cells	text	9,205,57,72	bubble:13-15	I'll be\nmore\ncareful\nfrom\nnow on.
 2d/mv/SB03/ED_06_G/obj_s.cells	cell	1,-33,-45,64,96,88,200	-	-
 2d/mv/SB03/ED_06_G/obj_s.cells	copy	112,232,32,64,92,132	-	-
 2d/mv/SB03/ED_06_G/obj_s.cells	copy	112,200,32,64,24,100	-	-
@@ -535,10 +540,10 @@ id	op	where	style	text
 2d/mv/SB03/ED_06_G/obj_s.cells	fill	119,205,15,68	#ffffff	-
 2d/mv/SB03/ED_06_G/obj_s.cells	fill	103,206,14,54	#ffffff	-
 2d/mv/SB03/ED_06_G/obj_s.cells	fill	118,266,18,20	#ffffff	-
-2d/mv/SB03/ED_06_G/obj_s.cells	text	94,216,52,58	bubble:13-16	Sorry you\ngot thrown\nout
+2d/mv/SB03/ED_06_G/obj_s.cells	text	94,216,52,58	bubble:13-16	Sorry you\ngot thrown\nout.
 2d/mv/sb03/ED_06_S/bg3_s.screen	fill	18,5,15,55	#ffffff	-
 2d/mv/sb03/ED_06_S/bg3_s.screen	fill	35,5,15,82	#ffffff	-
-2d/mv/sb03/ED_06_S/bg3_s.screen	text	8,18,52,58	bubble:14-17	Sorry you\ngot\nthrown\nout
+2d/mv/sb03/ED_06_S/bg3_s.screen	text	8,18,52,58	bubble:14-17	Sorry you\ngot\nthrown\nout.
 2d/mv/sb03/ED_06_S/obj_s.cells	cell	1,-30,-2,56,24,0,40	-	-
 2d/mv/sb03/ED_06_S/obj_s.cells	text	0,40,56,24	bubble:13-15:#000000:#ffffff::2:-8	SMOOCH
 2d/mv/sb03/ED_06_S/bg2_s.screen	fill	30,7,16,69	#ffffff	-
@@ -567,27 +572,26 @@ id	op	where	style	text
 2d/mv/sb03/ED_07_G/obj_s.cells	fill	37,68,5,5	#ffffff	-
 2d/mv/sb03/ED_07_G/obj_s.cells	text	10,18,54,42	bubble:16-20	OOH-\nOOH!
 2d/mv/SB03/ED_08_S/bg0_m.screen	heal	30,88,88,48	#ffffff~110+1@patch	-
+2d/mv/SB03/ED_08_S/bg0_m.screen	heal	30,135,4,4	#ffffff~220	-
+2d/mv/SB03/ED_08_S/bg0_m.screen	heal	91,91,4,4	#ffffff~220	-
 2d/mv/SB03/ED_08_S/bg0_m.screen	text	28,100,92,24	bubble:20-24:#ffffff::::17	TREASURES
-2d/mv/sb03/OV_01/obj_s.cells	cell	0,-22,0,40,24,0,72	-	-
-2d/mv/sb03/OV_01/obj_s.cells	fill	0,72,40,24	#ffffff	-
-2d/mv/sb03/OV_01/obj_s.cells	text	0,72,40,24	bubble:16-18	I'm
-2d/mv/sb03/OV_01/obj_s.cells	cell	1,5,26,48,24,48,72	-	-
-2d/mv/sb03/OV_01/obj_s.cells	fill	48,72,48,24	#ffffff	-
-2d/mv/sb03/OV_01/obj_s.cells	text	48,72,48,24	bubble:16-18	done
-2d/mv/sb03/OV_01/obj_s.cells	cell	2,4,19,40,24,104,72	-	-
-2d/mv/sb03/OV_01/obj_s.cells	fill	104,72,40,24	#ffffff	-
-2d/mv/sb03/OV_01/obj_s.cells	text	104,72,40,24	bubble:16-18	for
+2d/mv/sb03/OV_01/obj_s.cells	cell	0,-24,0,40,24,0,72	-	-
+2d/mv/sb03/OV_01/obj_s.cells	text	0,72,40,24	bubble:16:#000000:#ffffff::2	I'm
+2d/mv/sb03/OV_01/obj_s.cells	cell	1,2,18,48,24,48,72	-	-
+2d/mv/sb03/OV_01/obj_s.cells	text	48,72,48,24	bubble:16:#000000:#ffffff::2	done
+2d/mv/sb03/OV_01/obj_s.cells	cell	2,0,7,40,24,104,72	-	-
+2d/mv/sb03/OV_01/obj_s.cells	text	104,72,40,24	bubble:16:#000000:#ffffff::2	for
 2d/mv/sb03/OV_02/bg1_s.screen	fill	14,5,22,41	#ffffff	-
 2d/mv/sb03/OV_02/bg1_s.screen	text	6,20,39,24	narrow:13-16	...GAH!
 2d/mv/sb03/OV_02/bg2_s.screen	fill	0,0,80,64	-	-
 2d/mv/sb03/OV_02/bg2_s.screen	text	0,6,64,36	sfx:26-32:#000000:#ffffff::2:-10	FLOP
-2d/mv/sb03/OV_03/obj_s.cells	cell	0,-59,-24,48,24,0,40	-	-
+2d/mv/sb03/OV_03/obj_s.cells	cell	0,-60,-24,48,24,0,40	-	-
 2d/mv/sb03/OV_03/obj_s.cells	text	0,40,48,24	bubble:16:#000000:#ffffff::2	Fallen
-2d/mv/sb03/OV_03/obj_s.cells	cell	1,-20,-46,24,24,56,40	-	-
+2d/mv/sb03/OV_03/obj_s.cells	cell	1,-21,-46,24,24,56,40	-	-
 2d/mv/sb03/OV_03/obj_s.cells	text	56,40,24,24	bubble:16:#000000:#ffffff::2	by
-2d/mv/sb03/OV_03/obj_s.cells	cell	2,-1,-70,32,24,88,40	-	-
+2d/mv/sb03/OV_03/obj_s.cells	cell	2,2,-70,32,24,88,40	-	-
 2d/mv/sb03/OV_03/obj_s.cells	text	88,40,32,24	bubble:16:#000000:#ffffff::2	the
-2d/mv/sb03/OV_03/obj_s.cells	cell	3,23,-92,40,24,128,40	-	-
+2d/mv/sb03/OV_03/obj_s.cells	cell	3,26,-92,40,24,128,40	-	-
 2d/mv/sb03/OV_03/obj_s.cells	text	128,40,40,24	bubble:16:#000000:#ffffff::2	road,
 2d/mv/sb03/OV_03/obj_s.cells	cell	4,-31,-1,24,24,176,40	-	-
 2d/mv/sb03/OV_03/obj_s.cells	text	176,40,24,24	bubble:16:#000000:#ffffff::2	all

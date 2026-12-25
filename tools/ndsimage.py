@@ -142,7 +142,8 @@ def stored_arm9(orig):
 
 
 def _pool():
-    return concurrent.futures.ProcessPoolExecutor(min(max(1, (os.cpu_count() or 2) // 2), 3))  # memory: see gfx.for_all
+    os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")  # else each process holds 600 MB of buffers for numpy's threads
+    return concurrent.futures.ProcessPoolExecutor(min(max(1, (os.cpu_count() or 2) // 2), 6))
 
 
 def rebuild(orig, files=None, arm9=None, overlays=None, align=512):

@@ -6,7 +6,7 @@ id	op	where	style	text
 2d/mv/preview/OS01_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS01_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS01_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS01_e.screen	text	0,124,256,25	bubble:13-17:#ffff90>#ffb000:#000000::2	Come, spring! The do-or-die job hunt!!
+2d/mv/preview/OS01_e.screen	text	0,123,256,24	bubble:13-17:#ffff90>#ffb000:#000000::2	Come, spring! The do-or-die job hunt!!
 2d/mv/preview/OS01_e.screen	poly	200,108,204,105,210,119,203,119	#f0eef0	-
 2d/mv/preview/OS01_e.screen	poly	205,100,221,92,227,119,214,119	#f0eef0	-
 2d/mv/preview/OS01_e.screen	poly	228,88,244,90,244,119,230,119	#f0eef0	-
@@ -39,7 +39,7 @@ id	op	where	style	text
 2d/mv/preview/OS01_e.screen	fill	142,154,1,2	#ffffff	-
 2d/mv/preview/OS01_e.screen	fill	143,155,1,2	#ffffff	-
 2d/mv/preview/OS01_e.screen	fill	144,156,1,3	#ffffff	-
-2d/mv/preview/OS01_e.screen	text	146,149,89,18	bubble:11-15:#ffffff:#000000:l:2	Zenryoku Shonen
+2d/mv/preview/OS01_e.screen	text	146,150,89,18	bubble:11-15:#ffffff:#000000:l:2	Zenryoku Shonen
 2d/mv/preview/OS01_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS01_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS01_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -47,7 +47,7 @@ id	op	where	style	text
 2d/mv/preview/OS01_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS01_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS01_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS01_n.screen	text	0,124,256,25	bubble:13-17:#ffff90>#ffb000:#000000::2	Come, spring! The do-or-die job hunt!!
+2d/mv/preview/OS01_n.screen	text	0,123,256,24	bubble:13-17:#ffff90>#ffb000:#000000::2	Come, spring! The do-or-die job hunt!!
 2d/mv/preview/OS01_n.screen	poly	200,108,204,105,210,119,203,119	#f0eef0	-
 2d/mv/preview/OS01_n.screen	poly	205,100,221,92,227,119,214,119	#f0eef0	-
 2d/mv/preview/OS01_n.screen	poly	228,88,244,90,244,119,230,119	#f0eef0	-
@@ -80,7 +80,7 @@ id	op	where	style	text
 2d/mv/preview/OS01_n.screen	fill	142,154,1,2	#ffffff	-
 2d/mv/preview/OS01_n.screen	fill	143,155,1,2	#ffffff	-
 2d/mv/preview/OS01_n.screen	fill	144,156,1,3	#ffffff	-
-2d/mv/preview/OS01_n.screen	text	146,149,89,18	bubble:11-15:#ffffff:#000000:l:2	Zenryoku Shonen
+2d/mv/preview/OS01_n.screen	text	146,150,89,18	bubble:11-15:#ffffff:#000000:l:2	Zenryoku Shonen
 2d/mv/preview/OS01_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS01_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS01_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -88,7 +88,7 @@ id	op	where	style	text
 2d/mv/preview/OS01_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS01_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS01_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS01_h.screen	text	0,124,256,25	bubble:13-17:#ffff90>#ffb000:#000000::2	Come, spring! The do-or-die job hunt!!
+2d/mv/preview/OS01_h.screen	text	0,123,256,24	bubble:13-17:#ffff90>#ffb000:#000000::2	Come, spring! The do-or-die job hunt!!
 2d/mv/preview/OS01_h.screen	poly	200,108,204,105,210,119,203,119	#f0eef0	-
 2d/mv/preview/OS01_h.screen	poly	205,100,221,92,227,119,214,119	#f0eef0	-
 2d/mv/preview/OS01_h.screen	poly	228,88,244,90,244,119,230,119	#f0eef0	-
@@ -121,7 +121,7 @@ id	op	where	style	text
 2d/mv/preview/OS01_h.screen	fill	142,154,1,2	#ffffff	-
 2d/mv/preview/OS01_h.screen	fill	143,155,1,2	#ffffff	-
 2d/mv/preview/OS01_h.screen	fill	144,156,1,3	#ffffff	-
-2d/mv/preview/OS01_h.screen	text	146,149,89,18	bubble:11-15:#ffffff:#000000:l:2	Zenryoku Shonen
+2d/mv/preview/OS01_h.screen	text	146,150,89,18	bubble:11-15:#ffffff:#000000:l:2	Zenryoku Shonen
 2d/mv/preview/OS01_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS01_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS01_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -129,7 +129,7 @@ id	op	where	style	text
 2d/mv/preview/OS01_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS01_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS01_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS01_x.screen	text	0,124,256,25	bubble:13-17:#ffff90>#ffb000:#000000::2	Come, spring! The do-or-die job hunt!!
+2d/mv/preview/OS01_x.screen	text	0,123,256,24	bubble:13-17:#ffff90>#ffb000:#000000::2	Come, spring! The do-or-die job hunt!!
 2d/mv/preview/OS01_x.screen	poly	200,108,204,105,210,119,203,119	#f0eef0	-
 2d/mv/preview/OS01_x.screen	poly	205,100,221,92,227,119,214,119	#f0eef0	-
 2d/mv/preview/OS01_x.screen	poly	228,88,244,90,244,119,230,119	#f0eef0	-
@@ -162,7 +162,7 @@ id	op	where	style	text
 2d/mv/preview/OS01_x.screen	fill	142,154,1,2	#ffffff	-
 2d/mv/preview/OS01_x.screen	fill	143,155,1,2	#ffffff	-
 2d/mv/preview/OS01_x.screen	fill	144,156,1,3	#ffffff	-
-2d/mv/preview/OS01_x.screen	text	146,149,89,18	bubble:11-15:#ffffff:#000000:l:2	Zenryoku Shonen
+2d/mv/preview/OS01_x.screen	text	146,150,89,18	bubble:11-15:#ffffff:#000000:l:2	Zenryoku Shonen
 2d/mv/preview/OS02_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS02_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS02_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -170,8 +170,8 @@ id	op	where	style	text
 2d/mv/preview/OS02_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS02_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS02_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS02_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Ring out, harmony!\nWin back the golden voices!
-2d/mv/preview/OS02_e.screen	text	15,149,78,18	bubble:11-15:#ffffff:#000000:l:2	Rirura Riruha
+2d/mv/preview/OS02_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Ring out, harmony!\nWin back the golden voices!
+2d/mv/preview/OS02_e.screen	text	15,150,78,18	bubble:11-15:#ffffff:#000000:l:2	Rirura Riruha
 2d/mv/preview/OS02_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS02_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS02_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -179,8 +179,8 @@ id	op	where	style	text
 2d/mv/preview/OS02_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS02_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS02_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS02_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Ring out, harmony!\nWin back the golden voices!
-2d/mv/preview/OS02_n.screen	text	15,149,78,18	bubble:11-15:#ffffff:#000000:l:2	Rirura Riruha
+2d/mv/preview/OS02_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Ring out, harmony!\nWin back the golden voices!
+2d/mv/preview/OS02_n.screen	text	15,150,78,18	bubble:11-15:#ffffff:#000000:l:2	Rirura Riruha
 2d/mv/preview/OS02_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS02_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS02_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -188,8 +188,8 @@ id	op	where	style	text
 2d/mv/preview/OS02_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS02_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS02_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS02_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Ring out, harmony!\nWin back the golden voices!
-2d/mv/preview/OS02_h.screen	text	15,149,78,18	bubble:11-15:#ffffff:#000000:l:2	Rirura Riruha
+2d/mv/preview/OS02_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Ring out, harmony!\nWin back the golden voices!
+2d/mv/preview/OS02_h.screen	text	15,150,78,18	bubble:11-15:#ffffff:#000000:l:2	Rirura Riruha
 2d/mv/preview/OS02_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS02_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS02_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -197,8 +197,8 @@ id	op	where	style	text
 2d/mv/preview/OS02_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS02_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS02_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS02_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Ring out, harmony!\nWin back the golden voices!
-2d/mv/preview/OS02_x.screen	text	15,149,78,18	bubble:11-15:#ffffff:#000000:l:2	Rirura Riruha
+2d/mv/preview/OS02_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Ring out, harmony!\nWin back the golden voices!
+2d/mv/preview/OS02_x.screen	text	15,150,78,18	bubble:11-15:#ffffff:#000000:l:2	Rirura Riruha
 2d/mv/preview/OS03_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS03_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS03_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -206,20 +206,8 @@ id	op	where	style	text
 2d/mv/preview/OS03_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS03_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS03_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS03_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	A lovesick werewolf!?\nHold it in, hold it in, awooo!!
-2d/mv/preview/OS03_e.screen	fill	72,152,5,6	#000000	-
-2d/mv/preview/OS03_e.screen	fill	71,153,7,4	#000000	-
-2d/mv/preview/OS03_e.screen	fill	73,156,3,8	#000000	-
-2d/mv/preview/OS03_e.screen	fill	74,153,1,10	#ffffff	-
-2d/mv/preview/OS03_e.screen	fill	73,154,3,1	#ffffff	-
-2d/mv/preview/OS03_e.screen	fill	72,155,5,1	#ffffff	-
-2d/mv/preview/OS03_e.screen	fill	78,152,5,6	#000000	-
-2d/mv/preview/OS03_e.screen	fill	77,153,7,4	#000000	-
-2d/mv/preview/OS03_e.screen	fill	79,156,3,8	#000000	-
-2d/mv/preview/OS03_e.screen	fill	80,153,1,10	#ffffff	-
-2d/mv/preview/OS03_e.screen	fill	79,154,3,1	#ffffff	-
-2d/mv/preview/OS03_e.screen	fill	78,155,5,1	#ffffff	-
-2d/mv/preview/OS03_e.screen	text	15,149,56,18	bubble:11-15:#ffffff:#000000:l:2	Kibun Jojo
+2d/mv/preview/OS03_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	A lovesick werewolf!?\nHold it in, hold it in, awooo!!
+2d/mv/preview/OS03_e.screen	text	15,150,56,18	bubble:11-15:#ffffff:#000000:l:2	Kibun Jojo
 2d/mv/preview/OS03_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS03_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS03_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -227,20 +215,8 @@ id	op	where	style	text
 2d/mv/preview/OS03_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS03_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS03_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS03_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	A lovesick werewolf!?\nHold it in, hold it in, awooo!!
-2d/mv/preview/OS03_n.screen	fill	72,152,5,6	#000000	-
-2d/mv/preview/OS03_n.screen	fill	71,153,7,4	#000000	-
-2d/mv/preview/OS03_n.screen	fill	73,156,3,8	#000000	-
-2d/mv/preview/OS03_n.screen	fill	74,153,1,10	#ffffff	-
-2d/mv/preview/OS03_n.screen	fill	73,154,3,1	#ffffff	-
-2d/mv/preview/OS03_n.screen	fill	72,155,5,1	#ffffff	-
-2d/mv/preview/OS03_n.screen	fill	78,152,5,6	#000000	-
-2d/mv/preview/OS03_n.screen	fill	77,153,7,4	#000000	-
-2d/mv/preview/OS03_n.screen	fill	79,156,3,8	#000000	-
-2d/mv/preview/OS03_n.screen	fill	80,153,1,10	#ffffff	-
-2d/mv/preview/OS03_n.screen	fill	79,154,3,1	#ffffff	-
-2d/mv/preview/OS03_n.screen	fill	78,155,5,1	#ffffff	-
-2d/mv/preview/OS03_n.screen	text	15,149,56,18	bubble:11-15:#ffffff:#000000:l:2	Kibun Jojo
+2d/mv/preview/OS03_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	A lovesick werewolf!?\nHold it in, hold it in, awooo!!
+2d/mv/preview/OS03_n.screen	text	15,150,56,18	bubble:11-15:#ffffff:#000000:l:2	Kibun Jojo
 2d/mv/preview/OS03_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS03_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS03_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -248,20 +224,8 @@ id	op	where	style	text
 2d/mv/preview/OS03_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS03_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS03_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS03_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	A lovesick werewolf!?\nHold it in, hold it in, awooo!!
-2d/mv/preview/OS03_h.screen	fill	72,152,5,6	#000000	-
-2d/mv/preview/OS03_h.screen	fill	71,153,7,4	#000000	-
-2d/mv/preview/OS03_h.screen	fill	73,156,3,8	#000000	-
-2d/mv/preview/OS03_h.screen	fill	74,153,1,10	#ffffff	-
-2d/mv/preview/OS03_h.screen	fill	73,154,3,1	#ffffff	-
-2d/mv/preview/OS03_h.screen	fill	72,155,5,1	#ffffff	-
-2d/mv/preview/OS03_h.screen	fill	78,152,5,6	#000000	-
-2d/mv/preview/OS03_h.screen	fill	77,153,7,4	#000000	-
-2d/mv/preview/OS03_h.screen	fill	79,156,3,8	#000000	-
-2d/mv/preview/OS03_h.screen	fill	80,153,1,10	#ffffff	-
-2d/mv/preview/OS03_h.screen	fill	79,154,3,1	#ffffff	-
-2d/mv/preview/OS03_h.screen	fill	78,155,5,1	#ffffff	-
-2d/mv/preview/OS03_h.screen	text	15,149,56,18	bubble:11-15:#ffffff:#000000:l:2	Kibun Jojo
+2d/mv/preview/OS03_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	A lovesick werewolf!?\nHold it in, hold it in, awooo!!
+2d/mv/preview/OS03_h.screen	text	15,150,56,18	bubble:11-15:#ffffff:#000000:l:2	Kibun Jojo
 2d/mv/preview/OS03_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS03_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS03_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -269,20 +233,8 @@ id	op	where	style	text
 2d/mv/preview/OS03_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS03_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS03_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS03_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	A lovesick werewolf!?\nHold it in, hold it in, awooo!!
-2d/mv/preview/OS03_x.screen	fill	72,152,5,6	#000000	-
-2d/mv/preview/OS03_x.screen	fill	71,153,7,4	#000000	-
-2d/mv/preview/OS03_x.screen	fill	73,156,3,8	#000000	-
-2d/mv/preview/OS03_x.screen	fill	74,153,1,10	#ffffff	-
-2d/mv/preview/OS03_x.screen	fill	73,154,3,1	#ffffff	-
-2d/mv/preview/OS03_x.screen	fill	72,155,5,1	#ffffff	-
-2d/mv/preview/OS03_x.screen	fill	78,152,5,6	#000000	-
-2d/mv/preview/OS03_x.screen	fill	77,153,7,4	#000000	-
-2d/mv/preview/OS03_x.screen	fill	79,156,3,8	#000000	-
-2d/mv/preview/OS03_x.screen	fill	80,153,1,10	#ffffff	-
-2d/mv/preview/OS03_x.screen	fill	79,154,3,1	#ffffff	-
-2d/mv/preview/OS03_x.screen	fill	78,155,5,1	#ffffff	-
-2d/mv/preview/OS03_x.screen	text	15,149,56,18	bubble:11-15:#ffffff:#000000:l:2	Kibun Jojo
+2d/mv/preview/OS03_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	A lovesick werewolf!?\nHold it in, hold it in, awooo!!
+2d/mv/preview/OS03_x.screen	text	15,150,56,18	bubble:11-15:#ffffff:#000000:l:2	Kibun Jojo
 2d/mv/preview/OS04_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS04_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS04_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -290,7 +242,7 @@ id	op	where	style	text
 2d/mv/preview/OS04_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS04_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS04_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS04_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Topple the champion!\nSumo guts at the ring's edge!!
+2d/mv/preview/OS04_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Topple the champion!\nSumo guts at the ring's edge!!
 2d/mv/preview/OS04_e.screen	fill	151,151,3,14	#000000	-
 2d/mv/preview/OS04_e.screen	fill	150,152,5,12	#000000	-
 2d/mv/preview/OS04_e.screen	fill	148,158,5,5	#000000	-
@@ -312,7 +264,7 @@ id	op	where	style	text
 2d/mv/preview/OS04_e.screen	fill	153,154,1,2	#ffffff	-
 2d/mv/preview/OS04_e.screen	fill	154,155,1,2	#ffffff	-
 2d/mv/preview/OS04_e.screen	fill	155,156,1,3	#ffffff	-
-2d/mv/preview/OS04_e.screen	text	157,149,71,18	bubble:11-15:#ffffff:#000000:l:2	Okuru Kotoba
+2d/mv/preview/OS04_e.screen	text	157,150,71,18	bubble:11-15:#ffffff:#000000:l:2	Okuru Kotoba
 2d/mv/preview/OS04_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS04_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS04_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -320,7 +272,7 @@ id	op	where	style	text
 2d/mv/preview/OS04_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS04_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS04_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS04_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Topple the champion!\nSumo guts at the ring's edge!!
+2d/mv/preview/OS04_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Topple the champion!\nSumo guts at the ring's edge!!
 2d/mv/preview/OS04_n.screen	fill	151,151,3,14	#000000	-
 2d/mv/preview/OS04_n.screen	fill	150,152,5,12	#000000	-
 2d/mv/preview/OS04_n.screen	fill	148,158,5,5	#000000	-
@@ -342,7 +294,7 @@ id	op	where	style	text
 2d/mv/preview/OS04_n.screen	fill	153,154,1,2	#ffffff	-
 2d/mv/preview/OS04_n.screen	fill	154,155,1,2	#ffffff	-
 2d/mv/preview/OS04_n.screen	fill	155,156,1,3	#ffffff	-
-2d/mv/preview/OS04_n.screen	text	157,149,71,18	bubble:11-15:#ffffff:#000000:l:2	Okuru Kotoba
+2d/mv/preview/OS04_n.screen	text	157,150,71,18	bubble:11-15:#ffffff:#000000:l:2	Okuru Kotoba
 2d/mv/preview/OS04_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS04_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS04_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -350,7 +302,7 @@ id	op	where	style	text
 2d/mv/preview/OS04_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS04_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS04_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS04_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Topple the champion!\nSumo guts at the ring's edge!!
+2d/mv/preview/OS04_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Topple the champion!\nSumo guts at the ring's edge!!
 2d/mv/preview/OS04_h.screen	fill	151,151,3,14	#000000	-
 2d/mv/preview/OS04_h.screen	fill	150,152,5,12	#000000	-
 2d/mv/preview/OS04_h.screen	fill	148,158,5,5	#000000	-
@@ -372,7 +324,7 @@ id	op	where	style	text
 2d/mv/preview/OS04_h.screen	fill	153,154,1,2	#ffffff	-
 2d/mv/preview/OS04_h.screen	fill	154,155,1,2	#ffffff	-
 2d/mv/preview/OS04_h.screen	fill	155,156,1,3	#ffffff	-
-2d/mv/preview/OS04_h.screen	text	157,149,71,18	bubble:11-15:#ffffff:#000000:l:2	Okuru Kotoba
+2d/mv/preview/OS04_h.screen	text	157,150,71,18	bubble:11-15:#ffffff:#000000:l:2	Okuru Kotoba
 2d/mv/preview/OS04_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS04_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS04_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -380,7 +332,7 @@ id	op	where	style	text
 2d/mv/preview/OS04_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS04_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS04_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS04_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Topple the champion!\nSumo guts at the ring's edge!!
+2d/mv/preview/OS04_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Topple the champion!\nSumo guts at the ring's edge!!
 2d/mv/preview/OS04_x.screen	fill	151,151,3,14	#000000	-
 2d/mv/preview/OS04_x.screen	fill	150,152,5,12	#000000	-
 2d/mv/preview/OS04_x.screen	fill	148,158,5,5	#000000	-
@@ -402,71 +354,71 @@ id	op	where	style	text
 2d/mv/preview/OS04_x.screen	fill	153,154,1,2	#ffffff	-
 2d/mv/preview/OS04_x.screen	fill	154,155,1,2	#ffffff	-
 2d/mv/preview/OS04_x.screen	fill	155,156,1,3	#ffffff	-
-2d/mv/preview/OS04_x.screen	text	157,149,71,18	bubble:11-15:#ffffff:#000000:l:2	Okuru Kotoba
+2d/mv/preview/OS04_x.screen	text	157,150,71,18	bubble:11-15:#ffffff:#000000:l:2	Okuru Kotoba
 2d/mv/preview/OS05_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS05_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS05_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
-2d/mv/preview/OS05_e.screen	heal	15,149,120,18	#000000~120/#ffffff~90+2@b	-
-2d/mv/preview/OS05_e.screen	fill	0,123,256,26	#000000	-
-2d/mv/preview/OS05_e.screen	poly	0,123,255,123	#ffb000	-
-2d/mv/preview/OS05_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS05_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Housewife power unleashed!?\nRescue the nation's idol!
-2d/mv/preview/OS05_e.screen	text	16,149,114,23	sfx:18-26:#ffffff:#000000::2	Music Hour
+2d/mv/preview/OS05_e.screen	heal	16,152,117,20	#ffffff~100/#000000~90+2@smooth	-
+2d/mv/preview/OS05_e.screen	fill	0,128,256,23	#000000	-
+2d/mv/preview/OS05_e.screen	poly	0,128,255,128	#ffb000	-
+2d/mv/preview/OS05_e.screen	poly	0,150,255,150	#ffb000	-
+2d/mv/preview/OS05_e.screen	text	0,126,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Housewife power unleashed!?\nRescue the nation's idol!
+2d/mv/preview/OS05_e.screen	text	17,153,115,18	bubble:11-15:#ffffff:#000000:l:2	Music Hour
 2d/mv/preview/OS05_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS05_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS05_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
-2d/mv/preview/OS05_n.screen	heal	15,149,120,18	#000000~120/#ffffff~90+2@b	-
-2d/mv/preview/OS05_n.screen	fill	0,123,256,26	#000000	-
-2d/mv/preview/OS05_n.screen	poly	0,123,255,123	#ffb000	-
-2d/mv/preview/OS05_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS05_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Housewife power unleashed!?\nRescue the nation's idol!
-2d/mv/preview/OS05_n.screen	text	16,149,114,23	sfx:18-26:#ffffff:#000000::2	Music Hour
+2d/mv/preview/OS05_n.screen	heal	16,152,117,20	#ffffff~100/#000000~90+2@smooth	-
+2d/mv/preview/OS05_n.screen	fill	0,128,256,23	#000000	-
+2d/mv/preview/OS05_n.screen	poly	0,128,255,128	#ffb000	-
+2d/mv/preview/OS05_n.screen	poly	0,150,255,150	#ffb000	-
+2d/mv/preview/OS05_n.screen	text	0,126,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Housewife power unleashed!?\nRescue the nation's idol!
+2d/mv/preview/OS05_n.screen	text	17,153,115,18	bubble:11-15:#ffffff:#000000:l:2	Music Hour
 2d/mv/preview/OS05_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS05_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS05_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
-2d/mv/preview/OS05_h.screen	heal	15,149,120,18	#000000~120/#ffffff~90+2@b	-
-2d/mv/preview/OS05_h.screen	fill	0,123,256,26	#000000	-
-2d/mv/preview/OS05_h.screen	poly	0,123,255,123	#ffb000	-
-2d/mv/preview/OS05_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS05_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Housewife power unleashed!?\nRescue the nation's idol!
-2d/mv/preview/OS05_h.screen	text	16,149,114,23	sfx:18-26:#ffffff:#000000::2	Music Hour
+2d/mv/preview/OS05_h.screen	heal	16,152,117,20	#ffffff~100/#000000~90+2@smooth	-
+2d/mv/preview/OS05_h.screen	fill	0,128,256,23	#000000	-
+2d/mv/preview/OS05_h.screen	poly	0,128,255,128	#ffb000	-
+2d/mv/preview/OS05_h.screen	poly	0,150,255,150	#ffb000	-
+2d/mv/preview/OS05_h.screen	text	0,126,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Housewife power unleashed!?\nRescue the nation's idol!
+2d/mv/preview/OS05_h.screen	text	17,153,115,18	bubble:11-15:#ffffff:#000000:l:2	Music Hour
 2d/mv/preview/OS05_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS05_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS05_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
-2d/mv/preview/OS05_x.screen	heal	15,149,120,18	#000000~120/#ffffff~90+2@b	-
-2d/mv/preview/OS05_x.screen	fill	0,123,256,26	#000000	-
-2d/mv/preview/OS05_x.screen	poly	0,123,255,123	#ffb000	-
-2d/mv/preview/OS05_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS05_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Housewife power unleashed!?\nRescue the nation's idol!
-2d/mv/preview/OS05_x.screen	text	16,149,114,23	sfx:18-26:#ffffff:#000000::2	Music Hour
+2d/mv/preview/OS05_x.screen	heal	16,152,117,20	#ffffff~100/#000000~90+2@smooth	-
+2d/mv/preview/OS05_x.screen	fill	0,128,256,23	#000000	-
+2d/mv/preview/OS05_x.screen	poly	0,128,255,128	#ffb000	-
+2d/mv/preview/OS05_x.screen	poly	0,150,255,150	#ffb000	-
+2d/mv/preview/OS05_x.screen	text	0,126,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Housewife power unleashed!?\nRescue the nation's idol!
+2d/mv/preview/OS05_x.screen	text	17,153,115,18	bubble:11-15:#ffffff:#000000:l:2	Music Hour
 2d/mv/preview/OS06_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS06_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS06_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS06_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS06_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS06_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS06_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Savior on the scene!?\nThe genius doctor's new challenge!
+2d/mv/preview/OS06_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Savior on the scene!?\nThe genius doctor's new challenge!
 2d/mv/preview/OS06_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS06_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS06_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS06_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS06_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS06_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS06_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Savior on the scene!?\nThe genius doctor's new challenge!
+2d/mv/preview/OS06_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Savior on the scene!?\nThe genius doctor's new challenge!
 2d/mv/preview/OS06_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS06_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS06_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS06_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS06_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS06_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS06_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Savior on the scene!?\nThe genius doctor's new challenge!
+2d/mv/preview/OS06_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Savior on the scene!?\nThe genius doctor's new challenge!
 2d/mv/preview/OS06_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS06_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS06_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS06_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS06_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS06_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS06_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Savior on the scene!?\nThe genius doctor's new challenge!
+2d/mv/preview/OS06_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Savior on the scene!?\nThe genius doctor's new challenge!
 2d/mv/preview/OS07_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS07_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS07_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -474,8 +426,8 @@ id	op	where	style	text
 2d/mv/preview/OS07_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS07_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS07_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS07_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Hang in there, big brother!\nNo leaks allowed in dreamland!?
-2d/mv/preview/OS07_e.screen	text	131,149,63,18	bubble:11-15:#ffffff:#000000:l:2	Bambina
+2d/mv/preview/OS07_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Hang in there, big brother!\nNo leaks allowed in dreamland!?
+2d/mv/preview/OS07_e.screen	text	131,150,63,18	bubble:11-15:#ffffff:#000000:l:2	Bambina
 2d/mv/preview/OS07_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS07_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS07_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -483,8 +435,8 @@ id	op	where	style	text
 2d/mv/preview/OS07_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS07_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS07_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS07_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Hang in there, big brother!\nNo leaks allowed in dreamland!?
-2d/mv/preview/OS07_n.screen	text	131,149,63,18	bubble:11-15:#ffffff:#000000:l:2	Bambina
+2d/mv/preview/OS07_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Hang in there, big brother!\nNo leaks allowed in dreamland!?
+2d/mv/preview/OS07_n.screen	text	131,150,63,18	bubble:11-15:#ffffff:#000000:l:2	Bambina
 2d/mv/preview/OS07_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS07_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS07_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -492,8 +444,8 @@ id	op	where	style	text
 2d/mv/preview/OS07_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS07_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS07_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS07_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Hang in there, big brother!\nNo leaks allowed in dreamland!?
-2d/mv/preview/OS07_h.screen	text	131,149,63,18	bubble:11-15:#ffffff:#000000:l:2	Bambina
+2d/mv/preview/OS07_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Hang in there, big brother!\nNo leaks allowed in dreamland!?
+2d/mv/preview/OS07_h.screen	text	131,150,63,18	bubble:11-15:#ffffff:#000000:l:2	Bambina
 2d/mv/preview/OS07_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS07_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS07_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -501,36 +453,36 @@ id	op	where	style	text
 2d/mv/preview/OS07_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS07_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS07_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS07_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Hang in there, big brother!\nNo leaks allowed in dreamland!?
-2d/mv/preview/OS07_x.screen	text	131,149,63,18	bubble:11-15:#ffffff:#000000:l:2	Bambina
+2d/mv/preview/OS07_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Hang in there, big brother!\nNo leaks allowed in dreamland!?
+2d/mv/preview/OS07_x.screen	text	131,150,63,18	bubble:11-15:#ffffff:#000000:l:2	Bambina
 2d/mv/preview/OS08_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS08_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS08_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS08_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS08_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS08_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS08_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Seize the day!\nA title match of heartfelt hospitality!!
+2d/mv/preview/OS08_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Seize the day!\nA title match of heartfelt hospitality!!
 2d/mv/preview/OS08_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS08_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS08_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS08_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS08_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS08_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS08_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Seize the day!\nA title match of heartfelt hospitality!!
+2d/mv/preview/OS08_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Seize the day!\nA title match of heartfelt hospitality!!
 2d/mv/preview/OS08_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS08_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS08_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS08_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS08_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS08_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS08_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Seize the day!\nA title match of heartfelt hospitality!!
+2d/mv/preview/OS08_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Seize the day!\nA title match of heartfelt hospitality!!
 2d/mv/preview/OS08_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS08_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS08_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS08_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS08_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS08_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS08_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Seize the day!\nA title match of heartfelt hospitality!!
+2d/mv/preview/OS08_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Seize the day!\nA title match of heartfelt hospitality!!
 2d/mv/preview/OS09_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS09_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS09_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -538,8 +490,10 @@ id	op	where	style	text
 2d/mv/preview/OS09_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS09_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS09_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS09_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
-2d/mv/preview/OS09_e.screen	text	15,149,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
+2d/mv/preview/OS09_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
+2d/mv/preview/OS09_e.screen	poly	220,14,255,14,255,36,226,36,220,20	#00ff00	-
+2d/mv/preview/OS09_e.screen	heal	218,13,38,25	#00ff00~10@smooth	-
+2d/mv/preview/OS09_e.screen	text	15,150,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
 2d/mv/preview/OS09_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS09_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS09_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -547,8 +501,10 @@ id	op	where	style	text
 2d/mv/preview/OS09_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS09_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS09_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS09_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
-2d/mv/preview/OS09_n.screen	text	15,149,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
+2d/mv/preview/OS09_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
+2d/mv/preview/OS09_n.screen	poly	220,14,255,14,255,24,234,24,220,22	#00ff00	-
+2d/mv/preview/OS09_n.screen	heal	218,13,38,13	#00ff00~10@smooth	-
+2d/mv/preview/OS09_n.screen	text	15,150,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
 2d/mv/preview/OS09_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS09_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS09_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -556,8 +512,10 @@ id	op	where	style	text
 2d/mv/preview/OS09_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS09_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS09_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS09_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
-2d/mv/preview/OS09_h.screen	text	15,149,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
+2d/mv/preview/OS09_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
+2d/mv/preview/OS09_h.screen	poly	220,14,255,14,255,36,226,36,220,20	#00ff00	-
+2d/mv/preview/OS09_h.screen	heal	218,13,38,25	#00ff00~10@smooth	-
+2d/mv/preview/OS09_h.screen	text	15,150,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
 2d/mv/preview/OS09_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS09_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS09_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -565,8 +523,10 @@ id	op	where	style	text
 2d/mv/preview/OS09_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS09_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS09_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS09_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
-2d/mv/preview/OS09_x.screen	text	15,149,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
+2d/mv/preview/OS09_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
+2d/mv/preview/OS09_x.screen	poly	220,14,255,14,255,27,228,28,220,22	#00ff00	-
+2d/mv/preview/OS09_x.screen	heal	218,13,38,17	#00ff00~10@smooth	-
+2d/mv/preview/OS09_x.screen	text	15,150,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
 2d/mv/preview/OS10_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS10_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS10_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -574,7 +534,7 @@ id	op	where	style	text
 2d/mv/preview/OS10_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS10_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS10_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS10_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Showdown at high noon!\nGuard your pride, grip your clippers!!
+2d/mv/preview/OS10_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Showdown at high noon!\nGuard your pride, grip your clippers!!
 2d/mv/preview/OS10_e.screen	fill	117,151,3,14	#000000	-
 2d/mv/preview/OS10_e.screen	fill	116,152,5,12	#000000	-
 2d/mv/preview/OS10_e.screen	fill	114,158,5,5	#000000	-
@@ -596,7 +556,7 @@ id	op	where	style	text
 2d/mv/preview/OS10_e.screen	fill	119,154,1,2	#ffffff	-
 2d/mv/preview/OS10_e.screen	fill	120,155,1,2	#ffffff	-
 2d/mv/preview/OS10_e.screen	fill	121,156,1,3	#ffffff	-
-2d/mv/preview/OS10_e.screen	text	123,149,95,18	bubble:11-15:#ffffff:#000000:l:2	Julia ni Heartbreak
+2d/mv/preview/OS10_e.screen	text	123,150,95,18	bubble:11-15:#ffffff:#000000:l:2	Julia ni Heartbreak
 2d/mv/preview/OS10_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS10_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS10_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -604,7 +564,7 @@ id	op	where	style	text
 2d/mv/preview/OS10_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS10_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS10_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS10_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Showdown at high noon!\nGuard your pride, grip your clippers!!
+2d/mv/preview/OS10_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Showdown at high noon!\nGuard your pride, grip your clippers!!
 2d/mv/preview/OS10_n.screen	fill	117,151,3,14	#000000	-
 2d/mv/preview/OS10_n.screen	fill	116,152,5,12	#000000	-
 2d/mv/preview/OS10_n.screen	fill	114,158,5,5	#000000	-
@@ -626,7 +586,7 @@ id	op	where	style	text
 2d/mv/preview/OS10_n.screen	fill	119,154,1,2	#ffffff	-
 2d/mv/preview/OS10_n.screen	fill	120,155,1,2	#ffffff	-
 2d/mv/preview/OS10_n.screen	fill	121,156,1,3	#ffffff	-
-2d/mv/preview/OS10_n.screen	text	123,149,95,18	bubble:11-15:#ffffff:#000000:l:2	Julia ni Heartbreak
+2d/mv/preview/OS10_n.screen	text	123,150,95,18	bubble:11-15:#ffffff:#000000:l:2	Julia ni Heartbreak
 2d/mv/preview/OS10_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS10_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS10_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -634,7 +594,7 @@ id	op	where	style	text
 2d/mv/preview/OS10_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS10_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS10_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS10_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Showdown at high noon!\nGuard your pride, grip your clippers!!
+2d/mv/preview/OS10_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Showdown at high noon!\nGuard your pride, grip your clippers!!
 2d/mv/preview/OS10_h.screen	fill	117,151,3,14	#000000	-
 2d/mv/preview/OS10_h.screen	fill	116,152,5,12	#000000	-
 2d/mv/preview/OS10_h.screen	fill	114,158,5,5	#000000	-
@@ -656,7 +616,7 @@ id	op	where	style	text
 2d/mv/preview/OS10_h.screen	fill	119,154,1,2	#ffffff	-
 2d/mv/preview/OS10_h.screen	fill	120,155,1,2	#ffffff	-
 2d/mv/preview/OS10_h.screen	fill	121,156,1,3	#ffffff	-
-2d/mv/preview/OS10_h.screen	text	123,149,95,18	bubble:11-15:#ffffff:#000000:l:2	Julia ni Heartbreak
+2d/mv/preview/OS10_h.screen	text	123,150,95,18	bubble:11-15:#ffffff:#000000:l:2	Julia ni Heartbreak
 2d/mv/preview/OS10_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS10_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS10_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -664,7 +624,7 @@ id	op	where	style	text
 2d/mv/preview/OS10_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS10_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS10_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS10_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Showdown at high noon!\nGuard your pride, grip your clippers!!
+2d/mv/preview/OS10_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Showdown at high noon!\nGuard your pride, grip your clippers!!
 2d/mv/preview/OS10_x.screen	fill	117,151,3,14	#000000	-
 2d/mv/preview/OS10_x.screen	fill	116,152,5,12	#000000	-
 2d/mv/preview/OS10_x.screen	fill	114,158,5,5	#000000	-
@@ -686,15 +646,15 @@ id	op	where	style	text
 2d/mv/preview/OS10_x.screen	fill	119,154,1,2	#ffffff	-
 2d/mv/preview/OS10_x.screen	fill	120,155,1,2	#ffffff	-
 2d/mv/preview/OS10_x.screen	fill	121,156,1,3	#ffffff	-
-2d/mv/preview/OS10_x.screen	text	123,149,95,18	bubble:11-15:#ffffff:#000000:l:2	Julia ni Heartbreak
+2d/mv/preview/OS10_x.screen	text	123,150,95,18	bubble:11-15:#ffffff:#000000:l:2	Julia ni Heartbreak
 2d/mv/preview/OS11_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS11_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS11_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS11_e.screen	heal	128,149,84,18	#000000~120/#ffffff~90+2@b	-
 2d/mv/preview/OS11_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS11_e.screen	poly	0,123,255,123	#ffb000	-
-2d/mv/preview/OS11_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS11_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Heroes never retire!?\nOnward to Ogre Island!!
+2d/mv/preview/OS11_e.screen	poly	0,147,255,147	#ffb000	-
+2d/mv/preview/OS11_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Heroes never retire!?\nOnward to Ogre Island!!
 2d/mv/preview/OS11_e.screen	fill	133,151,3,14	#000000	-
 2d/mv/preview/OS11_e.screen	fill	132,152,5,12	#000000	-
 2d/mv/preview/OS11_e.screen	fill	130,158,5,5	#000000	-
@@ -716,15 +676,15 @@ id	op	where	style	text
 2d/mv/preview/OS11_e.screen	fill	135,154,1,2	#ffffff	-
 2d/mv/preview/OS11_e.screen	fill	136,155,1,2	#ffffff	-
 2d/mv/preview/OS11_e.screen	fill	137,156,1,3	#ffffff	-
-2d/mv/preview/OS11_e.screen	text	139,149,71,18	bubble:11-15:#ffffff:#000000:l:2	Shonen Heart
+2d/mv/preview/OS11_e.screen	text	139,150,71,18	bubble:11-15:#ffffff:#000000:l:2	Shonen Heart
 2d/mv/preview/OS11_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS11_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS11_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS11_n.screen	heal	128,149,84,18	#000000~120/#ffffff~90+2@b	-
 2d/mv/preview/OS11_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS11_n.screen	poly	0,123,255,123	#ffb000	-
-2d/mv/preview/OS11_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS11_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Heroes never retire!?\nOnward to Ogre Island!!
+2d/mv/preview/OS11_n.screen	poly	0,147,255,147	#ffb000	-
+2d/mv/preview/OS11_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Heroes never retire!?\nOnward to Ogre Island!!
 2d/mv/preview/OS11_n.screen	fill	133,151,3,14	#000000	-
 2d/mv/preview/OS11_n.screen	fill	132,152,5,12	#000000	-
 2d/mv/preview/OS11_n.screen	fill	130,158,5,5	#000000	-
@@ -746,15 +706,15 @@ id	op	where	style	text
 2d/mv/preview/OS11_n.screen	fill	135,154,1,2	#ffffff	-
 2d/mv/preview/OS11_n.screen	fill	136,155,1,2	#ffffff	-
 2d/mv/preview/OS11_n.screen	fill	137,156,1,3	#ffffff	-
-2d/mv/preview/OS11_n.screen	text	139,149,71,18	bubble:11-15:#ffffff:#000000:l:2	Shonen Heart
+2d/mv/preview/OS11_n.screen	text	139,150,71,18	bubble:11-15:#ffffff:#000000:l:2	Shonen Heart
 2d/mv/preview/OS11_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS11_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS11_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS11_h.screen	heal	128,149,84,18	#000000~120/#ffffff~90+2@b	-
 2d/mv/preview/OS11_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS11_h.screen	poly	0,123,255,123	#ffb000	-
-2d/mv/preview/OS11_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS11_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Heroes never retire!?\nOnward to Ogre Island!!
+2d/mv/preview/OS11_h.screen	poly	0,147,255,147	#ffb000	-
+2d/mv/preview/OS11_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Heroes never retire!?\nOnward to Ogre Island!!
 2d/mv/preview/OS11_h.screen	fill	133,151,3,14	#000000	-
 2d/mv/preview/OS11_h.screen	fill	132,152,5,12	#000000	-
 2d/mv/preview/OS11_h.screen	fill	130,158,5,5	#000000	-
@@ -776,15 +736,15 @@ id	op	where	style	text
 2d/mv/preview/OS11_h.screen	fill	135,154,1,2	#ffffff	-
 2d/mv/preview/OS11_h.screen	fill	136,155,1,2	#ffffff	-
 2d/mv/preview/OS11_h.screen	fill	137,156,1,3	#ffffff	-
-2d/mv/preview/OS11_h.screen	text	139,149,71,18	bubble:11-15:#ffffff:#000000:l:2	Shonen Heart
+2d/mv/preview/OS11_h.screen	text	139,150,71,18	bubble:11-15:#ffffff:#000000:l:2	Shonen Heart
 2d/mv/preview/OS11_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS11_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS11_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS11_x.screen	heal	128,149,84,18	#000000~120/#ffffff~90+2@b	-
 2d/mv/preview/OS11_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS11_x.screen	poly	0,123,255,123	#ffb000	-
-2d/mv/preview/OS11_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS11_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Heroes never retire!?\nOnward to Ogre Island!!
+2d/mv/preview/OS11_x.screen	poly	0,147,255,147	#ffb000	-
+2d/mv/preview/OS11_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Heroes never retire!?\nOnward to Ogre Island!!
 2d/mv/preview/OS11_x.screen	fill	133,151,3,14	#000000	-
 2d/mv/preview/OS11_x.screen	fill	132,152,5,12	#000000	-
 2d/mv/preview/OS11_x.screen	fill	130,158,5,5	#000000	-
@@ -806,35 +766,35 @@ id	op	where	style	text
 2d/mv/preview/OS11_x.screen	fill	135,154,1,2	#ffffff	-
 2d/mv/preview/OS11_x.screen	fill	136,155,1,2	#ffffff	-
 2d/mv/preview/OS11_x.screen	fill	137,156,1,3	#ffffff	-
-2d/mv/preview/OS11_x.screen	text	139,149,71,18	bubble:11-15:#ffffff:#000000:l:2	Shonen Heart
+2d/mv/preview/OS11_x.screen	text	139,150,71,18	bubble:11-15:#ffffff:#000000:l:2	Shonen Heart
 2d/mv/preview/OS12_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS12_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS12_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS12_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS12_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS12_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS12_e.screen	text	0,124,256,25	bubble:13-17:#ffff90>#ffb000:#000000::2	Leap! Two hearts, now as one!!
+2d/mv/preview/OS12_e.screen	text	0,123,256,24	bubble:13-17:#ffff90>#ffb000:#000000::2	Leap! Two hearts, now as one!!
 2d/mv/preview/OS12_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS12_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS12_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS12_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS12_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS12_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS12_n.screen	text	0,124,256,25	bubble:13-17:#ffff90>#ffb000:#000000::2	Leap! Two hearts, now as one!!
+2d/mv/preview/OS12_n.screen	text	0,123,256,24	bubble:13-17:#ffff90>#ffb000:#000000::2	Leap! Two hearts, now as one!!
 2d/mv/preview/OS12_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS12_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS12_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS12_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS12_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS12_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS12_h.screen	text	0,124,256,25	bubble:13-17:#ffff90>#ffb000:#000000::2	Leap! Two hearts, now as one!!
+2d/mv/preview/OS12_h.screen	text	0,123,256,24	bubble:13-17:#ffff90>#ffb000:#000000::2	Leap! Two hearts, now as one!!
 2d/mv/preview/OS12_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS12_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS12_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS12_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS12_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS12_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS12_x.screen	text	0,124,256,25	bubble:13-17:#ffff90>#ffb000:#000000::2	Leap! Two hearts, now as one!!
+2d/mv/preview/OS12_x.screen	text	0,123,256,24	bubble:13-17:#ffff90>#ffb000:#000000::2	Leap! Two hearts, now as one!!
 2d/mv/preview/OS13_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS13_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS13_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -842,7 +802,7 @@ id	op	where	style	text
 2d/mv/preview/OS13_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS13_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS13_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS13_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Brains, assemble!\nThe ultimate weapon of sweat and tears!!
+2d/mv/preview/OS13_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Brains, assemble!\nThe ultimate weapon of sweat and tears!!
 2d/mv/preview/OS13_e.screen	fill	148,151,3,14	#000000	-
 2d/mv/preview/OS13_e.screen	fill	147,152,5,12	#000000	-
 2d/mv/preview/OS13_e.screen	fill	145,158,5,5	#000000	-
@@ -864,7 +824,7 @@ id	op	where	style	text
 2d/mv/preview/OS13_e.screen	fill	150,154,1,2	#ffffff	-
 2d/mv/preview/OS13_e.screen	fill	151,155,1,2	#ffffff	-
 2d/mv/preview/OS13_e.screen	fill	152,156,1,3	#ffffff	-
-2d/mv/preview/OS13_e.screen	text	154,149,28,18	bubble:11-15:#ffffff:#000000:l:2	Zoku
+2d/mv/preview/OS13_e.screen	text	154,150,28,18	bubble:11-15:#ffffff:#000000:l:2	Zoku
 2d/mv/preview/OS13_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS13_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS13_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -872,7 +832,7 @@ id	op	where	style	text
 2d/mv/preview/OS13_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS13_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS13_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS13_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Brains, assemble!\nThe ultimate weapon of sweat and tears!!
+2d/mv/preview/OS13_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Brains, assemble!\nThe ultimate weapon of sweat and tears!!
 2d/mv/preview/OS13_n.screen	fill	148,151,3,14	#000000	-
 2d/mv/preview/OS13_n.screen	fill	147,152,5,12	#000000	-
 2d/mv/preview/OS13_n.screen	fill	145,158,5,5	#000000	-
@@ -894,7 +854,7 @@ id	op	where	style	text
 2d/mv/preview/OS13_n.screen	fill	150,154,1,2	#ffffff	-
 2d/mv/preview/OS13_n.screen	fill	151,155,1,2	#ffffff	-
 2d/mv/preview/OS13_n.screen	fill	152,156,1,3	#ffffff	-
-2d/mv/preview/OS13_n.screen	text	154,149,28,18	bubble:11-15:#ffffff:#000000:l:2	Zoku
+2d/mv/preview/OS13_n.screen	text	154,150,28,18	bubble:11-15:#ffffff:#000000:l:2	Zoku
 2d/mv/preview/OS13_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS13_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS13_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -902,7 +862,7 @@ id	op	where	style	text
 2d/mv/preview/OS13_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS13_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS13_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS13_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Brains, assemble!\nThe ultimate weapon of sweat and tears!!
+2d/mv/preview/OS13_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Brains, assemble!\nThe ultimate weapon of sweat and tears!!
 2d/mv/preview/OS13_h.screen	fill	148,151,3,14	#000000	-
 2d/mv/preview/OS13_h.screen	fill	147,152,5,12	#000000	-
 2d/mv/preview/OS13_h.screen	fill	145,158,5,5	#000000	-
@@ -924,7 +884,7 @@ id	op	where	style	text
 2d/mv/preview/OS13_h.screen	fill	150,154,1,2	#ffffff	-
 2d/mv/preview/OS13_h.screen	fill	151,155,1,2	#ffffff	-
 2d/mv/preview/OS13_h.screen	fill	152,156,1,3	#ffffff	-
-2d/mv/preview/OS13_h.screen	text	154,149,28,18	bubble:11-15:#ffffff:#000000:l:2	Zoku
+2d/mv/preview/OS13_h.screen	text	154,150,28,18	bubble:11-15:#ffffff:#000000:l:2	Zoku
 2d/mv/preview/OS13_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS13_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS13_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -932,7 +892,7 @@ id	op	where	style	text
 2d/mv/preview/OS13_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS13_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS13_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS13_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Brains, assemble!\nThe ultimate weapon of sweat and tears!!
+2d/mv/preview/OS13_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Brains, assemble!\nThe ultimate weapon of sweat and tears!!
 2d/mv/preview/OS13_x.screen	fill	148,151,3,14	#000000	-
 2d/mv/preview/OS13_x.screen	fill	147,152,5,12	#000000	-
 2d/mv/preview/OS13_x.screen	fill	145,158,5,5	#000000	-
@@ -954,7 +914,7 @@ id	op	where	style	text
 2d/mv/preview/OS13_x.screen	fill	150,154,1,2	#ffffff	-
 2d/mv/preview/OS13_x.screen	fill	151,155,1,2	#ffffff	-
 2d/mv/preview/OS13_x.screen	fill	152,156,1,3	#ffffff	-
-2d/mv/preview/OS13_x.screen	text	154,149,28,18	bubble:11-15:#ffffff:#000000:l:2	Zoku
+2d/mv/preview/OS13_x.screen	text	154,150,28,18	bubble:11-15:#ffffff:#000000:l:2	Zoku
 2d/mv/preview/OS14_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS14_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS14_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -962,11 +922,8 @@ id	op	where	style	text
 2d/mv/preview/OS14_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS14_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS14_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS14_e.screen	fill	182,88,9,8	#dceefc	-
-2d/mv/preview/OS14_e.screen	fill	184,96,11,8	#d4ecfc	-
-2d/mv/preview/OS14_e.screen	fill	182,103,6,6	#acdcfc	-
-2d/mv/preview/OS14_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Glamorous delusions!?\nSwoon, best-selling author!!
-2d/mv/preview/OS14_e.screen	text	15,149,143,23	sfx:17-24:#ffffff:#000000::2	Bang! Bang! Vacance!
+2d/mv/preview/OS14_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Glamorous delusions!?\nSwoon, best-selling author!!
+2d/mv/preview/OS14_e.screen	text	15,151,143,20	sfx:15-20:#ffffff:#000000::2	Bang! Bang! Vacance!
 2d/mv/preview/OS14_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS14_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS14_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -974,11 +931,8 @@ id	op	where	style	text
 2d/mv/preview/OS14_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS14_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS14_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS14_n.screen	fill	182,88,9,8	#dceefc	-
-2d/mv/preview/OS14_n.screen	fill	184,96,11,8	#d4ecfc	-
-2d/mv/preview/OS14_n.screen	fill	182,103,6,6	#acdcfc	-
-2d/mv/preview/OS14_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Glamorous delusions!?\nSwoon, best-selling author!!
-2d/mv/preview/OS14_n.screen	text	15,149,143,23	sfx:17-24:#ffffff:#000000::2	Bang! Bang! Vacance!
+2d/mv/preview/OS14_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Glamorous delusions!?\nSwoon, best-selling author!!
+2d/mv/preview/OS14_n.screen	text	15,151,143,20	sfx:15-20:#ffffff:#000000::2	Bang! Bang! Vacance!
 2d/mv/preview/OS14_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS14_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS14_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -986,8 +940,8 @@ id	op	where	style	text
 2d/mv/preview/OS14_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS14_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS14_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS14_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Glamorous delusions!?\nSwoon, best-selling author!!
-2d/mv/preview/OS14_h.screen	text	15,149,143,23	sfx:17-24:#ffffff:#000000::2	Bang! Bang! Vacance!
+2d/mv/preview/OS14_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Glamorous delusions!?\nSwoon, best-selling author!!
+2d/mv/preview/OS14_h.screen	text	15,151,143,20	sfx:15-20:#ffffff:#000000::2	Bang! Bang! Vacance!
 2d/mv/preview/OS14_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS14_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS14_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -995,36 +949,36 @@ id	op	where	style	text
 2d/mv/preview/OS14_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS14_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS14_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS14_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Glamorous delusions!?\nSwoon, best-selling author!!
-2d/mv/preview/OS14_x.screen	text	15,149,143,23	sfx:17-24:#ffffff:#000000::2	Bang! Bang! Vacance!
+2d/mv/preview/OS14_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Glamorous delusions!?\nSwoon, best-selling author!!
+2d/mv/preview/OS14_x.screen	text	15,151,143,20	sfx:15-20:#ffffff:#000000::2	Bang! Bang! Vacance!
 2d/mv/preview/OS15A_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS15A_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS15A_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS15A_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS15A_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS15A_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS15A_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
+2d/mv/preview/OS15A_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
 2d/mv/preview/OS15A_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS15A_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS15A_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS15A_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS15A_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS15A_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS15A_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
+2d/mv/preview/OS15A_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
 2d/mv/preview/OS15A_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS15A_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS15A_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS15A_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS15A_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS15A_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS15A_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
+2d/mv/preview/OS15A_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
 2d/mv/preview/OS15A_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS15A_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS15A_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OS15A_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS15A_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS15A_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS15A_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
+2d/mv/preview/OS15A_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
 2d/mv/preview/OS15B_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS15B_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS15B_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -1032,8 +986,8 @@ id	op	where	style	text
 2d/mv/preview/OS15B_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS15B_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS15B_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS15B_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
-2d/mv/preview/OS15B_e.screen	text	22,149,148,18	bubble:11-15:#ffffff:#000000:l:2	Sekai wa Sore o Ai to Yobundaze
+2d/mv/preview/OS15B_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
+2d/mv/preview/OS15B_e.screen	text	21,150,146,18	bubble:11-14:#ffffff:#000000:l:1	Sekai wa Sore o Ai to Yobundaze
 2d/mv/preview/OS15B_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS15B_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS15B_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -1041,8 +995,8 @@ id	op	where	style	text
 2d/mv/preview/OS15B_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS15B_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS15B_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS15B_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
-2d/mv/preview/OS15B_n.screen	text	22,149,148,18	bubble:11-15:#ffffff:#000000:l:2	Sekai wa Sore o Ai to Yobundaze
+2d/mv/preview/OS15B_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
+2d/mv/preview/OS15B_n.screen	text	21,150,146,18	bubble:11-14:#ffffff:#000000:l:1	Sekai wa Sore o Ai to Yobundaze
 2d/mv/preview/OS15B_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS15B_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS15B_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -1050,8 +1004,8 @@ id	op	where	style	text
 2d/mv/preview/OS15B_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS15B_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS15B_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS15B_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
-2d/mv/preview/OS15B_h.screen	text	22,149,148,18	bubble:11-15:#ffffff:#000000:l:2	Sekai wa Sore o Ai to Yobundaze
+2d/mv/preview/OS15B_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
+2d/mv/preview/OS15B_h.screen	text	21,150,146,18	bubble:11-14:#ffffff:#000000:l:1	Sekai wa Sore o Ai to Yobundaze
 2d/mv/preview/OS15B_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS15B_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OS15B_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
@@ -1059,100 +1013,103 @@ id	op	where	style	text
 2d/mv/preview/OS15B_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OS15B_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS15B_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OS15B_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
-2d/mv/preview/OS15B_x.screen	text	22,149,148,18	bubble:11-15:#ffffff:#000000:l:2	Sekai wa Sore o Ai to Yobundaze
+2d/mv/preview/OS15B_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	The day humanity ends.\nEarth, live forever!!
+2d/mv/preview/OS15B_x.screen	text	21,150,146,18	bubble:11-14:#ffffff:#000000:l:1	Sekai wa Sore o Ai to Yobundaze
 2d/mv/preview/OSB01_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB01_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB01_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB01_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB01_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB01_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB01_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Let these feelings reach her!\nOur big "Farewell" plan!!
+2d/mv/preview/OSB01_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Let these feelings reach her!\nOur big "Farewell" plan!!
 2d/mv/preview/OSB01_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB01_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB01_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB01_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB01_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB01_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB01_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Let these feelings reach her!\nOur big "Farewell" plan!!
+2d/mv/preview/OSB01_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Let these feelings reach her!\nOur big "Farewell" plan!!
 2d/mv/preview/OSB01_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB01_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB01_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB01_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB01_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB01_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB01_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Let these feelings reach her!\nOur big "Farewell" plan!!
+2d/mv/preview/OSB01_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Let these feelings reach her!\nOur big "Farewell" plan!!
 2d/mv/preview/OSB01_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB01_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB01_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB01_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB01_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB01_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB01_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Let these feelings reach her!\nOur big "Farewell" plan!!
+2d/mv/preview/OSB01_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Let these feelings reach her!\nOur big "Farewell" plan!!
 2d/mv/preview/OSB02_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB02_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB02_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB02_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB02_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB02_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB02_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Race across the galaxy!\nHow's business, spacefolk??
+2d/mv/preview/OSB02_e.screen	text	0,122,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Race across the galaxy!\nHow's business, spacefolk??
 2d/mv/preview/OSB02_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB02_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB02_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB02_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB02_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB02_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB02_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Race across the galaxy!\nHow's business, spacefolk??
+2d/mv/preview/OSB02_n.screen	text	0,122,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Race across the galaxy!\nHow's business, spacefolk??
 2d/mv/preview/OSB02_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB02_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB02_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB02_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB02_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB02_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB02_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Race across the galaxy!\nHow's business, spacefolk??
+2d/mv/preview/OSB02_h.screen	text	0,122,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Race across the galaxy!\nHow's business, spacefolk??
 2d/mv/preview/OSB02_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB02_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB02_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB02_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB02_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB02_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB02_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Race across the galaxy!\nHow's business, spacefolk??
+2d/mv/preview/OSB02_x.screen	text	0,122,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Race across the galaxy!\nHow's business, spacefolk??
 2d/mv/preview/OSB03_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB03_e.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB03_e.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB03_e.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB03_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB03_e.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB03_e.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Thrown out!?\nMake a comeback to the girl we love!!
+2d/mv/preview/OSB03_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Thrown out!?\nMake a comeback to the girl we love!!
 2d/mv/preview/OSB03_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB03_n.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB03_n.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB03_n.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB03_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB03_n.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB03_n.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Thrown out!?\nMake a comeback to the girl we love!!
+2d/mv/preview/OSB03_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Thrown out!?\nMake a comeback to the girl we love!!
 2d/mv/preview/OSB03_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB03_h.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB03_h.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB03_h.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB03_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB03_h.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB03_h.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Thrown out!?\nMake a comeback to the girl we love!!
+2d/mv/preview/OSB03_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Thrown out!?\nMake a comeback to the girl we love!!
 2d/mv/preview/OSB03_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OSB03_x.screen	rows	2,9,81,7	-	-
 2d/mv/preview/OSB03_x.screen	text	0,1,85,18	sfx:13-17:#ffffff:#000000	Cheer Alone
 2d/mv/preview/OSB03_x.screen	fill	0,123,256,26	#000000	-
 2d/mv/preview/OSB03_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OSB03_x.screen	poly	0,148,255,148	#ffb000	-
-2d/mv/preview/OSB03_x.screen	text	0,124,256,25	bubble:11-13:#ffff90>#ffb000:#000000::2	Thrown out!?\nMake a comeback to the girl we love!!
-2d/mv/preview/OS14_e.screen	fill	6,23,40,26	#a4deff	-
-2d/mv/preview/OS14_e.screen	text	3,23,43,27	bubble:11-12:#604058	Deadline:\n1 day left
-2d/mv/preview/OS14_n.screen	fill	6,23,40,26	#a4deff	-
-2d/mv/preview/OS14_n.screen	text	3,23,43,27	bubble:11-12:#604058	Deadline:\n1 day left
-2d/mv/preview/OS14_h.screen	fill	6,23,40,26	#a4deff	-
-2d/mv/preview/OS14_h.screen	text	3,22,43,27	bubble:11-12:#604058	Deadline:\n1 day left
-2d/mv/preview/OS14_x.screen	fill	6,23,40,26	#a4deff	-
-2d/mv/preview/OS14_x.screen	text	3,22,43,27	bubble:11-12:#604058	Deadline:\n1 day left
+2d/mv/preview/OSB03_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Thrown out!?\nMake a comeback to the girl we love!!
+2d/mv/preview/OS14_e.screen	poly	6,23,46,23,46,72,16,72,6,58	#a4deff	-
+2d/mv/preview/OS14_e.screen	heal	170,84,28,39	#184152~40/#203139~40/#417394~45/#527b94~45/#738b9c~45/#83a4a4~45/#9c8b94~45/#b4b4bd~45@smooth	-
+2d/mv/preview/OS14_e.screen	text	3,25,42,32	bubble:10-11:#604058	Deadline:\n1 day left
+2d/mv/preview/OS14_n.screen	poly	6,23,46,23,46,72,16,72,6,58	#a4deff	-
+2d/mv/preview/OS14_n.screen	heal	170,84,28,39	#184152~40/#203139~40/#417394~45/#527b94~45/#738b9c~45/#83a4a4~45/#9c8b94~45/#b4b4bd~45@smooth	-
+2d/mv/preview/OS14_n.screen	text	3,25,42,32	bubble:10-11:#604058	Deadline:\n1 day left
+2d/mv/preview/OS14_h.screen	poly	6,23,46,23,46,72,16,72,6,58	#a4deff	-
+2d/mv/preview/OS14_h.screen	heal	171,109,14,13	#184152~40/#203139~40/#417394~45/#527b94~45/#738b9c~45/#83a4a4~45/#9c8b94~45/#b4b4bd~45@smooth	-
+2d/mv/preview/OS14_h.screen	text	3,25,43,32	bubble:11-12:#604058	Deadline:\n1 day left
+2d/mv/preview/OS14_x.screen	poly	6,23,46,23,46,72,16,72,6,58	#a4deff	-
+2d/mv/preview/OS14_x.screen	text	3,25,43,32	bubble:11-12:#604058	Deadline:\n1 day left
 2d/mv/preview/m01/bg0_s.screen	heal	50,2,156,6	*@t	-
 2d/mv/preview/m01/bg0_s.screen	fill	53,8,153,19	#f6e8c8	-
 2d/mv/preview/m01/bg0_s.screen	text	70,4,70,23	sfx:18:#ffffff>#10a8f0:#000000::2	Monsters

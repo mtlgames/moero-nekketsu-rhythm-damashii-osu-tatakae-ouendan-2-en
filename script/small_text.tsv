@@ -20,9 +20,11 @@ id	text	reason
 2d/mv/s01/OV_03/bg1_s.screen	REJECTED	a letter in the drawing, tilted
 2d/mv/s06/PLA_KT/bg2_s.screen	HAIR TONIC	label of a bottle
 2d/mv/s06/PLA_NL/bg3_s.screen	HAIR TONIC	label of a bottle
+2d/mv/s04/KNB_06_BD/bg1_s.screen	New Job	title on a small magazine cover
 2d/mv/s06/PLA_GK/bg4_s.screen	HAIR TONIC	label of a bottle
 2d/mv/s06/PLC_GK/bg0_m.screen	Reception	sign at the reception window
 2d/mv/s07/KNA_03_BD/bg1_s.screen	WATER\nDEPT.	lettering on a cap
+2d/mv/s07/KNA_03_BD/bg2_s.screen	WATER\nDEPT.	lettering on a cap
 2d/mv/s07/PLB_GK/bg1_s.screen	Bed-Wetting Dam:	board on the dam, two lines on 20 pixels
 2d/mv/s07/PLB_GK/bg1_s.screen	NO LEAKS ALLOWED	board on the dam, two lines on 20 pixels
 2d/mv/s07/PLB_NL/bg1_1s.screen	Bed-Wetting Dam:	board on the dam, two lines on 20 pixels
@@ -30,12 +32,9 @@ id	text	reason
 2d/mv/s07/PLB_NL/bg1_2s.screen	Bed-Wetting Dam:	board on the dam, two lines on 20 pixels
 2d/mv/s07/PLB_NL/bg1_2s.screen	NO LEAKS ALLOWED	board on the dam, two lines on 20 pixels
 2d/mv/s07/ED_01/bg0_s.screen	My Sister	title of a child's drawing on the wall
-2d/mv/s09/OP_01_02/bg0_m.screen	I'll be a bit\nlate, but\nI'll be\nthere!	message on the display of a phone, 46 pixels wide
-2d/mv/s09/OP_01_02/bg2_m.screen	I'll be a bit\nlate, but\nI'll be\nthere!	message on the display of a phone, 46 pixels wide
 2d/mv/s09/OP_01_02/bg3_2m.screen	CAKE\nSALE	sign in the drawing, 31 pixels wide
-2d/mv/s09/ED_03_G/bg0_s.screen	From: Taro\nSub: Sorry\nI'll be a bit\nlate, but I'll\nbe there!\nWait for me!\nI love you!!!	message on the display of a phone, seven lines
-2d/mv/s10/PLA_GK/bg0_s.screen	HANDSOME	poster on the wall of the salon, 30 pixels wide
-2d/mv/s10/PLC_KT/bg0_m.screen	HANDSOME	poster on the wall of the salon, 30 pixels wide
+2d/mv/s10/PLA_GK/bg0_s.screen	HUNK	poster on the wall of the salon, 30 pixels wide
+2d/mv/s10/PLC_KT/bg0_m.screen	HUNK	poster on the wall of the salon, 30 pixels wide
 2d/mv/s10/ED_05/bg0_s.screen	Clippers Only\nMoriyama	shop sign, two lines on 21 pixels
 2d/mv/s10/ED_05/bg0_s.screen	Greengrocer	shop sign, 40 pixels wide
 2d/mv/s10/ED_09_S/bg0_m.screen	Moriyama	shop sign, tilted
@@ -44,6 +43,53 @@ id	text	reason
 2d/mv/s12/OP_05_06/bg2_s.screen	Ice\nArena	sign of the ice rink, two lines on 21 pixels
 2d/mv/s13/OP_01_02/bg0_s.screen	Yamada Motors	company sign, 50 pixels wide
 2d/mv/s13/OP_01_02/bg0_s.screen	Yamashita Heavy\nIndustries	company sign, two lines on 23 pixels
-2d/mv/sb02/OP_01_02/bg0_s.screen	ZAIKO SHOES	shop sign, 33 pixels wide
 2d/mv/sb02/PLA_KT/bg0_s.screen	10-pair\nset!\nBuy\nnow,\nget 2\nmore!!	upright banner, 24 pixels wide
 2d/mv/sb02/ED_01/bg0_s.screen	REALTY	shop sign, 37 pixels wide
+2d/mv/block/b_02a_n/bg0_m.screen	Sunset\nRiver	river sign at the edge of the screen, 23 pixels wide
+2d/if/skipbtn.cells	Skip	the smaller of the two sizes the button is drawn in
+3d/touch_s.tex	Skip	the smaller of the two sizes the button is drawn in
+2d/hk/num.cells	Combo	unit after a number, one character in the original
+2d/hk/num.cells	SUPER	name of a hit in a badge, one character in the original
+2d/hk/num.cells	GOOD	name of a hit in a badge, one character in the original
+3d/menu/next_replay.tex	Replay	label on a small button, tiny in the original too
+2d/mv/s09/KNC_01/bg0_s.screen	Sunset\nTown	station board in perspective, cut off at the right
+2d/mv/s14/IN_01_n/bg2_s.screen	Cicadas	title on the cover of a book in his hands
+3d/menu/replay_mgr2.tex	Receive	label of a small button beside an icon
+2d/mv/s01/OP_05_06/bg0_s.screen	RACES	headline of a newspaper in a hand
+2d/mv/s01/OP_03_04/bg0_m.screen	RACES	headline of a newspaper in a hand
+2d/mv/s01/OP_01_02/bg0_m.screen	RACES	headline of a newspaper in a hand
+2d/mv/s09/ED_03_B/bg1_s.screen	From: Taro\nSub: Sorry	head of a mail on a phone's tilted screen
+2d/mv/s09/ED_03_B/bg1_s.screen	@OLD EDO&\n#Blimey!\nLLA^*$\nBlast ya%	garbled mail on a phone's tilted screen
+2d/mv/s09/ED_03_G/bg0_s.screen	From: Taro\nSub: Sorry	head of a mail on a phone's tilted screen
+2d/mv/s09/ED_03_G/bg0_s.screen	I'll be a bit\nlate, but I'll\nbe there!\nWait for me!\nI love you!!!	mail on a phone's tilted screen
+2d/mv/block/b_05_h/bg1_m.screen	Oranges	print on a box of oranges, 26 pixels wide
+2d/mv/s11/OP_01_02/bg1_s.screen	Pensions	sign of an office, behind a bubble
+2d/mv/s14/IN_01_h/bg3_s.screen	Times	title on the cover of a book in his hands
+2d/mv/s01/OP_01_02/bg0_s.screen	Hanada\nHardware	shop sign, tilted, 40 pixels wide
+2d/mv/block/b_01_x/bg0_m.screen	No littering	park rules on the river sign, tiny in the original too
+2d/mv/block/b_01_x/bg0_m.screen	Clean up after dogs	park rules on the river sign, tiny in the original too
+2d/mv/block/b_01_x/bg0_m.screen	Fireworks: with adults	park rules on the river sign, tiny in the original too
+2d/mv/block/b_02a_n/bg0_s.screen	No	park rules on the river sign, tiny in the original too
+2d/mv/block/b_02a_n/bg0_s.screen	littering	park rules on the river sign, tiny in the original too
+2d/mv/block/b_02a_n/bg0_s.screen	Clean	park rules on the river sign, tiny in the original too
+2d/mv/block/b_02a_n/bg0_s.screen	up	park rules on the river sign, tiny in the original too
+2d/mv/block/b_02a_n/bg0_s.screen	after	park rules on the river sign, tiny in the original too
+2d/mv/block/b_02a_n/bg0_s.screen	dogs	park rules on the river sign, tiny in the original too
+2d/mv/block/b_05_e/bg1_m.screen	Oranges	label on a cardboard box
+2d/mv/block/b_05_n/bg0_s.screen	Hanada Hardware	vertical pole sign, 11 pixels wide
+2d/mv/block/b_05_n/bg1_s.screen	Hanada Hardware	vertical pole sign, 11 pixels wide
+2d/mv/block/b_05_n/bg1_m.screen	Oranges	label on a cardboard box
+2d/mv/s01/ED_01/bg0_s.screen	Hanada Hardware	shop sign in the distance
+2d/mv/s04/PLB_NL/bg0_s.screen	NATTO	labels on the bundles, as small as the original
+2d/mv/s14/IN_01_n/bg0_s.screen	Deadline:	wall calendar, 30 pixels wide
+2d/mv/sb01/OV_03/bg0_s.screen	Class 4-3	sign over the classroom door, in perspective
+2d/mv/sb01/KNA_04_GD/bg3_s.screen	Memories	title on a small yellow photo album
+2d/mv/s09/OP_01_02/bg0_m.screen	I'll   be   a   bit\nlate,   but\nI'll   be\nthere!	mail on the slanted display of a phone, as small as the original
+2d/mv/s09/OP_01_02/bg2_m.screen	I'll   be   a   bit\nlate,   but\nI'll   be\nthere!	mail on the slanted display of a phone, as small as the original
+2d/mv/s02/ED_07_G/bg0_s.screen	WINNER	small label on a trophy banner, as small as the original
+2d/mv/s04/KNC_06_BD/obj_s.cells	Dummy!!	small angled shout beside a character
+2d/mv/s05/OP_05_06/bg1_m.screen	GYAAAH!	small sound effect squeezed between Hey- and the speech bubble
+2d/mv/s06/PLA_GK/bg1_s.screen	ULTRA GROW	label on a small bottle in the scene
+2d/mv/s06/PLA_GK/bg2_s.screen	ULTRA\nGROW	label on a small bottle in the scene
+2d/mv/s14/IN_01_e/bg3_s.screen	Cheering	title on a small red book cover, 27 pixels wide
+2d/mv/sb02/OP_01_02/bg0_s.screen	ZAIKO  SHOES	sign on a building in the background

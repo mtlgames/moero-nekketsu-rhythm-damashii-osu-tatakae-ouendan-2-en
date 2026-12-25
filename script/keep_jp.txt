@@ -3,7 +3,6 @@
 2d/mv/s00/PLA_GK/bg2_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
 2d/mv/s00/PLA_KT/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
 2d/mv/s00/PLA_NL/bg2_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
-2d/mv/s01/OP_03_04/bg0_m.screen an emblem on clothes, signs or props, not text to read (D10)
 2d/mv/s01/IN_01_n/bg1_s.screen marks that need no translation, or a scrap nobody can read
 2d/mv/s01/IN_02_x/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
 2d/mv/s01/PLA_GK/bg0_m.screen marks that need no translation, or a scrap nobody can read
@@ -28,13 +27,12 @@
 2d/mv/s06/IN_02_h/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
 2d/mv/s07/OP_03_04/bg0_m.screen an emblem on clothes, signs or props, not text to read (D10)
 2d/mv/s07/IN_02_x/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
-2d/mv/s07/KNA_03_BD/bg2_s.screen too small to read at the game's size (D10)
 2d/mv/s07/ED_02/bg0_s.screen marks that need no translation, or a scrap nobody can read
 2d/mv/s08/KNB_04_BD/bg2_s.screen marks that need no translation, or a scrap nobody can read
 2d/mv/s08/ED_04_G/bg0_s.screen marks that need no translation, or a scrap nobody can read
 2d/mv/s09/OP_03_04/bg2_s.screen too small to read at the game's size (D10)
 2d/mv/s10/OP_01_02/bg1_s.screen marks that need no translation, or a scrap nobody can read
-2d/mv/s13/OP_03_04/bg0_m.screen too small to read at the game's size (D10)
+2d/mv/s11/IN_04/bg0_s.screen marks that need no translation, or a scrap nobody can read
 2d/mv/s13/OP_05_06/bg2_s.screen the mark on the robot's chest (D10)
 2d/mv/s13/KNA_01/bg0_s.screen the mark on the robot's chest (D10)
 2d/mv/s13/KNA_02/bg1_s.screen the mark on the robot's chest (D10)
@@ -91,7 +89,6 @@
 2d/mv/block/b_01_e/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
 2d/mv/block/b_01_h/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
 2d/mv/block/b_01_n/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
-2d/mv/block/b_02a_n/bg0_m.screen too small to read at the game's size (D10)
 2d/mv/block/b_03_n/bg0_m.screen the squad's crest on a costume, badge or flag: a logo (D10)
 2d/mv/block/b_06_n/bg3_s.screen the squad's crest on a costume, badge or flag: a logo (D10)
 2d/mv/block/b_07_e/bg0_s.screen the squad's crest on a costume, badge or flag: a logo (D10)

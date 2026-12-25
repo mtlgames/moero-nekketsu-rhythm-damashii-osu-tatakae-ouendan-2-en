@@ -12,9 +12,9 @@ id	op	where	style	text
 2d/mv/s12/OP_01_02/obj_m.cells	cell	1,-40,0,80,56,0,64	-	-
 2d/mv/s12/OP_01_02/obj_m.cells	text	0,64,80,56	bubble:12:#000000:#ffffff::2	Mana Shiratori\n(16),\nRina's sister
 2d/mv/s12/OP_01_02/obj_m.cells	cell	2,-12,0,64,48,0,128	-	-
-2d/mv/s12/OP_01_02/obj_m.cells	poly	62,151,61,155,59,160,57,164,53,167,48,170,43,172,38,174,32,174,26,174,21,172,16,170,11,167,7,164,5,160,3,155,2,151,3,147,5,142,7,138,11,135,16,132,21,130,26,128,32,128,38,128,43,130,48,132,53,135,57,138,59,142,61,147	#000000	-
-2d/mv/s12/OP_01_02/obj_m.cells	poly	58,151,58,155,56,159,54,162,51,165,47,168,42,169,37,171,32,171,27,171,22,169,17,168,13,165,10,162,8,159,6,155,6,151,6,147,8,143,10,140,13,137,17,134,22,133,27,131,32,131,37,131,42,133,47,134,51,137,54,140,56,143,58,147	#ffffff	-
-2d/mv/s12/OP_01_02/obj_m.cells	text	6,136,52,30	narrow:11-14	Whatever...
+2d/mv/s12/OP_01_02/obj_m.cells	poly	62,151,62,153,62,155,61,157,60,159,59,161,58,162,57,164,55,166,53,167,51,169,49,170,47,171,45,172,42,173,40,173,37,174,35,174,32,174,29,174,27,174,24,173,22,173,19,172,17,171,15,170,13,169,11,167,9,166,7,164,6,162,5,161,4,159,3,157,2,155,2,153,2,151,2,149,2,147,3,145,4,143,5,141,6,140,7,138,9,136,11,135,13,133,15,132,17,131,19,130,22,129,24,129,27,128,29,128,32,128,35,128,37,128,40,129,42,129,45,130,47,131,49,132,51,133,53,135,55,136,57,138,58,140,59,141,60,143,61,145,62,147,62,149	#000000	-
+2d/mv/s12/OP_01_02/obj_m.cells	poly	60,151,60,153,60,155,59,156,58,158,57,160,56,162,55,163,53,164,52,166,50,167,48,168,46,169,44,170,42,171,39,171,37,172,34,172,32,172,30,172,27,172,25,171,22,171,20,170,18,169,16,168,14,167,12,166,11,164,9,163,8,162,7,160,6,158,5,156,4,155,4,153,4,151,4,149,4,147,5,146,6,144,7,142,8,140,9,139,11,138,12,136,14,135,16,134,18,133,20,132,22,131,25,131,27,130,30,130,32,130,34,130,37,130,39,131,42,131,44,132,46,133,48,134,50,135,52,136,53,138,55,139,56,140,57,142,58,144,59,146,60,147,60,149	#ffffff	-
+2d/mv/s12/OP_01_02/obj_m.cells	text	8,136,48,30	narrow:11-12	Whatever...
 2d/mv/s12/OP_01_02/bg1_m.screen	fill	22,44,15,40	#ffffff	-
 2d/mv/s12/OP_01_02/bg1_m.screen	text	17,42,31,40	narrow:12-13	Mana!
 2d/mv/s12/OP_01_02/bg1_m.screen	fill	17,96,16,40	#ffffff	-
@@ -108,7 +108,7 @@ id	op	where	style	text
 2d/mv/s12/OP_05_06/bg3_s.screen	fill	21,12,15,111	#ffffff	-
 2d/mv/s12/OP_05_06/bg3_s.screen	fill	35,13,15,41	#ffffff	-
 2d/mv/s12/OP_05_06/bg3_s.screen	text	5,10,58,108	bubble::::o	Mana...\nWhat's\nhappened\nto you...?
-2d/mv/s12/OP_07_08/obj_s.cells	cell	0,-48,0,64,40,0,80	-	-
+2d/mv/s12/OP_07_08/obj_s.cells	cell	0,-89,-6,64,40,0,80	-	-
 2d/mv/s12/OP_07_08/obj_s.cells	text	0,80,64,40	bubble:12-14:#000000:#ffffff::2	It's my\nfault...
 2d/mv/s12/OP_07_08/obj_s.cells	cell	1,-32,32,72,40,0,128	-	-
 2d/mv/s12/OP_07_08/obj_s.cells	text	0,128,72,40	bubble:12-14:#000000:#ffffff::2	because of\nwhat I said
@@ -178,10 +178,10 @@ id	op	where	style	text
 2d/mv/s12/IN_01/obj_s.cells	copy	40,208,8,16,256,48	-	-
 2d/mv/s12/IN_01/obj_s.cells	copy	16,232,16,8,172,72	-	-
 2d/mv/s12/IN_01/obj_s.cells	fill	17,168,16,59	#ffffff	-
-2d/mv/s12/IN_01/obj_s.cells	text	7,174,42,48	narrow:12-16	Coach...
+2d/mv/s12/IN_01/obj_s.cells	text	3,174,44,48	bubble:12-13	Coach...
 2d/mv/s12/IN_02/obj_s.cells	fill	20,56,20,5	#ffffff	-
 2d/mv/s12/IN_02/obj_s.cells	fill	84,20,23,40	#ffffff	-
-2d/mv/s12/IN_02/obj_s.cells	text	76,16,48,44	bubble:18-22::::o	Here
+2d/mv/s12/IN_02/obj_s.cells	text	72,16,48,44	bubble:18-20::::o	Here
 2d/mv/s12/IN_01/bg3_s.screen	fill	0,0,145,80	-	-
 2d/mv/s12/IN_01/bg3_s.screen	text	0,0,145,80	bubble:18-22:#ffffff	Leap! Two\nhearts, now\nas one!!
 2d/mv/s12/IN_03/bg2_s.screen	fill	25,12,16,106	#ffffff	-
@@ -202,19 +202,19 @@ id	op	where	style	text
 2d/mv/s12/KNA_01/bg2_s.screen	text	34,8,74,100	bubble:14-18	I can't\njump as\nwell as\nRina
 2d/mv/s12/KNA_02/bg0_s.screen	heal	101,60,14,17	#403018~110/#ffffff~40+2@smooth	-
 2d/mv/s12/KNA_02/bg0_s.screen	heal	88,6,28,58	#403018~110/#ffffff~40+2@smooth	-
-2d/mv/s12/KNA_02/bg0_s.screen	text	74,12,52,52	bubble:12-14:#403018:#ffffff::2	Come on,\nup you\nget
+2d/mv/s12/KNA_02/bg0_s.screen	text	70,12,52,52	bubble:12-14:#403018:#ffffff::2	Come on,\nup you\nget
 2d/mv/s12/KNA_02/bg1_s.screen	fill	12,21,16,70	#ffffff	-
 2d/mv/s12/KNA_02/bg1_s.screen	fill	16,88,12,13	#ffffff	-
 2d/mv/s12/KNA_02/bg1_s.screen	fill	28,21,16,68	#ffffff	-
 2d/mv/s12/KNA_02/bg1_s.screen	fill	42,22,16,28	#ffffff	-
-2d/mv/s12/KNA_02/bg1_s.screen	text	4,16,56,90	bubble::::o	Mana,\njumping is\nall about\ncourage!
+2d/mv/s12/KNA_02/bg1_s.screen	text	7,16,56,90	bubble::::o	Mana,\njumping is\nall about\ncourage!
 2d/mv/s12/KNA_03/bg2_s.screen	fill	56,6,21,71	#ffffff	-
 2d/mv/s12/KNA_03/bg2_s.screen	fill	75,5,21,90	#ffffff	-
 2d/mv/s12/KNA_03/bg2_s.screen	text	42,6,53,84	bubble:12-14	I'd\nforgotten.\nCourage,\nright?
 2d/mv/s12/KNA_05_BD/bg1_s.screen	fill	0,0,208,48	-	-
 2d/mv/s12/KNA_05_BD/bg1_s.screen	text	0,0,208,44	sfx:32-42:#f0ffff>#0088ff:#000000::3:4	SPLAAAT
 2d/mv/s12/KNA_05_BD/obj_s.cells	poly	34,22,46,22,54,32,52,44,36,68,21,66,20,56,26,38	#ffffff	-
-2d/mv/s12/KNA_05_BD/obj_s.cells	text	12,28,46,34	bubble:14-16:#000000:::-20	OWWW
+2d/mv/s12/KNA_05_BD/obj_s.cells	text	11,28,44,34	bubble:12-13:#000000::::-20	OWWW
 2d/mv/s12/KNA_06_BD/obj_s.cells	fill	0,0,32,32	-	-
 2d/mv/s12/KNA_06_BD/obj_s.cells	text	0,3,38,22	bubble:12-13:#000000:#ffffff::2:-12	PANT
 2d/mv/s12/KNA_06_BD/bg3_s.screen	fill	17,17,16,73	#ffffff	-
@@ -249,7 +249,7 @@ id	op	where	style	text
 2d/mv/s12/KNB_05_BD/obj_s.cells	fill	0,0,80,32	-	-
 2d/mv/s12/KNB_05_BD/obj_s.cells	text	0,0,80,32	sfx:22-28:#ff80ff>#a000d0:#000000::3:8	SPIN
 2d/mv/s12/KNB_05_BD/bg1_s.screen	fill	24,4,17,72	#ffffff	-
-2d/mv/s12/KNB_05_BD/bg1_s.screen	text	17,6,32,76	narrow:13-14	Make\nit\nstooop!
+2d/mv/s12/KNB_05_BD/bg1_s.screen	text	14,6,31,76	narrow:12	Make\nit\nstooop!
 2d/mv/s12/KNB_06_BD/obj_s.cells	fill	15,14,18,67	#ffffff	-
 2d/mv/s12/KNB_06_BD/obj_s.cells	fill	33,14,18,32	#ffffff	-
 2d/mv/s12/KNB_06_BD/obj_s.cells	text	6,10,54,72	bubble::::o	Still so\nfar to\ngo...
@@ -293,7 +293,7 @@ id	op	where	style	text
 2d/mv/s12/OV_01/bg1_s.screen	fill	11,22,16,63	#ffffff	-
 2d/mv/s12/OV_01/bg1_s.screen	fill	26,21,15,76	#ffffff	-
 2d/mv/s12/OV_01/bg1_s.screen	fill	40,21,16,40	#ffffff	-
-2d/mv/s12/OV_01/bg1_s.screen	text	5,14,54,90	bubble:11-13::::o	I'm sorry.\nYou tried\nhard, but\nit ends\nhere
+2d/mv/s12/OV_01/bg1_s.screen	text	5,14,54,90	bubble:11-13::::o	I'm sorry.\nYou tried\nhard, but\nit ends\nhere.
 2d/mv/s12/OV_02/bg1_s.screen	fill	16,20,19,68	#ffffff	-
 2d/mv/s12/OV_02/bg1_s.screen	fill	34,21,19,66	#ffffff	-
 2d/mv/s12/OV_02/bg1_s.screen	text	4,12,58,86	bubble:14-16::::o	I'm\nsorry,\nRina...

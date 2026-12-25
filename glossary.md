@@ -265,7 +265,7 @@ Each appears on the stage's title card (`IN`), its preview and sometimes a menu:
 
 ## Decisions from earlier batches
 - Not in a table because the word is too common to check: 族 = Zoku (the song), 気 on the gauge = KI, スキップ = Skip,
-  連 (combo counter) = Combo, 復習 = Review, 再応援 = Cheer again.
+  連 = Combo (Hits beside the running count of a song: the game draws only 20 pixels there), 復習 = Review, 再応援 = Cheer again.
 - Songs already in English keep their spelling: POP STAR, Go my way, VISTA, Believe, COUNTDOWN, MONKEY MAGIC, GLAMOROUS SKY.
 - Stage 9's letter puzzle: the mail must read すこし/おくれる = A BIT / LATE. When it goes wrong the same letters spell
   おすし/くわせろ = I EAT / A BLT (a true anagram). The single letters that float about (お し す れ さ に ろ ...) are letters of

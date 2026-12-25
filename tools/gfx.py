@@ -493,8 +493,8 @@ def _patient(work, pic, tries=24):
 
 
 def for_all(work, pics):
-    # each process holds 650 MB: 10 of them, with other jobs running, used up the machine's memory
-    with concurrent.futures.ProcessPoolExecutor(min(max((os.cpu_count() or 2) // 2, 1), 3)) as pool:
+    os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")  # else each process holds 600 MB of buffers for numpy's threads
+    with concurrent.futures.ProcessPoolExecutor(min(max((os.cpu_count() or 2) // 2, 1), 6)) as pool:
         return list(pool.map(functools.partial(_patient, work), pics, chunksize=16))
 
 
@@ -563,12 +563,14 @@ def copies(row, index, by_sha, group):
 
 
 # menu screens whose palette file has another name: the stamp on the record screen has the red of the stage's results (the
-# same in every OSxx), the photos behind the album and the records have the colours of those behind the options
-MENU_PALETTES = {"hscr_stamp": "hk/OS01"} | {
+# same in every OSxx), the photos behind the album and the records have the colours of those behind the options, the tab of the
+# difficulties those of its backdrop
+MENU_PALETTES = {"hscr_stamp": "hk/OS01", "lvsel_bg_obi": "menu/lvsel_bg_t"} | {
     f"{name}_t{n}": "menu/option_bg0_t" for name in ("glry_bg", "glry_bg2", "hiscr_bg", "hiscr_bg2") for n in range(4)}
 # sprites, from the files the game opens on that screen (logs of tools/tour.py): the badges of the results, the labels of the map,
-# the buttons under the difficulties
-CELL_PALETTES = {"hk/num": "hk/result", "menu/stgsel_clrnum": "menu/stgsel_stginfo", "menu/ok_back": "menu/lvsel_btn"}
+# the buttons under the difficulties, the tab of the co-op songs
+CELL_PALETTES = {"hk/num": "hk/result", "menu/stgsel_clrnum": "menu/stgsel_stginfo", "menu/ok_back": "menu/lvsel_btn",
+                 "menu/co-op_ttl": "menu/mlhud"}
 
 
 def movie_palettes():
@@ -593,9 +595,24 @@ def with_movie_palette(pic, palettes):
     known = palettes.get((pic.map.lower(), pic.tiles.lower()))
     if pic.kind == "cells" and not any(pic.map == f"2d/{c}.NCER_" for c in CELL_PALETTES):
         return pic
-    if pic.kind not in ("screen", "cells") or pic.palette == "-" or not known or pic.palette in known:
+    if pic.kind not in ("screen", "cells") or pic.palette == "-" and pic.kind == "screen" or not known or pic.palette in known:
         return pic
     return pic._replace(palette=known[0], more=" ".join(known[1:]) or "-")
+
+
+def in_shown_colours(pics, palettes):
+    """The Pictures of the movies, with the first copy of a row, the one that is lettered, in the palette of a copy the movies show,
+    if they never show the first one itself."""
+    def up(p):
+        return (p.map.lower(), p.tiles.lower()) in palettes
+
+    shown = {}
+    for p in pics:
+        if up(p):
+            shown.setdefault(p.id, p)
+    return [p._replace(palette=shown[p.id].palette, more=shown[p.id].more)
+            if p.copy == "1" and p.kind == "screen" and p.map.startswith("2d/mv/") and not up(p) and p.id in shown else p
+            for p in pics]
 
 
 def unshown(pics):
@@ -628,7 +645,7 @@ def write_lists():
         if not r[0].startswith("nested/"):
             pics += copies(r[0], index, by_sha, group)
     palettes = movie_palettes()
-    pics = [with_movie_palette(p, palettes) for p in pics]
+    pics = in_shown_colours([with_movie_palette(p, palettes) for p in pics], palettes)
     with open(PICTURES, "w", encoding="utf-8", newline="\n") as f:
         f.write("\t".join(Picture._fields) + "\n")
         f.writelines("\t".join(p) + "\n" for p in pics)

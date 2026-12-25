@@ -167,7 +167,7 @@ id	op	where	style	text
 2d/mv/m01/IN_02/obj_s.cells	copy	8,396,64,32,8,112	-	-
 2d/mv/m01/IN_02/obj_s.cells	copy	0,396,8,16,0,112	-	-
 2d/mv/m01/IN_02/obj_s.cells	fill	28,305,30,95	#ffffff	-
-2d/mv/m01/IN_02/obj_s.cells	text	15,336,59,36	narrow:14	The one to stand atop all monsterkind...
+2d/mv/m01/IN_02/obj_s.cells	text	11,330,59,48	narrow:12	The one to stand atop all monsterkind...
 2d/mv/m01/IN_02/obj_s.cells	cell	1,48,72,32,64,128,356	-	-
 2d/mv/m01/IN_02/obj_s.cells	cell	1,48,16,32,64,128,300	-	-
 2d/mv/m01/IN_02/obj_s.cells	cell	1,0,104,64,32,80,388	-	-
@@ -188,7 +188,7 @@ id	op	where	style	text
 2d/mv/m01/IN_03_B/obj_s.cells	copy	0,128,64,64,0,0	-	-
 2d/mv/m01/IN_03_B/obj_s.cells	fill	26,146,15,96	#ffffff	-
 2d/mv/m01/IN_03_B/obj_s.cells	fill	28,239,11,6	#ffffff	-
-2d/mv/m01/IN_03_B/obj_s.cells	text	13,175,44,40	narrow:14	Big Yuki-chan!!
+2d/mv/m01/IN_03_B/obj_s.cells	text	13,175,44,40	narrow:12	Big Yuki-chan!!
 2d/mv/m01/IN_04/obj_s.cells	cell	0,0,0,88,128,0,128	-	-
 2d/mv/m01/IN_04/obj_s.cells	copy	0,128,64,64,276,0	-	-
 2d/mv/m01/IN_04/obj_s.cells	copy	0,184,64,64,184,56	-	-
@@ -246,7 +246,7 @@ id	op	where	style	text
 2d/mv/m01/KNA_05_AGD/obj_s.cells	copy	0,135,64,64,0,0	-	-
 2d/mv/m01/KNA_05_AGD/obj_s.cells	fill	28,157,16,93	#ffffff	-
 2d/mv/m01/KNA_05_AGD/obj_s.cells	text	17,168,38,70	bubble:14	Thanks for the meal!!
-2d/mv/m01/KNA_05_AGD/obj_s.cells	cell	1,-13,-3,48,56,72,135	-	-
+2d/mv/m01/KNA_05_AGD/obj_s.cells	cell	1,-19,-13,48,56,72,135	-	-
 2d/mv/m01/KNA_05_AGD/obj_s.cells	text	72,149,44,24	sfx:14-18:#000000:#ffffff::2:-55	NNNGH
 2d/mv/m01/KNA_05_AGD/obj_s.cells	cell	2,-13,-4,48,56,120,135	-	-
 2d/mv/m01/KNA_05_AGD/obj_s.cells	text	120,149,44,24	sfx:14-18:#000000:#ffffff::2:-55	HMPH!

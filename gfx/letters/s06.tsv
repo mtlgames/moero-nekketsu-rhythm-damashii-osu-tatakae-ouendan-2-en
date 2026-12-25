@@ -4,11 +4,14 @@ id	op	where	style	text
 2d/mv/s06/OP_01_02/bg0_s.screen	copy	85,38,19,24,85,62	-	-
 2d/mv/s06/OP_01_02/bg0_s.screen	copy	85,20,19,18,85,38	-	-
 2d/mv/s06/OP_01_02/bg0_s.screen	copy	91,19,12,1,91,21	-	-
-2d/mv/s06/OP_01_02/bg0_s.screen	fill	6,73,78,22	#ffffff/#000000	-
-2d/mv/s06/OP_01_02/bg0_s.screen	text	7,73,76,22	bubble:11	Sunrise General\nHospital
-2d/mv/s06/OP_01_02/bg1_s.screen	fill	30,5,52,27	#f4f0e0/#705830	-
-2d/mv/s06/OP_01_02/bg1_s.screen	text	31,6,50,25	narrow:11-12	Director's\nOffice
-2d/mv/s06/OP_01_02/bg2_s.screen	fill	25,125,50,22	#eceeec:13	-
+2d/mv/s06/OP_01_02/bg0_s.screen	fill	52,46,52,40	#ffffff/#000000	-
+2d/mv/s06/OP_01_02/bg0_s.screen	text	53,48,50,36	narrow:11	Sunrise\nGeneral\nHospital
+2d/mv/s06/OP_01_02/bg1_s.screen	rows	38,8,39,18	-	-
+2d/mv/s06/OP_01_02/bg1_s.screen	fill	43,2,46,24	#f4f0e0/#705830	-
+2d/mv/s06/OP_01_02/bg1_s.screen	text	44,3,44,23	narrow:11	Director's\nOffice
+2d/mv/s06/OP_01_02/bg2_s.screen	fill	26,126,48,18	#eceeec:13	-
+2d/mv/s06/OP_01_02/bg2_s.screen	fill	53,121,12,3	#f8fcf8	-
+2d/mv/s06/OP_01_02/bg2_s.screen	fill	35,126,5,4	#f8fcf8	-
 2d/mv/s06/OP_01_02/bg2_s.screen	text	24,128,52,19	bubble:12-14:#101010::::13	Director
 2d/mv/s06/OP_01_02/obj_s.cells	fill	32,33,13,36	#ffffff	-
 2d/mv/s06/OP_01_02/obj_s.cells	fill	47,33,14,94	#ffffff	-
@@ -18,7 +21,7 @@ id	op	where	style	text
 2d/mv/s06/OP_01_02/obj_s.cells	fill	103,21,14,60	#ffffff	-
 2d/mv/s06/OP_01_02/obj_s.cells	fill	87,34,14,47	#ffffff	-
 2d/mv/s06/OP_01_02/obj_s.cells	fill	87,20,14,15	#ffffff	-
-2d/mv/s06/OP_01_02/obj_s.cells	text	81,30,44,34	narrow:11	Wait,\nKuroiwa-kun!
+2d/mv/s06/OP_01_02/obj_s.cells	text	81,30,44,34	narrow:11	Wait,\nKuroiwa-\nkun!
 2d/mv/s06/OP_01_02/obj_s.cells	fill	166,3,13,59	#ffffff	-
 2d/mv/s06/OP_01_02/obj_s.cells	fill	181,3,14,56	#ffffff	-
 2d/mv/s06/OP_01_02/obj_s.cells	text	161,1,41,56	narrow:11	I-if it's money, any sum you like, I'll...
@@ -56,15 +59,15 @@ id	op	where	style	text
 2d/mv/s06/OP_01_02/bg1_m.screen	text	36,78,40,22	bubble:12-14:#000000:#ffffff::2:-20	Ciao
 2d/mv/s06/OP_03_04/bg0_s.screen	heal	42,30,16,8	*@l	-
 2d/mv/s06/OP_03_04/bg0_s.screen	heal	40,0,33,33	#000000~150/#ffffff~40+1@smooth	-
-2d/mv/s06/OP_03_04/bg0_s.screen	text	25,4,36,14	bubble:11-12:#000000:#ffffff::2:15	PUTT
-2d/mv/s06/OP_03_04/bg0_s.screen	text	22,19,36,14	bubble:11-12:#000000:#ffffff::2:15	PUTT
+2d/mv/s06/OP_03_04/bg0_s.screen	text	27,4,36,14	bubble:11-12:#000000:#ffffff::2:15	PUTT
+2d/mv/s06/OP_03_04/bg0_s.screen	text	26,19,36,14	bubble:11-12:#000000:#ffffff::2:15	PUTT
 2d/mv/s06/OP_03_04/bg0_s.screen	fill	74,4,31,58	#ffffff/#000000	-
 2d/mv/s06/OP_03_04/bg0_s.screen	text	75,6,29,54	narrow:11-12	One\nweek\nlater
 2d/mv/s06/OP_03_04/bg1_s.screen	heal	68,26,14,7	#ffffff~150+1@lr	-
 2d/mv/s06/OP_03_04/bg1_s.screen	heal	68,2,27,30	#000000/#ffffff+1@patch	-
 2d/mv/s06/OP_03_04/bg1_s.screen	heal	57,42,15,23	*@l	-
 2d/mv/s06/OP_03_04/bg1_s.screen	text	46,6,56,18	bubble:12-14:#000000:#ffffff::2:10	Hurryyy!
-2d/mv/s06/OP_03_04/bg1_s.screen	text	30,44,44,16	bubble:11-12:#000000:#ffffff::2:-15	CLENCH
+2d/mv/s06/OP_03_04/bg1_s.screen	text	46,43,44,16	bubble:11-11:#000000:#ffffff::2:-68	CLENCH
 2d/mv/s06/OP_03_04/obj_s.cells	cell	0,0,-86,72,96,0,128	-	-
 2d/mv/s06/OP_03_04/obj_s.cells	copy	0,128,64,64,76,0	-	-
 2d/mv/s06/OP_03_04/obj_s.cells	copy	8,192,58,22,8,64	-	-
@@ -94,7 +97,7 @@ id	op	where	style	text
 2d/mv/s06/OP_03_04/bg2_s.screen	heal	174,30,30,24	#000000/#ffffff~30+1@patch	-
 2d/mv/s06/OP_03_04/bg2_s.screen	heal	179,50,10,7	#000000~70/#ffffff~20+1@patch	-
 2d/mv/s06/OP_03_04/bg2_s.screen	text	28,28,62,30	bubble:11-13:#000000:#ffffff::2	It's\nthe doc!
-2d/mv/s06/OP_03_04/bg2_s.screen	text	164,26,56,30	narrow:11-12:#000000:#ffffff::2	He's here!\nHe's here!
+2d/mv/s06/OP_03_04/bg2_s.screen	text	166,16,34,48	narrow:11-12:#000000:#ffffff::2	He's\nhere!\nHe's\nhere!
 2d/mv/s06/OP_03_04/bg2_m.screen	fill	22,4,13,66	#ffffff	-
 2d/mv/s06/OP_03_04/bg2_m.screen	fill	36,4,13,35	#ffffff	-
 2d/mv/s06/OP_03_04/bg2_m.screen	text	19,8,38,54	narrow:11	My cat won't talk!
@@ -198,7 +201,7 @@ id	op	where	style	text
 2d/mv/s06/KNB_01/obj_s.cells	text	232,9,42,68	narrow:11-14	Doc! How's Grandpa?
 2d/mv/s06/KNB_01/obj_s.cells	fill	331,5,15,91	#ffffff	-
 2d/mv/s06/KNB_01/obj_s.cells	fill	349,5,14,40	#ffffff	-
-2d/mv/s06/KNB_01/obj_s.cells	text	324,8,45,82	narrow:11-14	How's my microwave doin'?
+2d/mv/s06/KNB_01/obj_s.cells	text	321,8,45,82	narrow:11-12	How's my microwave doin'?
 2d/mv/s06/KNA_03_BD/obj_s.cells	cell	0,-34,-46,80,104,0,312	-	-
 2d/mv/s06/KNA_03_BD/obj_s.cells	copy	0,312,64,64,252,0	-	-
 2d/mv/s06/KNA_03_BD/obj_s.cells	copy	0,352,64,63,168,40	-	-
@@ -229,7 +232,7 @@ id	op	where	style	text
 2d/mv/s06/KNA_03_GD/obj_s.cells	fill	208,0,64,64	-	-
 2d/mv/s06/KNA_03_GD/obj_s.cells	text	208,4,64,24	bubble:12-14:#000000:#ffffff::2:12	SWISH
 2d/mv/s06/KNA_03_GD/obj_s.cells	fill	276,0,64,64	-	-
-2d/mv/s06/KNA_03_GD/obj_s.cells	text	288,12,42,40	bubble:12-14:#000000:#ffffff::2:15	Oh\nmy!
+2d/mv/s06/KNA_03_GD/obj_s.cells	text	295,12,42,40	bubble:12-14:#000000:#ffffff::3:15	Oh\nmy!
 2d/mv/s06/KNA_04_BD/obj_s.cells	fill	68,0,64,96	-	-
 2d/mv/s06/KNA_04_BD/obj_s.cells	text	46,34,108,30	sfx:22-28:#ffe000>#ff2000:#000000::2:-68	WHACK
 2d/mv/s06/KNA_04_BD/obj_s.cells	fill	186,5,14,52	#ffffff	-
@@ -244,9 +247,9 @@ id	op	where	style	text
 2d/mv/s06/KNA_04_GD/obj_s.cells	fill	111,2,13,49	#ffffff	-
 2d/mv/s06/KNA_04_GD/obj_s.cells	fill	126,2,14,63	#ffffff	-
 2d/mv/s06/KNA_04_GD/obj_s.cells	fill	141,3,15,61	#ffffff	-
-2d/mv/s06/KNA_04_GD/obj_s.cells	text	121,4,42,62	narrow:11-14	This here doc's the real deal!!
+2d/mv/s06/KNA_04_GD/obj_s.cells	text	117,4,42,62	narrow:11-14	This here doc's the real deal!!
 2d/mv/s06/KNB_03_GD/bg0_s.screen	fill	105,2,23,26	-	-
-2d/mv/s06/KNB_03_GD/bg0_s.screen	text	101,7,36,16	bubble:12-13:#000000:#ffffff::2:0	HEH
+2d/mv/s06/KNB_03_GD/bg0_s.screen	text	91,7,36,16	bubble:12-13:#000000:#ffffff::2:0	HEH
 2d/mv/s06/KNA_05/bg1_s.screen	fill	0,44,24,60	-	-
 2d/mv/s06/KNA_05/bg1_s.screen	text	2,66,34,16	bubble:11-13:#000000:#ffffff::2	SIGH
 2d/mv/s06/KNA_05/bg1_s.screen	fill	214,2,15,80	#ffffff	-
@@ -254,7 +257,7 @@ id	op	where	style	text
 2d/mv/s06/KNA_05/bg1_s.screen	text	201,6,50,76	narrow:11-14	My Gosaku ain't got no pep!
 2d/mv/s06/KNA_06/bg3_s.screen	fill	5,6,16,92	#ffffff	-
 2d/mv/s06/KNA_06/bg3_s.screen	fill	22,6,18,47	#ffffff	-
-2d/mv/s06/KNA_06/bg3_s.screen	text	1,28,44,30	narrow:11	Understood.
+2d/mv/s06/KNA_06/bg3_s.screen	text	2,14,34,42	narrow:13:#000000	Very\nwell.
 2d/mv/s06/KNA_06/bg3_s.screen	fill	232,4,17,93	#ffffff	-
 2d/mv/s06/KNA_06/bg3_s.screen	text	219,10,34,78	narrow:11-14	Let's\npep\nhim\nup!!
 2d/mv/s06/KNB_02_BD/obj_s.cells	fill	26,21,18,72	#ffffff	-
@@ -264,6 +267,11 @@ id	op	where	style	text
 2d/mv/s06/KNB_02_BD/obj_s.cells	fill	136,7,15,42	#ffffff	-
 2d/mv/s06/KNB_02_BD/obj_s.cells	text	99,6,51,68	narrow:11-14	...he has a bit too much pep now...
 2d/mv/s06/KNB_02_BD/obj_s.cells	heal	188,13,48,31	#000000~175+1	-
+2d/mv/s06/KNB_02_BD/obj_s.cells	heal	188,11,46,34	#a0a0a0~90+1	-
+2d/mv/s06/KNB_02_BD/obj_s.cells	fill	198,13,13,5	#ffffff	-
+2d/mv/s06/KNB_02_BD/obj_s.cells	fill	196,21,4,7	#ffffff	-
+2d/mv/s06/KNB_02_BD/obj_s.cells	fill	199,16,6,7	#ffffff	-
+2d/mv/s06/KNB_02_BD/obj_s.cells	fill	223,13,7,7	#ffffff	-
 2d/mv/s06/KNB_02_BD/obj_s.cells	text	186,16,50,22	bubble:11-13:#000000::::15	SNORT
 2d/mv/s06/KNB_02_GD/obj_s.cells	cell	0,0,0,88,120,0,232	-	-
 2d/mv/s06/KNB_02_GD/obj_s.cells	copy	0,232,64,64,276,0	-	-
@@ -312,7 +320,7 @@ id	op	where	style	text
 2d/mv/s06/KNB_04/bg2_s.screen	text	28,12,50,96	narrow:12-16	My microwave ain't workin' right!
 2d/mv/s06/KNB_05/bg3_s.screen	fill	3,1,16,109	#ffffff	-
 2d/mv/s06/KNB_05/bg3_s.screen	fill	21,1,16,83	#ffffff	-
-2d/mv/s06/KNB_05/bg3_s.screen	text	1,10,42,76	narrow:11-14	Understood. I'll repair it!!
+2d/mv/s06/KNB_05/bg3_s.screen	text	2,12,34,76	narrow:12	Very well.\nI'll repair\nit!!
 2d/mv/s06/KNB_05/obj_s.cells	fill	0,0,64,64	-	-
 2d/mv/s06/KNB_05/obj_s.cells	text	0,6,50,36	bubble:12-14:#000000:#ffffff::2:10	Much\nobliged!
 2d/mv/s06/KNC_02/bg3_s.screen	fill	13,15,15,84	#ffffff	-
@@ -334,6 +342,8 @@ id	op	where	style	text
 2d/mv/s06/KNC_04_BD/bg1_s.screen	fill	70,34,32,30	-	-
 2d/mv/s06/KNC_04_BD/bg1_s.screen	fill	74,60,24,20	-	-
 2d/mv/s06/KNC_04_BD/bg1_s.screen	fill	80,80,20,9	-	-
+2d/mv/s06/KNC_04_BD/bg1_s.screen	fill	82,22,6,8	-	-
+2d/mv/s06/KNC_04_BD/bg1_s.screen	fill	100,41,6,9	-	-
 2d/mv/s06/KNC_04_BD/bg1_s.screen	text	52,28,54,36	bubble:12-14:#000000:#ffffff::2:15	YOU\neat it!
 2d/mv/s06/KNC_04_BD/obj_s.cells	fill	25,31,18,66	#ffffff	-
 2d/mv/s06/KNC_04_BD/obj_s.cells	fill	43,31,19,66	#ffffff	-
@@ -348,7 +358,7 @@ id	op	where	style	text
 2d/mv/s06/KNC_04_GD/obj_s.cells	fill	25,141,50,83	#ffffff	-
 2d/mv/s06/KNC_04_GD/obj_s.cells	text	28,144,50,76	narrow:11-14	The doc's a first-class cook, too!!
 2d/mv/s06/KNC_04_GD/obj_s.cells	fill	0,0,64,96	-	-
-2d/mv/s06/KNC_04_GD/obj_s.cells	text	0,8,62,66	bubble:11-12:#000000:#ffffff::2:12	The\nDoctor's\nChoice\nGrill.
+2d/mv/s06/KNC_04_GD/obj_s.cells	text	0,4,64,84	bubble:12-13:#000000:#ffffff::2	The\nDoctor's\nChoice\nGrill.
 2d/mv/s06/KNC_05/bg1_s.screen	fill	0,10,30,62	-	-
 2d/mv/s06/KNC_05/bg1_s.screen	text	1,32,36,18	bubble:12-14:#000000:#ffffff::2:10	OHHH
 2d/mv/s06/KNC_05/bg1_s.screen	fill	209,5,15,84	#ffffff	-
@@ -356,15 +366,16 @@ id	op	where	style	text
 2d/mv/s06/KNC_05/bg1_s.screen	text	201,8,46,80	narrow:11-14	Grandpa's goin' bald!
 2d/mv/s06/KNC_06/bg3_s.screen	fill	5,2,17,93	#ffffff	-
 2d/mv/s06/KNC_06/bg3_s.screen	fill	23,2,18,47	#ffffff	-
-2d/mv/s06/KNC_06/bg3_s.screen	text	1,28,44,30	narrow:11	Understood.
+2d/mv/s06/KNC_06/bg3_s.screen	text	3,28,44,30	bubble:11-13:#000000	Got it.
 2d/mv/s06/KNC_06/bg3_s.screen	fill	230,2,17,93	#ffffff	-
 2d/mv/s06/KNC_06/bg3_s.screen	text	217,10,38,70	narrow:11-13	Let's\nget it\ncured!!
-2d/mv/s06/PLA_GK/bg2_s.screen	heal	7,60,37,25	#ffffff~90+1@patch	-
-2d/mv/s06/PLA_GK/bg2_s.screen	text	2,66,48,15	narrow:10-12:#ffffff:#401008::2:-20	ULTRA GROW
+2d/mv/s06/PLA_GK/bg2_s.screen	poly	14,57,54,73,47,87,8,71	#00ff00	-
+2d/mv/s06/PLA_GK/bg2_s.screen	heal	6,55,50,34	#00ff00~10@smooth	-
+2d/mv/s06/PLA_GK/bg2_s.screen	text	16,60,36,24	narrow:10:#ffffff:#401008::2:-20	ULTRA\nGROW
 2d/mv/s06/PLA_GK/bg2_s.screen	heal	209,65,36,20	#ffffff~90+1@patch	-
 2d/mv/s06/PLA_GK/bg2_s.screen	text	203,70,48,15	narrow:10-12:#ffffff:#401008::2:18	ULTRA GROW
 2d/mv/s06/PLA_GK/bg1_s.screen	heal	12,80,40,15	#ffffff~90+1@patch	-
-2d/mv/s06/PLA_GK/bg1_s.screen	text	7,79,48,15	narrow:10-12:#ffffff:#401008::2:-12	ULTRA GROW
+2d/mv/s06/PLA_GK/bg1_s.screen	text	14,79,40,15	narrow:9-10:#ffffff:#401008::2:-12	ULTRA GROW
 2d/mv/s06/PLA_GK/bg3_s.screen	heal	155,80,38,15	#ffffff~90+1@patch	-
 2d/mv/s06/PLA_GK/bg3_s.screen	text	150,80,48,15	narrow:10-12:#ffffff:#401008::2:12	ULTRA GROW
 2d/mv/s06/PLA_GK/bg4_s.screen	poly	248,19,255,19,255,47,248,47	#105838	-
@@ -430,10 +441,10 @@ id	op	where	style	text
 2d/mv/s06/ED_03_B/obj_s.cells	text	2,5,33,56	narrow:11-14	There's nothin' good on TV!
 2d/mv/s06/ED_03_B/obj_s.cells	fill	109,3,14,49	#ffffff	-
 2d/mv/s06/ED_03_B/obj_s.cells	fill	93,4,14,35	#ffffff	-
-2d/mv/s06/ED_03_B/obj_s.cells	text	93,0,38,46	narrow:11	My\nseeds\nain't\nsproutin'!
+2d/mv/s06/ED_03_B/obj_s.cells	text	89,2,40,36	narrow:11	My seeds\nain't\nsproutin'!
 2d/mv/s06/ED_03_B/obj_s.cells	fill	177,4,14,70	#ffffff	-
 2d/mv/s06/ED_03_B/obj_s.cells	fill	193,4,13,59	#ffffff	-
-2d/mv/s06/ED_03_B/obj_s.cells	text	173,8,36,58	narrow:11-14	Paint my house!
+2d/mv/s06/ED_03_B/obj_s.cells	text	173,8,35,58	narrow:11-13	Paint my house!
 2d/mv/s06/ED_03_S/obj_s.cells	fill	3,3,15,54	#ffffff	-
 2d/mv/s06/ED_03_S/obj_s.cells	fill	19,3,15,55	#ffffff	-
 2d/mv/s06/ED_03_S/obj_s.cells	fill	35,4,14,65	#ffffff	-
@@ -450,9 +461,11 @@ id	op	where	style	text
 2d/mv/s06/ED_04_B/bg1_s.screen	fill	92,52,44,50	-	-
 2d/mv/s06/ED_04_B/bg1_s.screen	fill	128,68,6,7	-	-
 2d/mv/s06/ED_04_B/bg1_s.screen	fill	84,94,3,6	-	-
+2d/mv/s06/ED_04_B/bg1_s.screen	fill	135,68,6,8	-	-
+2d/mv/s06/ED_04_B/bg1_s.screen	fill	89,93,5,8	-	-
 2d/mv/s06/ED_04_B/bg1_s.screen	text	2,8,64,32	bubble:11-12:#000000:#ffffff::2:20	RAAAH!
 2d/mv/s06/ED_04_B/bg1_s.screen	text	30,42,52,30	bubble:11-12:#000000:#ffffff::2:-8	Ain't it my\nturn yet?
-2d/mv/s06/ED_04_B/bg1_s.screen	text	76,60,50,30	bubble:11-12:#000000:#ffffff::2:8	Hurry\nit up!
+2d/mv/s06/ED_04_B/bg1_s.screen	text	70,60,50,30	bubble:11-12:#000000:#ffffff::2:8	Hurry\nit up!
 2d/mv/s06/ED_04_B/bg1_s.screen	text	44,88,46,16	bubble:11-12:#000000:#ffffff::2:-20	RAAAH!
 2d/mv/s06/ED_04_B/obj_s.cells	fill	23,6,16,111	#ffffff	-
 2d/mv/s06/ED_04_B/obj_s.cells	fill	42,7,15,81	#ffffff	-

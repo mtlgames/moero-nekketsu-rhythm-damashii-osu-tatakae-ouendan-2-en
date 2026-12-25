@@ -34,6 +34,8 @@ A defect that repeats is an `issue` on every sheet it shows on. "Minor" or "syst
   up on one side and gone on the other for that reason; animations at another step;
 - bubbles that come up one after the other in the game: their places need not follow the English reading order;
 - the slim black band with gold rules behind the captions of the stage previews (decision D20);
+- the dark red spiky burst with a black rim behind 3, 2, 1, WE DID IT! and NOT / YET! on the slanted face panels: it is as big as
+  the brush character that stood there, and may cover a forehead or a cap like that did (decision D23);
 - the title A BIT LATE turning into I EAT A BLT in stage 9: a letter puzzle, an anagram on purpose (decision D18);
 - in `movies` and `plain`: a screen that is black, grey, striped or left over from an earlier shot, also when the two halves
   differ in it (the shot viewer draws only the screens the shot uses), and a shot shown on the screen that the game would use otherwise;

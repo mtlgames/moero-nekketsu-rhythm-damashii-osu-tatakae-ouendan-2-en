@@ -2729,3 +2729,4 @@
 3d/text_mawase.tex	px	64	work/qa/boxes/eye/mawase.png	by eye: prompt 回せ! at 96,322 64x24 over the spinner's lower part, blinks
 3d/touch_s.tex	px	16	work/qa/boxes/2816.png	at 232,362 16x8
 3d/tut_norm.tex	px	240	work/qa/boxes/2819.png	at 0,369 240x8
+2d/if/glow.cells	px	62	work/qa/boxes/eye/glow.png	by eye: hit burst at 104,119 62x62 on the upper screen while a mark is hit near its edge (the lower screen draws 3d/glow3d.tex), room 1024

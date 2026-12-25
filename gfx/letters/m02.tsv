@@ -1,7 +1,7 @@
 id	op	where	style	text
 2d/mv/m02/IN_02/bg1_s.screen	fill	21,14,48,96	#ffffff	-
 2d/mv/m02/IN_02/bg1_s.screen	fill	36,106,16,27	#ffffff	-
-2d/mv/m02/IN_02/bg1_s.screen	text	17,14,60,118	bubble:11-14:	To our four billion football fans around the world: the wait is over!
+2d/mv/m02/IN_02/bg1_s.screen	text	21,14,54,118	bubble:11-14:	To our four billion football fans around the world: the wait is over!
 2d/mv/m02/IN_02/bg2_s.screen	fill	16,13,46,103	#ffffff	-
 2d/mv/m02/IN_02/bg2_s.screen	fill	18,114,14,15	#ffffff	-
 2d/mv/m02/IN_02/bg2_s.screen	text	8,12,58,122	bubble:11-14:	The grand final is about to begin! And the teams are...
@@ -13,7 +13,7 @@ id	op	where	style	text
 2d/mv/m02/IN_03_B/bg2_s.screen	fill	34,69,2,1	#ffffff	-
 2d/mv/m02/IN_03_B/bg2_s.screen	text	7,10,42,58	narrow:11-14	Shogun Kickers
 2d/mv/m02/IN_04/bg0_s.screen	fill	18,38,35,61	#ffffff	-
-2d/mv/m02/IN_04/bg0_s.screen	text	11,38,46,66	narrow:11-14	And facing them...
+2d/mv/m02/IN_04/bg0_s.screen	text	13,38,46,66	narrow:11-14	And facing them...
 2d/mv/m02/IN_04/bg1_s.screen	fill	26,29,36,89	#ffffff	-
 2d/mv/m02/IN_04/bg1_s.screen	fill	31,115,7,7	#ffffff	-
 2d/mv/m02/IN_04/bg1_s.screen	text	18,34,54,80	bubble:11-14::::o	Japan's very own samurai!
@@ -44,9 +44,9 @@ id	op	where	style	text
 2d/mv/m02/ED_05_E/bg2_s.screen	fill	18,7,20,130	#ffffff	-
 2d/mv/m02/ED_05_E/bg2_s.screen	text	2,20,50,104	bubble:14-18	...IS A DRAW!!
 2d/mv/m02/ED_06_E/bg1_s.screen	fill	24,14,33,112	#ffffff	-
-2d/mv/m02/ED_06_E/bg1_s.screen	text	17,18,45,100	narrow:11-14	Both sides salute a hard-fought game!
+2d/mv/m02/ED_06_E/bg1_s.screen	text	21,18,44,100	narrow:11-13	Both sides\nsalute a\nhard-\nfought\ngame!
 2d/mv/m02/ED_06_E/bg2_s.screen	fill	13,9,33,112	#ffffff	-
-2d/mv/m02/ED_06_E/bg2_s.screen	text	5,14,52,100	bubble:11-14:	That's all for now! See you next time!
+2d/mv/m02/ED_06_E/bg2_s.screen	text	9,14,49,100	bubble:11-14:	That's all for now! See you next time!
 2d/mv/m02/PL_A/bg3_s.screen	fill	42,0,30,30	-	-
 2d/mv/m02/PL_A/bg3_s.screen	fill	7,8,29,20	-	-
 2d/mv/m02/PL_A/bg3_s.screen	fill	11,28,25,14	-	-
@@ -67,7 +67,7 @@ id	op	where	style	text
 2d/mv/m02/KNA_05_B/bg1_s.screen	fill	69,6,20,22	-	-
 2d/mv/m02/KNA_05_B/bg1_s.screen	fill	74,28,19,18	-	-
 2d/mv/m02/KNA_05_B/bg1_s.screen	fill	80,46,13,22	-	-
-2d/mv/m02/KNA_05_B/bg1_s.screen	text	54,7,46,22	bubble:12-15:#000000:#ffffff::2:-10	Urgh...
+2d/mv/m02/KNA_05_B/bg1_s.screen	text	8,10,44,22	bubble:12-15:#000000:#ffffff::2:-10	Urgh...
 2d/mv/m02/KNA_05_B/bg2_s.screen	fill	76,8,18,31	-	-
 2d/mv/m02/KNA_05_B/bg2_s.screen	text	56,12,36,20	bubble:12-15:#000000:#ffffff::2:10	Hah!
 2d/mv/m02/KNB_04_E/bg2_s.screen	fill	0,0,128,48	-	-
@@ -119,7 +119,7 @@ id	op	where	style	text
 2d/mv/m02/ED_06_E/obj_s.cells	copy	64,72,8,32,64,0	-	-
 2d/mv/m02/ED_06_E/obj_s.cells	copy	0,72,64,64,0,0	-	-
 2d/mv/m02/ED_06_E/obj_s.cells	fill	19,83,31,39	#ffffff	-
-2d/mv/m02/ED_06_E/obj_s.cells	text	13,81,44,44	bubble:11-12::::o	Next time, I'll win!
+2d/mv/m02/ED_06_E/obj_s.cells	text	13,79,44,44	bubble:11-12::::o	Next time, I'll win!
 2d/mv/m02/IN_06/obj_s.cells	cell	2,0,0,96,128,0,220	-	-
 2d/mv/m02/IN_06/obj_s.cells	copy	0,220,64,64,0,92	-	-
 2d/mv/m02/IN_06/obj_s.cells	copy	0,276,64,64,200,148	-	-
@@ -192,7 +192,7 @@ id	op	where	style	text
 2d/mv/m02/KNA_05_A/obj_s.cells	copy	0,144,64,64,76,40	-	-
 2d/mv/m02/KNA_05_A/obj_s.cells	copy	56,160,16,8,56,56	-	-
 2d/mv/m02/KNA_05_A/obj_s.cells	fill	23,108,18,85	#ffffff	-
-2d/mv/m02/KNA_05_A/obj_s.cells	text	13,116,46,74	narrow:11-14	That all you've got!?
+2d/mv/m02/KNA_05_A/obj_s.cells	text	8,116,46,74	narrow:11-14	That all you've got!?
 2d/mv/m02/KNA_05_B/obj_s.cells	cell	0,0,0,88,104,0,104	-	-
 2d/mv/m02/KNA_05_B/obj_s.cells	copy	0,104,64,64,276,0	-	-
 2d/mv/m02/KNA_05_B/obj_s.cells	copy	56,104,32,64,240,0	-	-

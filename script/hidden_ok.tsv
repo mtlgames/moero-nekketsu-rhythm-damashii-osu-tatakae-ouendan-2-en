@@ -46,11 +46,11 @@ id	text	reason
 2d/mv/s10/KNC_01/bg0_s.screen	Miyoshino	a sign or prop partly behind people, things or effects, as in the original
 2d/mv/s10/KNC_02_BD/obj_s.cells	SHOCK!	the big X or O of the result covers it, as it covers the original's
 2d/mv/s10/OV_03/bg0_s.screen	Eagle Shinagawa	another sign lies over it in this shot, as in the original
-2d/mv/s10/PLA_GK/bg0_s.screen	HANDSOME	a sign or prop partly behind people, things or effects, as in the original
+2d/mv/s10/PLA_GK/bg0_s.screen	HUNK	a sign or prop partly behind people, things or effects, as in the original
 2d/mv/s11/ED_05/bg0_s.screen	Tickets	on its way in or out of the picture, as in the original
 2d/mv/s11/ED_08_G/bg0_s.screen	Tickets	a sign or prop partly behind people, things or effects, as in the original
-2d/mv/s11/PLB_GK/bg0_s.screen	Ogre\nBuns	a sign or prop partly behind people, things or effects, as in the original
-2d/mv/s11/PLB_GK/bg2_s.screen	Famous\nOgre\nBuns	a sign or prop partly behind people, things or effects, as in the original
+2d/mv/s11/PLB_GK/bg0_s.screen	Ogre Buns	a sign or prop partly behind people, things or effects, as in the original
+2d/mv/s11/PLB_GK/bg2_s.screen	Famous Ogre Buns	a sign or prop partly behind people, things or effects, as in the original
 2d/mv/s13/KNA_05_BD/obj_s.cells	WHACK	the big X or O of the result covers it, as it covers the original's
 2d/mv/s13/KNB_05_BD/obj_s.cells	BONK	the big X or O of the result covers it, as it covers the original's
 2d/mv/s13/KNC_06_BD/obj_s.cells	WHACK	the big X or O of the result covers it, as it covers the original's
@@ -73,3 +73,4 @@ id	text	reason
 2d/mv/sb03/KNB_04_BD/bg1_s.screen	ORANGES	a sign or prop partly behind people, things or effects, as in the original
 2d/mv/sb03/KNB_05_GD/bg0_s.screen	ORANGES	a sign or prop partly behind people, things or effects, as in the original
 2d/mv/sb03/PLA_GK/bg0_s.screen	TRASH BAG	a sign or prop partly behind people, things or effects, as in the original
+2d/mv/s14/KNA_06_GD/obj_s.cells	"Let's ca-noodle..."	scrolls out at the top as in the original; readable for the first second (frames 3 to 60)

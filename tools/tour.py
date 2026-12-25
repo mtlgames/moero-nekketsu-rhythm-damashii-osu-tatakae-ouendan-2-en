@@ -10,7 +10,9 @@
                                                waived in docs/text_unshown.tsv
   python -X utf8 tools/tour.py boxes           are the words of the buttons in script/centred.tsv centred?
   python -X utf8 tools/tour.py review [--passes 2] [--jobs 6] [PART..]    manifest, verdicts by the review agent
-                                               (docs/visual-qa-brief.md); prints the issues
+                                               (docs/visual-qa-brief.md)
+  python -X utf8 tools/tour.py issues          what they found, as work/qa/repairs/<letters file>.txt for the repair agents
+                                               (docs/graphics-brief.md, "Repairs after the QA tour")
   python -X utf8 tools/tour.py check           phase 8's check: smoke, verdicts, coverage, buttons
 
 PART: only runs or sheets with this in the name. The movie sheets come from the screenshots of tools/shotcheck.py (command at
@@ -54,7 +56,7 @@ QA = REPO / "work/qa"
 RAW, OUT, COVER, SAVES = QA / "tour_run", QA / "tour", QA / "cover", REPO / "work/saves"
 JP_CLOSE = QA / "view_jp_close"  # the original at the frames that story.SHOTS (every 20th) does not have
 ROMS = {"en": view.ROM, "jp": next((REPO / "rom").glob("*.nds"))}
-AGENT = "claude:claude-opus-5-6:high"
+AGENT = "antigravity:gemini-4-neon-high"
 WAIVED, CENTRED = REPO / "docs/text_unshown.tsv", REPO / "script/centred.tsv"
 SONG = 17000  # frames that the longest song with its result screen stays under
 RESULTS, OVER = 0x8006, 0x8005  # screens that end a song
@@ -76,6 +78,9 @@ def runs():
         group = "wireless" if name.startswith(("link", "guest")) else \
             "flow" if re.search(r"_OSB?\d|over|lose|outro|^(rankup|block|bonus|clear|ending)_?", name) else "menus"
         out[f"{group}/{name}"] = name, frames, {**flag, "SETTLE": 400, "SNAP": 20}, None, 4
+    # play_OS07 loads s07/IN_03_e/bg1_s right after frame 830, so give it longer to settle for textcover.py
+    s, f, opts, sav, n = out["flow/play_OS07"]
+    out["flow/play_OS07"] = s, f, {**opts, "SETTLE": 700}, sav, n
     for name, (scene, frames, options) in boxtour.MORE.items():
         if name == "credits":  # both screens scroll on by 384 pixels in 960 frames
             out["songs/credits"] = scene, frames, options, None, 24
@@ -431,6 +436,43 @@ def review(parts, passes, jobs):
                                             "--glossary", "glossary.md", "--jobs", min(jobs, 2), "--passes", passes), files))
 
 
+MENU_TOPICS = [  # who repairs what in gfx/letters/menu.tsv: (name, what the sheet's name has in it); the first that fits
+    ("ranks", r"rankup|rank|records"),
+    ("play", r"flow/(clear|close|play)|/(result|pause|captain|cheer_|easy|spin|versus|coop|lessons|credits|replay|review|attract"
+             r"|link_play|link_result|link_replay)"),
+    ("buttons", r"/(options|\w*gallery|glry|hiscr|demo|config|logo|title|setup|option|moption|m_ghost|link_role)"),
+    ("maps", "")]
+
+
+def owner(sheet):
+    """The letters file that most of a sheet's text comes from; for the menus with a topic, menu_<topic>"""
+    if m := re.match(r"movies/(\w+?)_\d+$", sheet):
+        return m[1].lower()
+    if m := re.match(r"(?:flow|songs)/(?:intro_|over_|play_)?OS(B?)(\d+)", sheet):
+        return f"s{m[1].lower()}{int(m[2]):02d}"
+    if m := re.match(r"flow/(block|bonus)_", sheet):
+        return m[1]
+    if re.match("flow/over_|more/review_", sheet):  # they play the first stage
+        return "s01"
+    return "menu_" + next(name for name, what in MENU_TOPICS if re.search(what, sheet))
+
+
+def issues():
+    """The sheets that qa_gate.py counts as not ok, as findings files work/qa/repairs/<owner>.txt for the agents of
+    docs/graphics-brief.md. Run it after `review`."""
+    got = subprocess.run([sys.executable, "-X", "utf8", f"{SCRIPTS}/qa_gate.py", "check", str(QA / "manifest.tsv"), str(QA / "verdicts")],
+                         cwd=REPO, capture_output=True, text=True, encoding="utf-8").stdout
+    by, now = collections.defaultdict(list), list(OUT.rglob("*.png"))
+    for sheet, note in re.findall(r"^ISSUE\s+(\S+)\s+(.*?)\s*(?:\([^()]*\.tsv:\d+\))?$", got, re.M):
+        by[owner(sheet)].append(f"work/qa/tour/{sheet}.png\t{note}\n")
+    shutil.rmtree(QA / "repairs", ignore_errors=True)
+    (QA / "repairs").mkdir(parents=True)
+    for name, rows in by.items():
+        (QA / f"repairs/{name}.txt").write_text("".join(rows), encoding="utf-8", newline="\n")
+    print(f"{sum(map(len, by.values()))} of {len(now)} sheets: {', '.join(f'{k} {len(v)}' for k, v in sorted(by.items()))}")
+    return 0
+
+
 def check():
     """Phase 8's check: smoke, a verdict for every sheet of the build as it is now, every picture shown, buttons centred."""
     smoke = tool("emu.py", view.ROM, "--out", QA / "smoke", "--route", REPO / "tools/routes/boot.txt", "--smoke")
@@ -442,7 +484,7 @@ def check():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=("run", "sheets", "cover", "boxes", "review", "check"))
+    ap.add_argument("cmd", choices=("run", "sheets", "cover", "boxes", "review", "issues", "check"))
     ap.add_argument("parts", nargs="*")
     ap.add_argument("--passes", type=int, default=1)
     ap.add_argument("--jobs", type=int, default=6)
@@ -451,7 +493,7 @@ def main():
         return review(a.parts, a.passes, a.jobs)
     if a.cmd in ("run", "sheets"):
         return {"run": run, "sheets": sheets}[a.cmd](a.parts)
-    return {"cover": cover, "boxes": boxes, "check": check}[a.cmd]()
+    return {"cover": cover, "boxes": boxes, "issues": issues, "check": check}[a.cmd]()
 
 
 if __name__ == "__main__":
