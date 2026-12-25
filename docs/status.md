@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started. Phase 8 passed (`tools/tour.py check` exits 0).
+- **Phase:** 9. Release: passed; version 1.0 built and verified, not published.
   (Phase 5's check, `boxtour.py check`, and Phase 8's `tour.py check` read shots and verdicts in `work/qa/`, not in git.)
 - **Done:**
   - Phase 0: repo, build, check, emulator.
@@ -66,15 +66,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Not covered by the debug tool:** screen 0x3 never comes up; wireless screens run with made-up players, and some of their
   dialogs and models were only seen by loading them in place of another file (SWAP); thumbnails of the parts on the result
   screen show only after a song that was really played (the `song_*` runs of `boxtour.py`).
-- **Next (phase 9, Release):**
-  1. Refresh/clear the two gitignored Phase-6 review caches in `work/qa/` before `release.py`: `work/qa/story/verdicts` has 2
-     false-positive `issue` verdicts (`02_stage_1_the_job_hunter` — `s01/KNC_03_GD` is sequential `[0] A priceless | [45] treasure!`;
-     `15_stage_14_the_romance_novelist` — `s14/OP_03_04` is already `[540] Without love... | [540] ...I can't write!` left-to-right
-     per `order.py list`), and `work/qa/pictures/verdicts` has 40 stale atlas-pair notes on pictures already passed in-game by
-     `tools/tour.py check` (the deterministic tests in `test_pictures.py` and `test_script.py` all pass).
-  2. Write/update `tools/release.py --version X.Y` and run it (build, tests, smoke, `jp_left.py`, every QA manifest, `textcover.py`,
-     `boxes.py`, `docs/polish.md`, README hashes, debug tool off, patch re-applied and verified, zip).
-  3. Never run `gh release create` or change the repo's visibility; stop at a built and verified release zip.
+  - Phase 9: `tools/release.py --version 1.0` passes and writes `release/Osu_Tatakae_Ouendan_2_EN_v1.0.zip` (xdelta patch and
+    README; base SHA-1 `aaa518e8...`, patched `fb3a9ad4...`). Seven agent playtesters (start points:
+    `tools/debug/playstart.py`) played all stages, the tutorial, menus and both endings: no blocker; every note is fixed or
+    waived in `docs/bugs.md`. They found one Japanese screen left (the white "Saving..." of the finale), now lettered.
+- **Next:** nothing in the plan. Publishing (`gh release create`, the repo's visibility) is the owner's alone.
+  After any change: build, `view.py --stale`, `tour.py run|sheets|review|check`, then `release.py --version 1.0 --force`
+  (or a new version number).
 - **How text is changed:** `tools/batches.py fix FILE --since none` for the script, the same words in `gfx/letters/`
   (`tools/reletter.py`), then `tools/preview.py check SCENE`, `tools/offscreen.py SCENE` and `tools/order.py`. `tools/debug/oneshot.py` plays a
   shot in the game with only its own pictures lettered: it shows when each bubble comes up (decision D15, D16). Any change makes its verdicts stale: `tools/review.py pictures`

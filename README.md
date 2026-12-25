@@ -1,7 +1,7 @@
 # Osu! Tatakae! Ouendan 2 English translation
 
 Unofficial English fan translation of **Moero! Nekketsu Rhythm Damashii: Osu! Tatakae! Ouendan 2** (Nintendo DS,
-Nintendo / iNiS, 2007): the source text and tools that build the patch. Work in progress: nothing is translated yet.
+Nintendo / iNiS, 2007): the source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -13,10 +13,16 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue and story | Not started |
-| Menus and system messages | Not started |
-| Title screen and graphics with text | Not started |
-| Credits | Not started |
+| Dialogue and story | Translated (all stages, openings and endings) |
+| Menus and system messages | Translated, wireless screens included |
+| Title screen and graphics with text | Translated; the brush logo, some crests and marks too small to read stay Japanese |
+| Credits | Translated |
+| Download Play (the tutorial and trial sent to another console) | Left in Japanese |
+| Songs | The original Japanese recordings |
+
+Tested in the DeSmuME emulator, not on a real console. Start the patched game from power-on (no savestates made with
+the Japanese game). Base ROM: 134,217,728 bytes, CRC32 `68E3B021`, MD5
+`1cf939cdb85b257fcce93c8716993d38`, SHA-1 `aaa518e816fff9d9b878c8a9e0ee242a6cdc8697`.
 
 Known issues: see [Issues](../../issues).
 

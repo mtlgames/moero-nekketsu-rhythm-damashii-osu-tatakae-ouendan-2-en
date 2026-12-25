@@ -874,6 +874,8 @@ id	op	where	style	text
 2d/bg/budeverr.screen	text	8,72,240,40	bubble:14-15:#ffffff	Failed to load the data. Turn off the power\nand reinsert the DS Card.
 2d/bg/saving.screen	fill	190,172,62,20	#000000	-
 2d/bg/saving.screen	text	190,172,60,20	bubble:14:#ffffff::l	Saving...
+2d/bg/saving_w.screen	fill	190,172,62,20	#ffffff	-
+2d/bg/saving_w.screen	text	190,172,60,20	bubble:14:#000000::l	Saving...
 2d/menu/delete_bg_t.screen	fill	60,86,140,22	#000000	-
 2d/menu/delete_bg_t.screen	text	60,86,140,22	bubble:14-15:#ffffff	Erase Save Data
 2d/menu/multi_loading0.screen	fill	40,66,180,22	#000000	-

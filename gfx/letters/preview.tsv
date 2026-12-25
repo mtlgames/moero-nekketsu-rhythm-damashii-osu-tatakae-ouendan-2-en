@@ -491,8 +491,7 @@ id	op	where	style	text
 2d/mv/preview/OS09_e.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS09_e.screen	poly	0,148,255,148	#ffb000	-
 2d/mv/preview/OS09_e.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
-2d/mv/preview/OS09_e.screen	poly	220,14,255,14,255,36,226,36,220,20	#00ff00	-
-2d/mv/preview/OS09_e.screen	heal	218,13,38,25	#00ff00~10@smooth	-
+2d/mv/preview/OS09_e.screen	rows	224,12,32,10	-	-
 2d/mv/preview/OS09_e.screen	text	15,150,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
 2d/mv/preview/OS09_n.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS09_n.screen	rows	2,9,81,7	-	-
@@ -502,8 +501,7 @@ id	op	where	style	text
 2d/mv/preview/OS09_n.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS09_n.screen	poly	0,148,255,148	#ffb000	-
 2d/mv/preview/OS09_n.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
-2d/mv/preview/OS09_n.screen	poly	220,14,255,14,255,24,234,24,220,22	#00ff00	-
-2d/mv/preview/OS09_n.screen	heal	218,13,38,13	#00ff00~10@smooth	-
+2d/mv/preview/OS09_n.screen	rows	224,12,32,8	-	-
 2d/mv/preview/OS09_n.screen	text	15,150,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
 2d/mv/preview/OS09_h.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS09_h.screen	rows	2,9,81,7	-	-
@@ -513,8 +511,7 @@ id	op	where	style	text
 2d/mv/preview/OS09_h.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS09_h.screen	poly	0,148,255,148	#ffb000	-
 2d/mv/preview/OS09_h.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
-2d/mv/preview/OS09_h.screen	poly	220,14,255,14,255,36,226,36,220,20	#00ff00	-
-2d/mv/preview/OS09_h.screen	heal	218,13,38,25	#00ff00~10@smooth	-
+2d/mv/preview/OS09_h.screen	rows	224,12,32,4	-	-
 2d/mv/preview/OS09_h.screen	text	15,150,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
 2d/mv/preview/OS09_x.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS09_x.screen	rows	2,9,81,7	-	-
@@ -524,8 +521,8 @@ id	op	where	style	text
 2d/mv/preview/OS09_x.screen	poly	0,123,255,123	#ffb000	-
 2d/mv/preview/OS09_x.screen	poly	0,148,255,148	#ffb000	-
 2d/mv/preview/OS09_x.screen	text	0,123,256,24	bubble:11-13:#ffff90>#ffb000:#000000::2	Blimey!\nRide those airwaves, love, and get here quick!!
-2d/mv/preview/OS09_x.screen	poly	220,14,255,14,255,27,228,28,220,22	#00ff00	-
-2d/mv/preview/OS09_x.screen	heal	218,13,38,17	#00ff00~10@smooth	-
+2d/mv/preview/OS09_x.screen	rows	224,12,32,12	-	-
+2d/mv/preview/OS09_x.screen	heal	216,12,9,14	#839cbd~45/#8b8b8b~45/#a4acb4~35+1@lr	-
 2d/mv/preview/OS09_x.screen	text	15,150,86,18	bubble:11-15:#ffffff:#000000:l:2	Samurai Blue
 2d/mv/preview/OS10_e.screen	rows	2,3,83,6	-	-
 2d/mv/preview/OS10_e.screen	rows	2,9,81,7	-	-

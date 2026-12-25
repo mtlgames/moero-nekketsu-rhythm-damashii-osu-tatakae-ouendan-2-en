@@ -36,3 +36,4 @@ id	shot	line_max	note
 3d/roll_base.tex	work/qa/boxes/eye/roll_base.png	166	spinner disc at 45,210 166x166, turns with the pen; three letters 応 援 団 of about 40x40, 120 degrees apart
 3d/text_mawase.tex	work/qa/boxes/eye/mawase.png	64	prompt 回せ! at 96,322 64x24 over the spinner's lower part, blinks
 2d/if/glow.cells	work/qa/boxes/eye/glow.png	62	hit burst at 104,119 62x62 on the upper screen while a mark is hit near its edge (the lower screen draws 3d/glow3d.tex)
+2d/bg/saving_w.screen	work/qa/boxes/eye/saving_w.png	256	white save screen shown after the finale's first part, flame icon and text at the lower right

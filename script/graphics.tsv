@@ -1,7 +1,7 @@
 id	kind	tiles	used	jp	notes
 2d/bg/budeverr.screen	system	2d/bg/budeverr.NCGR_	yes	データの読み込みに失敗しました/電源を切り/カードを差し込み直してください	white on black, centred
 2d/bg/saving.screen	system	2d/bg/saving.NCGR_	yes	セーブ中…	flame icon at left, italic, on black
-2d/bg/saving_w.screen	system	2d/bg/saving_w.NCGR_	no	セーブ中…	flame icon at left, italic, on white
+2d/bg/saving_w.screen	system	2d/bg/saving_w.NCGR_	yes	セーブ中…	flame icon at left, italic, on white
 2d/btn.cells	label	2d/btn.NCGR_	no	OPTION | ひとりで | もどる | みんなで | OK | 再開 | やり直し | やめる | 新規開始 | 参加する | はい | いいえ | リプレイ | 共同 | 対戦 | Aチーム | Bチーム | 開始 | DL | エディット | ききて | 記録 | 消去	plain orange buttons in a pixel font, probably unused debug set; also two arrow buttons and six empty ones
 2d/hk/M02_1d.screen	sign	2d/hk/M02_1d.NCGR_	yes	侍/七	vertical, on the shirt
 2d/hk/M02_1l.screen	sign	2d/hk/M02_1l.NCGR_	yes	侍/七	vertical, on the shirt

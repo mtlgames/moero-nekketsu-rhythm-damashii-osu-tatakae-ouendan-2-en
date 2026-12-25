@@ -41,7 +41,7 @@ def test_the_shots_show_their_pictures():
 def test_boxes_seen_by_eye_are_few_and_described():
     rows = [r for r in box_rows() if r[4].startswith("by eye")]
     assert all(len(r[4]) > 20 for r in rows)
-    assert len(rows) <= 37
+    assert len(rows) <= 38  # the 38th: 2d/bg/saving_w.screen, which only the finale opens (found by a playtester)
     assert [r["id"] for r in seen_rows() if r["id"] not in {b[0] for b in box_rows()}] == []
 
 

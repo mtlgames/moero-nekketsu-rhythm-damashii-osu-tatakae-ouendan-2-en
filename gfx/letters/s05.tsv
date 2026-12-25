@@ -513,8 +513,8 @@ id	op	where	style	text
 2d/mv/s05/OP_01_02/bg2_m.screen	poly	26,157,22,176	#ffffff	-
 2d/mv/s05/OP_01_02/bg2_m.screen	poly	154,157,158,176	#ffffff	-
 2d/mv/s05/OP_01_02/bg2_m.screen	text	2,156,173,23	sfx:16-20:#000000:#ffffff::2	JIN2's Fangirl Trio
-2d/mv/s05/OP_03_04/bg0_mb.screen	heal	10,92,27,21	#000000/#ffffff~90+1	-
-2d/mv/s05/OP_03_04/bg0_mb.screen	text	11,88,36,16	sfx:11-13:#000000:#ffffff::2:-10	KOFF?
+2d/mv/s05/OP_03_04/bg0_mb.screen	fill	14,93,28,16	#0839ff	-
+2d/mv/s05/OP_03_04/bg0_mb.screen	text	15,93,32,15	sfx:11-13:#000000:#ffffff::2:-6	KOFF?
 2d/mv/s05/OP_03_04/bg1_m.screen	heal	0,0,27,42	#000000/#ffffff+1@patch	-
 2d/mv/s05/OP_03_04/bg1_m.screen	text	2,4,32,40	sfx:11-14:#000000:#ffffff	MOO\nHOO\nHOO
 2d/mv/s05/OP_05_06/bg1_m.screen	heal	0,2,26,30	#000000~50/#ffffff~140+1@patch	-

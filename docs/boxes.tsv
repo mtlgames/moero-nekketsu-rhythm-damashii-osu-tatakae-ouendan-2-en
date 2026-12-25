@@ -1,6 +1,7 @@
 # group	wrap	line_max	shot	note
 2d/bg/budeverr.screen	px	256	work/qa/boxes/0001.png	shows 0,0 256x192 at 0,0 256x192, room 512, swapped into the options screen
 2d/bg/saving.screen	px	256	work/qa/boxes/0002.png	shows 0,0 256x192 at 0,192 256x192, room 512
+2d/bg/saving_w.screen	px	256	work/qa/boxes/eye/saving_w.png	by eye: the white save screen of the finale, seen in an agent playtest
 2d/hk/M02_1d.screen	px	176	work/qa/boxes/0005.png	shows 0,40 176x152 at 0,40 176x152, room 512, swapped into the options screen
 2d/hk/M02_1l.screen	px	160	work/qa/boxes/0006.png	shows 0,32 160x160 at 0,32 160x160, room 512, swapped into the options screen
 2d/hk/M02_1w.screen	px	176	work/qa/boxes/0007.png	shows 0,40 176x152 at 0,40 176x152, room 512, swapped into the options screen

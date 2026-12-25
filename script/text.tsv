@@ -2381,6 +2381,7 @@ id	scene	shot	jp	en
 2d/mv/m05/KNC_02/obj_s.cells	m05	m05/KNC_02 0-180	よし！ | もらった!!	All right! | GOTCHA!!
 2d/bg/budeverr.screen	menu	-	データの読み込みに失敗しました/電源を切り/カードを差し込み直してください	Failed to load the data. Turn off the power and reinsert the DS Card.
 2d/bg/saving.screen	menu	-	セーブ中…	Saving...
+2d/bg/saving_w.screen	menu	-	セーブ中…	Saving...
 2d/hk/M02_1d.screen	menu	-	侍/七	
 2d/hk/M02_1l.screen	menu	-	侍/七	
 2d/hk/M02_1w.screen	menu	-	侍	
