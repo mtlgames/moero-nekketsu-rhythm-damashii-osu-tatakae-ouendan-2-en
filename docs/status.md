@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: passed; version 1.0 built and verified, not published.
+- **Phase:** 9. Release: passed; version 1.0 published 2026-12-26 (GitHub release `v1.0`), after the owner
+  played the build and filed no reports.
   (Phase 5's check, `boxtour.py check`, and Phase 8's `tour.py check` read shots and verdicts in `work/qa/`, not in git.)
 - **Done:**
   - Phase 0: repo, build, check, emulator.
@@ -70,7 +71,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     README; base SHA-1 `aaa518e8...`, patched `fb3a9ad4...`). Seven agent playtesters (start points:
     `tools/debug/playstart.py`) played all stages, the tutorial, menus and both endings: no blocker; every note is fixed or
     waived in `docs/bugs.md`. They found one Japanese screen left (the white "Saving..." of the finale), now lettered.
-- **Next:** nothing in the plan. Publishing (`gh release create`, the repo's visibility) is the owner's alone.
+- **Next:** nothing in the plan; player reports come in as GitHub issues. After the release `tools/clean.py` removed
+  `build/`, the emulator and most of `work/`: the fresh-clone line in `AGENTS.md` and a build bring them back. A later
+  release needs the owner's word again.
+- **Human QA:** the skill's `humanqa.py serve --orca` with `--play-arg=--hook=tools/debug/playlog.lua` and
+  `--play-arg=--text-convert=tools/debug/playlog.py:convert`: a report then names the pictures loaded last.
   After any change: build, `view.py --stale`, `tour.py run|sheets|review|check`, then `release.py --version 1.0 --force`
   (or a new version number).
 - **How text is changed:** `tools/batches.py fix FILE --since none` for the script, the same words in `gfx/letters/`
